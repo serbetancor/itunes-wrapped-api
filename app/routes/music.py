@@ -1,7 +1,6 @@
 from fastapi import APIRouter, HTTPException
 import json
-from app.models.schemas import Song, Artist, Album, Genre
-from typing import List
+from app.models.schemas import Song, Artist, Album, Genre, ResponseModel
 
 router = APIRouter()
 
@@ -11,7 +10,7 @@ def load_data(filename: str):
         return json.load(f)
 
 
-@router.get("/songs", response_model=List[Song])
+@router.get("/songs", response_model=ResponseModel[Song])
 async def get_songs():
     return load_data("songs.json")
 
@@ -19,13 +18,13 @@ async def get_songs():
 @router.get("/songs/{song_id}", response_model=Song)
 async def get_song(song_id: int):
     songs = load_data("songs.json")
-    song = next((s for s in songs if s["id"] == song_id), None)
+    song = next((s for s in songs["data"] if s["id"] == song_id), None)
     if not song:
         raise HTTPException(status_code=404, detail="Song not found")
     return song
 
 
-@router.get("/artists", response_model=List[Artist])
+@router.get("/artists", response_model=ResponseModel[Artist])
 async def get_artists():
     return load_data("artists.json")
 
@@ -33,13 +32,13 @@ async def get_artists():
 @router.get("/artists/{artist_id}", response_model=Artist)
 async def get_artist(artist_id: int):
     artists = load_data("artists.json")
-    artist = next((a for a in artists if a["id"] == artist_id), None)
+    artist = next((a for a in artists["data"] if a["id"] == artist_id), None)
     if not artist:
         raise HTTPException(status_code=404, detail="Artist not found")
     return artist
 
 
-@router.get("/albums", response_model=List[Album])
+@router.get("/albums", response_model=ResponseModel[Album])
 async def get_albums():
     return load_data("albums.json")
 
@@ -47,13 +46,13 @@ async def get_albums():
 @router.get("/albums/{album_id}", response_model=Album)
 async def get_album(album_id: int):
     albums = load_data("albums.json")
-    album = next((a for a in albums if a["id"] == album_id), None)
+    album = next((a for a in albums["data"] if a["id"] == album_id), None)
     if not album:
         raise HTTPException(status_code=404, detail="Album not found")
     return album
 
 
-@router.get("/genres", response_model=List[Genre])
+@router.get("/genres", response_model=ResponseModel[Genre])
 async def get_genres():
     return load_data("genres.json")
 
@@ -61,7 +60,7 @@ async def get_genres():
 @router.get("/genres/{genre_id}", response_model=Genre)
 async def get_genre(genre_id: int):
     genres = load_data("genres.json")
-    genre = next((g for g in genres if g["id"] == genre_id), None)
+    genre = next((g for g in genres["data"] if g["id"] == genre_id), None)
     if not genre:
         raise HTTPException(status_code=404, detail="Genre not found")
     return genre
