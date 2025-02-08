@@ -1,5 +1,5 @@
 
-# iTunes Wrapped API 🎵
+# iTunes Wrapped API
 
 This is a **custom iTunes Wrapped API** that allows users to access song, artist, album, and genre data.  
 Built with **FastAPI**, it is optimized for speed, type safety, and future scalability to **Cloudflare Workers**.
