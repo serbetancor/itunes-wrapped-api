@@ -12,10 +12,6 @@ Built with **FastAPI**, it is optimized for speed, type safety, and future scala
 
 ## 🛠 API Endpoints
 - **`GET` /songs** → Get Songs
-- **`GET` /songs/{song_id}** → Get Song
 - **`GET` /artists** → Get Artists
-- **`GET` /artists/{artist_id}** → Get Artist
 - **`GET` /albums** → Get Albums
-- **`GET` /albums/{album_id}** → Get Album
 - **`GET` /genres** → Get Genres
-- **`GET` /genres/{genre_id}** → Get Genre
