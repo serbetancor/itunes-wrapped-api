@@ -21,6 +21,7 @@ class Song(BaseModel):
     playCount: int
     timePlayed: int
     positionsGained: int
+    position: int
     image: str
 
 
@@ -31,6 +32,7 @@ class Artist(BaseModel):
     songsCount: int
     timePlayed: int
     positionsGained: int
+    position: int
     image: str
 
 
@@ -44,6 +46,7 @@ class Album(BaseModel):
     timePlayed: int
     tracks: List[Song]
     positionsGained: int
+    position: int
     image: Optional[str] = None
 
 
@@ -54,3 +57,4 @@ class Genre(BaseModel):
     artists: List[str]
     timePlayed: int
     positionsGained: int
+    position: int
