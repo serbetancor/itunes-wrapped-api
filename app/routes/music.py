@@ -1,6 +1,6 @@
 from fastapi import APIRouter, HTTPException, Query
 import json
-from app.models.schemas import Song, Artist, Album, Genre, ResponseModel
+from app.models.schemas import Track, Artist, Album, Genre, ResponseModel
 
 router = APIRouter()
 
@@ -10,15 +10,15 @@ def load_data(filename: str):
         return json.load(f)
 
 
-@router.get("/songs", response_model=ResponseModel[Song])
-async def get_songs(id: int = Query(None)):
-    songs = load_data("songs.json")
+@router.get("/tracks", response_model=ResponseModel[Track])
+async def get_tracks(id: int = Query(None)):
+    tracks = load_data("tracks.json")
     if id is not None:
-        song = next((s for s in songs["data"] if s["id"] == id), None)
-        if not song:
-            raise HTTPException(status_code=404, detail="Song not found")
-        return song
-    return songs
+        track = next((s for s in tracks["data"] if s["id"] == id), None)
+        if not track:
+            raise HTTPException(status_code=404, detail="track not found")
+        return track
+    return tracks
 
 
 @router.get("/artists", response_model=ResponseModel[Artist])

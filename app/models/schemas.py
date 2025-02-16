@@ -8,14 +8,14 @@ class ResponseModel(BaseModel, Generic[T]):
     data: List[T]
 
 
-class Song(BaseModel):
+class Track(BaseModel):
     id: int
     name: str
     duration: int
     trackNumber: int
     artist: str
     album: str
-    albumArtist: str
+    albumArtist: Optional[str] = None
     year: int
     genre: str
     playCount: int
@@ -28,8 +28,8 @@ class Song(BaseModel):
 class Artist(BaseModel):
     id: int
     name: str
-    songs: List[Song]
-    songsCount: int
+    tracks: List[Track]
+    tracksCount: int
     timePlayed: int
     positionsGained: int
     position: int
@@ -39,12 +39,12 @@ class Artist(BaseModel):
 class Album(BaseModel):
     id: int
     name: str
-    artist: str
+    artist: Optional[str] = None
     year: int
     genre: str
     playCount: int
     timePlayed: int
-    tracks: List[Song]
+    tracks: List[Track]
     positionsGained: int
     position: int
     image: Optional[str] = None
