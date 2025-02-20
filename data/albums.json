@@ -361,10 +361,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/cf/da/60cfdaed-e33d-4f11-dae6-12ab04b75a8c/00196922993985_Cover.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/cf/da/60cfdaed-e33d-4f11-dae6-12ab04b75a8c/00196922993985_Cover.jpg/512x512cc.webp",
       "artist": "Arcane & League of Legends Music",
-      "position": 1
+      "position": 1,
+      "positionsGained": 0
     },
     {
       "id": 1699712635,
@@ -679,10 +679,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/09/7d/b0/097db06f-8403-3cf7-7510-139e570ca66b/196871341882.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/09/7d/b0/097db06f-8403-3cf7-7510-139e570ca66b/196871341882.jpg/512x512cc.webp",
       "artist": "Travis Scott",
-      "position": 2
+      "position": 2,
+      "positionsGained": 1
     },
     {
       "id": 1766137049,
@@ -869,10 +869,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/512x512cc.webp",
       "artist": "LINKIN PARK",
-      "position": 3
+      "position": 3,
+      "positionsGained": 1
     },
     {
       "id": 1767031657,
@@ -1048,9 +1048,9 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/cf/11/54cf11ab-ac8b-587c-d98f-ac491277ae97/00198704145971_Cover.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/cf/11/54cf11ab-ac8b-587c-d98f-ac491277ae97/00198704145971_Cover.jpg/512x512cc.webp",
-      "position": 4
+      "position": 4,
+      "positionsGained": -2
     },
     {
       "id": 1691210302,
@@ -1269,10 +1269,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/43/3b/ed/433bedaf-fcb0-9c11-cb11-b24d90df7e21/23UMGIM64367.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/43/3b/ed/433bedaf-fcb0-9c11-cb11-b24d90df7e21/23UMGIM64367.rgb.jpg/512x512cc.webp",
       "artist": "Metro Boomin",
-      "position": 5
+      "position": 5,
+      "positionsGained": 2
     },
     {
       "id": 1741841621,
@@ -1443,10 +1443,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/ad/84/11ad84d7-2baa-cfe8-6616-02e7045d7ab0/24UMGIM43945.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/ad/84/11ad84d7-2baa-cfe8-6616-02e7045d7ab0/24UMGIM43945.rgb.jpg/512x512cc.webp",
       "artist": "Imagine Dragons",
-      "position": 6
+      "position": 6,
+      "positionsGained": -1
     },
     {
       "id": 1598684439,
@@ -1745,10 +1745,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/8f/fa/818ffa27-e1a8-efd0-de9b-bf1cac8985f1/075679768643.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/8f/fa/818ffa27-e1a8-efd0-de9b-bf1cac8985f1/075679768643.jpg/512x512cc.webp",
       "artist": "Token",
-      "position": 7
+      "position": 7,
+      "positionsGained": -1
     },
     {
       "id": 697194953,
@@ -1983,10 +1983,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/512x512cc.webp",
       "artist": "Daft Punk",
-      "position": 8
+      "position": 8,
+      "positionsGained": 1
     },
     {
       "id": 1770789137,
@@ -2317,10 +2317,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/6d/06/c66d06d3-0ceb-35b9-594d-4b85b697ec2c/5021732499189.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/6d/06/c66d06d3-0ceb-35b9-594d-4b85b697ec2c/5021732499189.jpg/512x512cc.webp",
       "artist": "Coldplay",
-      "position": 9
+      "position": 9,
+      "positionsGained": 2
     },
     {
       "id": 219080728,
@@ -2526,9 +2526,9 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/28/ad/6528ad6c-cfeb-fb08-ea85-b19c4612ab08/18UMGIM82277.rgb.jpg/512x512bf.webp"
         }
       ],
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/28/ad/6528ad6c-cfeb-fb08-ea85-b19c4612ab08/18UMGIM82277.rgb.jpg/512x512bf.webp",
-      "position": 10
+      "position": 10,
+      "positionsGained": -2
     },
     {
       "id": 1758847756,
@@ -2809,9 +2809,9 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/a4/05/9aa4055d-f720-1578-5263-a6fce6eb2ff3/24UMGIM77987.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/a4/05/9aa4055d-f720-1578-5263-a6fce6eb2ff3/24UMGIM77987.rgb.jpg/512x512cc.webp",
-      "position": 11
+      "position": 11,
+      "positionsGained": 1
     },
     {
       "id": 1239706770,
@@ -3350,10 +3350,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/d7/97/08/d797084f-05bf-197c-0aee-56480ee60380/PCCG_01615.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/d7/97/08/d797084f-05bf-197c-0aee-56480ee60380/PCCG_01615.jpg/512x512cc.webp",
       "artist": "Hiroyuki Sawano",
-      "position": 12
+      "position": 12,
+      "positionsGained": 3
     },
     {
       "id": 1742057774,
@@ -3860,10 +3860,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/86/59/a486593a-53c9-1c2a-5122-8f25339f7359/24UMGIM44778.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/86/59/a486593a-53c9-1c2a-5122-8f25339f7359/24UMGIM44778.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 13
+      "position": 13,
+      "positionsGained": -3
     },
     {
       "id": 1408996052,
@@ -4082,10 +4082,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/38/b5/e338b529-da3f-b4b9-b8f9-1fae428e7a23/093624905899.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/38/b5/e338b529-da3f-b4b9-b8f9-1fae428e7a23/093624905899.jpg/512x512cc.webp",
       "artist": "Mac Miller",
-      "position": 14
+      "position": 14,
+      "positionsGained": -1
     },
     {
       "id": 724597652,
@@ -4256,10 +4256,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/f1/a5/1bf1a599-decb-1437-358c-4b63c8edafec/00077778600251.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/f1/a5/1bf1a599-decb-1437-358c-4b63c8edafec/00077778600251.jpg/512x512cc.webp",
       "artist": "Cutting Crew",
-      "position": 15
+      "position": 15,
+      "positionsGained": -1
     },
     {
       "id": 1468037766,
@@ -4766,10 +4766,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/00/7a/a8007a02-e081-45cd-ef27-4785188c481d/PCCG_01800.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/00/7a/a8007a02-e081-45cd-ef27-4785188c481d/PCCG_01800.jpg/512x512cc.webp",
       "artist": "Hiroyuki Sawano",
-      "position": 16
+      "position": 16,
+      "positionsGained": 8
     },
     {
       "id": 1422828208,
@@ -5004,10 +5004,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/512x512cc.webp",
       "artist": "twenty one pilots",
-      "position": 17
+      "position": 17,
+      "positionsGained": 3
     },
     {
       "id": 1786468896,
@@ -5226,10 +5226,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/df/ba/27dfbaba-55ec-29c4-3e0f-4db73110bf37/24UM1IM40941.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/df/ba/27dfbaba-55ec-29c4-3e0f-4db73110bf37/24UM1IM40941.rgb.jpg/512x512cc.webp",
       "artist": "J. Cole",
-      "position": 18
+      "position": 18,
+      "positionsGained": 3
     },
     {
       "id": 1440838012,
@@ -5368,10 +5368,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/57/00/f3/5700f331-2d06-7f5d-cb98-43970fd52874/14UMGIM00860.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/57/00/f3/5700f331-2d06-7f5d-cb98-43970fd52874/14UMGIM00860.rgb.jpg/512x512cc.webp",
       "artist": "Lynyrd Skynyrd",
-      "position": 19
+      "position": 19,
+      "positionsGained": -1
     },
     {
       "id": 1761687864,
@@ -5526,10 +5526,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/2e/d6/872ed62f-e723-e6c3-0836-ec13099b393a/093624838494.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/2e/d6/872ed62f-e723-e6c3-0836-ec13099b393a/093624838494.jpg/512x512cc.webp",
       "artist": "Green Day",
-      "position": 20
+      "position": 20,
+      "positionsGained": -4
     },
     {
       "id": 1685071315,
@@ -5795,9 +5795,9 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/d3/a9/88d3a98d-9815-d475-822a-da178d292fe8/23UMGIM44887.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/d3/a9/88d3a98d-9815-d475-822a-da178d292fe8/23UMGIM44887.rgb.jpg/512x512cc.webp",
-      "position": 21
+      "position": 21,
+      "positionsGained": 7
     },
     {
       "id": 1739698034,
@@ -6000,10 +6000,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/91/e9/e591e93a-969f-6b82-9dc5-874edc3d22ba/24UMGIM38890.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/91/e9/e591e93a-969f-6b82-9dc5-874edc3d22ba/24UMGIM38890.rgb.jpg/512x512cc.webp",
       "artist": "J. Cole",
-      "position": 22
+      "position": 22,
+      "positionsGained": -3
     },
     {
       "id": 1440629897,
@@ -6224,9 +6224,9 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cb/59/f4/cb59f4e3-69b5-f95c-cc5d-22637b29e139/00050087368777.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 17,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cb/59/f4/cb59f4e3-69b5-f95c-cc5d-22637b29e139/00050087368777.rgb.jpg/512x512cc.webp",
-      "position": 23
+      "position": 23,
+      "positionsGained": 17
     },
     {
       "id": 1440783617,
@@ -6445,10 +6445,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/512x512cc.webp",
       "artist": "Nirvana",
-      "position": 24
+      "position": 24,
+      "positionsGained": -7
     },
     {
       "id": 1596836200,
@@ -6747,10 +6747,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e2/d7/1a/e2d71a57-eb93-2128-cd14-586acabfe0cf/21UM1IM45582.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e2/d7/1a/e2d71a57-eb93-2128-cd14-586acabfe0cf/21UM1IM45582.rgb.jpg/512x512cc.webp",
       "artist": "Post Malone",
-      "position": 25
+      "position": 25,
+      "positionsGained": -2
     },
     {
       "id": 1578326258,
@@ -7113,10 +7113,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/69/f1/9d69f15c-7bcc-24e9-0adc-ec3afd0bf5cc/886449473663.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/69/f1/9d69f15c-7bcc-24e9-0adc-ec3afd0bf5cc/886449473663.jpg/512x512cc.webp",
       "artist": "The Kid LAROI",
-      "position": 26
+      "position": 26,
+      "positionsGained": 0
     },
     {
       "id": 1109658139,
@@ -7335,10 +7335,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2c/13/18/2c131801-00af-58b1-3cc2-13abf4ad5416/093624919162.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 23,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2c/13/18/2c131801-00af-58b1-3cc2-13abf4ad5416/093624919162.jpg/512x512cc.webp",
       "artist": "The Goo Goo Dolls",
-      "position": 27
+      "position": 27,
+      "positionsGained": 23
     },
     {
       "id": 1533360448,
@@ -7589,10 +7589,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/4e/9c/b44e9c1c-54c4-0eab-544c-1c5d0933158a/20UMGIM52444.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/4e/9c/b44e9c1c-54c4-0eab-544c-1c5d0933158a/20UMGIM52444.rgb.jpg/512x512cc.webp",
       "artist": "Guns N' Roses",
-      "position": 28
+      "position": 28,
+      "positionsGained": -1
     },
     {
       "id": 661050312,
@@ -7859,10 +7859,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d8/58/18/d858188c-a96d-a98c-e8ca-ae6f70e2825e/PCCG_01351_itunes.png/512x512cc.webp"
         }
       ],
-      "positionsGained": 13,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d8/58/18/d858188c-a96d-a98c-e8ca-ae6f70e2825e/PCCG_01351_itunes.png/512x512cc.webp",
       "artist": "Hiroyuki Sawano",
-      "position": 29
+      "position": 29,
+      "positionsGained": 13
     },
     {
       "id": 1571106796,
@@ -8241,10 +8241,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/8a/2b/388a2b4b-3d7c-ea63-bb20-bf6292bbe539/PCSP_03597.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/8a/2b/388a2b4b-3d7c-ea63-bb20-bf6292bbe539/PCSP_03597.jpg/512x512cc.webp",
       "artist": "KOHTA YAMAMOTO, Hiroyuki Sawano",
-      "position": 30
+      "position": 30,
+      "positionsGained": 7
     },
     {
       "id": 1440831203,
@@ -8591,10 +8591,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/a8/b0/b3a8b05f-7dfe-f557-6147-57e74dfdbebe/15UMGIM53209.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/a8/b0/b3a8b05f-7dfe-f557-6147-57e74dfdbebe/15UMGIM53209.rgb.jpg/512x512cc.webp",
       "artist": "Imagine Dragons",
-      "position": 31
+      "position": 31,
+      "positionsGained": -2
     },
     {
       "id": 1528111535,
@@ -8877,10 +8877,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/ef/c2/8cefc23a-61b7-05ff-b52a-bb1e4922087c/20UMGIM64216.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/ef/c2/8cefc23a-61b7-05ff-b52a-bb1e4922087c/20UMGIM64216.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 32
+      "position": 32,
+      "positionsGained": -10
     },
     {
       "id": 1687734628,
@@ -9163,10 +9163,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/58/be/6558be8f-a2e6-c28f-2d50-429b1ac40939/23UMGIM49820.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/58/be/6558be8f-a2e6-c28f-2d50-429b1ac40939/23UMGIM49820.rgb.jpg/512x512cc.webp",
       "artist": "Juice WRLD",
-      "position": 33
+      "position": 33,
+      "positionsGained": -8
     },
     {
       "id": 1524859942,
@@ -9593,10 +9593,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cb/f0/02/cbf002ed-38d5-3cb2-78ba-641af55c5d53/810043681926.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cb/f0/02/cbf002ed-38d5-3cb2-78ba-641af55c5d53/810043681926.jpg/512x512cc.webp",
       "artist": "Gunna",
-      "position": 34
+      "position": 34,
+      "positionsGained": -2
     },
     {
       "id": 974485462,
@@ -9831,10 +9831,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/512x512cc.webp",
       "artist": "twenty one pilots",
-      "position": 35
+      "position": 35,
+      "positionsGained": 11
     },
     {
       "id": 1470132470,
@@ -10165,10 +10165,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3e/fe/fa/3efefa81-fa46-8124-46b1-1b340baff0e9/19UMGIM46307.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3e/fe/fa/3efefa81-fa46-8124-46b1-1b340baff0e9/19UMGIM46307.rgb.jpg/512x512cc.webp",
       "artist": "NF",
-      "position": 36
+      "position": 36,
+      "positionsGained": 2
     },
     {
       "id": 1570395322,
@@ -10359,9 +10359,9 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/d7/12/dbd712cb-68e4-f962-df9e-a9d04a77a49a/14398.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 25,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/d7/12/dbd712cb-68e4-f962-df9e-a9d04a77a49a/14398.jpg/512x512cc.webp",
-      "position": 37
+      "position": 37,
+      "positionsGained": 25
     },
     {
       "id": 1670412644,
@@ -10580,10 +10580,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/6d/1a/5a6d1a4e-ac13-c7e8-1eba-e80a35651622/23UMGIM07672.rgb.jpg/512x512cc.webp",
       "artist": "NF",
-      "position": 38
+      "position": 38,
+      "positionsGained": 3
     },
     {
       "id": 321974938,
@@ -10690,10 +10690,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/81/2b/74/812b74f7-060b-7386-bb02-967cd2cdd78c/mzi.yfyaqhnz.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/81/2b/74/812b74f7-060b-7386-bb02-967cd2cdd78c/mzi.yfyaqhnz.jpg/512x512cc.webp",
       "artist": "Grover Washington, Jr.",
-      "position": 39
+      "position": 39,
+      "positionsGained": -4
     },
     {
       "id": 1662158781,
@@ -10960,10 +10960,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/c2/e0/07c2e002-29f2-c975-259c-d8d49022851e/197338933862.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/c2/e0/07c2e002-29f2-c975-259c-d8d49022851e/197338933862.jpg/512x512cc.webp",
       "artist": "Quevedo",
-      "position": 40
+      "position": 40,
+      "positionsGained": -9
     },
     {
       "id": 1576349937,
@@ -11166,10 +11166,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/df/60/00/df600071-c5c7-24e7-e4d7-1a6b71fa44e7/190296529818.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/df/60/00/df600071-c5c7-24e7-e4d7-1a6b71fa44e7/190296529818.jpg/512x512cc.webp",
       "artist": "Coldplay",
-      "position": 41
+      "position": 41,
+      "positionsGained": 14
     },
     {
       "id": 1628087246,
@@ -11420,10 +11420,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5f/04/e8/5f04e826-29b9-072b-1eac-5fd4f4c9927f/PCSP_04298_A.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 22,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5f/04/e8/5f04e826-29b9-072b-1eac-5fd4f4c9927f/PCSP_04298_A.jpg/512x512cc.webp",
       "artist": "KOHTA YAMAMOTO, Hiroyuki Sawano",
-      "position": 42
+      "position": 42,
+      "positionsGained": 22
     },
     {
       "id": 1647478540,
@@ -11626,10 +11626,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/85/d2/d2/85d2d208-5ef3-7d27-4646-e94d0753693a/22UMGIM47823.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 39,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/85/d2/d2/85d2d208-5ef3-7d27-4646-e94d0753693a/22UMGIM47823.rgb.jpg/512x512cc.webp",
       "artist": "Sting",
-      "position": 43
+      "position": 43,
+      "positionsGained": 39
     },
     {
       "id": 1440845435,
@@ -11864,10 +11864,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/54/42/1a544242-6740-c953-2d4b-cbcb4759085f/00602547250391.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 15,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/54/42/1a544242-6740-c953-2d4b-cbcb4759085f/00602547250391.rgb.jpg/512x512cc.webp",
       "artist": "NF",
-      "position": 44
+      "position": 44,
+      "positionsGained": 15
     },
     {
       "id": 1373516902,
@@ -12166,10 +12166,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7e/3c/4e/7e3c4ef6-daa7-cc10-57d0-45f5a562eaf5/18UMGIM22101.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7e/3c/4e/7e3c4ef6-daa7-cc10-57d0-45f5a562eaf5/18UMGIM22101.rgb.jpg/512x512cc.webp",
       "artist": "Post Malone",
-      "position": 45
+      "position": 45,
+      "positionsGained": -2
     },
     {
       "id": 1689131527,
@@ -12548,10 +12548,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/85/b9/a685b9f8-dad3-2ed7-58b2-ab7f64304505/23UMGIM58157.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -16,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/85/b9/a685b9f8-dad3-2ed7-58b2-ab7f64304505/23UMGIM58157.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 46
+      "position": 46,
+      "positionsGained": -16
     },
     {
       "id": 717168285,
@@ -12754,10 +12754,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/08/ae/9508ae11-8a08-2908-2a83-f989f50b64de/075678833038.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/08/ae/9508ae11-8a08-2908-2a83-f989f50b64de/075678833038.jpg/512x512cc.webp",
       "artist": "James Blunt",
-      "position": 47
+      "position": 47,
+      "positionsGained": 1
     },
     {
       "id": 1440848910,
@@ -13024,10 +13024,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/96/04/6e9604a8-3270-f86e-0c47-0127141545c3/17UM1IM17084.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/96/04/6e9604a8-3270-f86e-0c47-0127141545c3/17UM1IM17084.rgb.jpg/512x512cc.webp",
       "artist": "NF",
-      "position": 48
+      "position": 48,
+      "positionsGained": 1
     },
     {
       "id": 1563888210,
@@ -13214,10 +13214,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/b0/43/c2b04314-f52f-3ef2-bb96-f03c0c5d1e54/5056167163206_1.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 27,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/b0/43/c2b04314-f52f-3ef2-bb96-f03c0c5d1e54/5056167163206_1.jpg/512x512cc.webp",
       "artist": "girl in red",
-      "position": 49
+      "position": 49,
+      "positionsGained": 27
     },
     {
       "id": 1440934573,
@@ -13580,10 +13580,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/17/2d/68/172d6886-1240-eaf7-adf1-9bdd90c7bcc2/00843930007462.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -17,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/17/2d/68/172d6886-1240-eaf7-adf1-9bdd90c7bcc2/00843930007462.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 50
+      "position": 50,
+      "positionsGained": -17
     },
     {
       "id": 1595423133,
@@ -14074,10 +14074,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/95/85/94958532-4e64-f3b3-84b2-f4d207e31c85/21UM1IM25046.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -17,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/95/85/94958532-4e64-f3b3-84b2-f4d207e31c85/21UM1IM25046.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 51
+      "position": 51,
+      "positionsGained": -17
     },
     {
       "id": 1628227327,
@@ -14312,10 +14312,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f8/11/ef/f811ef3b-8ca4-ac16-ba71-1dca7304a8ba/22UMGIM49145.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f8/11/ef/f811ef3b-8ca4-ac16-ba71-1dca7304a8ba/22UMGIM49145.rgb.jpg/512x512cc.webp",
       "artist": "Post Malone",
-      "position": 52
+      "position": 52,
+      "positionsGained": 5
     },
     {
       "id": 1625004609,
@@ -14646,10 +14646,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c9/02/cd/c902cdef-e179-5b70-8142-112a2abe7f27/22UMGIM49875.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c9/02/cd/c902cdef-e179-5b70-8142-112a2abe7f27/22UMGIM49875.rgb.jpg/512x512cc.webp",
       "artist": "Eminem",
-      "position": 53
+      "position": 53,
+      "positionsGained": -14
     },
     {
       "id": 1480846311,
@@ -14996,10 +14996,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/ad/f1/ccadf18b-590a-9cdc-bb66-bcd42d6a367f/5056167113867_1.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/ad/f1/ccadf18b-590a-9cdc-bb66-bcd42d6a367f/5056167113867_1.jpg/512x512cc.webp",
       "artist": "Lauv",
-      "position": 54
+      "position": 54,
+      "positionsGained": -7
     },
     {
       "id": 1468058165,
@@ -15298,10 +15298,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 55
+      "position": 55,
+      "positionsGained": -19
     },
     {
       "id": 1550772362,
@@ -15584,10 +15584,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/da/17/0ada17e2-255a-1ed8-0eb5-c3d717540d5b/20UMGIM33837.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/da/17/0ada17e2-255a-1ed8-0eb5-c3d717540d5b/20UMGIM33837.rgb.jpg/512x512cc.webp",
       "artist": "LANY",
-      "position": 56
+      "position": 56,
+      "positionsGained": 0
     },
     {
       "id": 1697584939,
@@ -15806,10 +15806,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bc/dd/88/bcdd8829-c974-8467-a650-a3332eed5932/075679675552.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bc/dd/88/bcdd8829-c974-8467-a650-a3332eed5932/075679675552.jpg/512x512cc.webp",
       "artist": "Fall Out Boy",
-      "position": 57
+      "position": 57,
+      "positionsGained": -4
     },
     {
       "id": 1485802965,
@@ -16012,10 +16012,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/c4/c9/2bc4c9d4-3bc6-ab13-3f71-df0b89b173de/886448022213.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/c4/c9/2bc4c9d4-3bc6-ab13-3f71-df0b89b173de/886448022213.jpg/512x512cc.webp",
       "artist": "Harry Styles",
-      "position": 58
+      "position": 58,
+      "positionsGained": -4
     },
     {
       "id": 1443155637,
@@ -16202,10 +16202,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8f/e2/c3/8fe2c384-f6cb-9af7-371d-2b6a9b204e59/17UMGIM79292.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8f/e2/c3/8fe2c384-f6cb-9af7-371d-2b6a9b204e59/17UMGIM79292.rgb.jpg/512x512cc.webp",
       "artist": "U2",
-      "position": 59
+      "position": 59,
+      "positionsGained": -8
     },
     {
       "id": 1053933969,
@@ -16392,10 +16392,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c8/0a/6d/c80a6df9-e55a-fb83-0311-f4776984ac67/mzm.lasidxkv.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c8/0a/6d/c80a6df9-e55a-fb83-0311-f4776984ac67/mzm.lasidxkv.jpg/512x512cc.webp",
       "artist": "Coldplay",
-      "position": 60
+      "position": 60,
+      "positionsGained": 14
     },
     {
       "id": 1444749940,
@@ -16582,10 +16582,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/97/5b/9a975be6-5cfe-f08f-cb3a-98715f2f12eb/17UMGIM94907.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/97/5b/9a975be6-5cfe-f08f-cb3a-98715f2f12eb/17UMGIM94907.rgb.jpg/512x512cc.webp",
       "artist": "U2",
-      "position": 61
+      "position": 61,
+      "positionsGained": 4
     },
     {
       "id": 1780125571,
@@ -16884,10 +16884,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/6c/d6/216cd611-56e0-07bf-fdf6-5322796f7ccb/198846802275.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/6c/d6/216cd611-56e0-07bf-fdf6-5322796f7ccb/198846802275.jpg/512x512cc.webp",
       "artist": "Quevedo",
-      "position": 62
+      "position": 62,
+      "positionsGained": -1
     },
     {
       "id": 1676708908,
@@ -17074,10 +17074,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/30/44/23/30442317-fced-e429-40ef-f536e60964c5/093624869931.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/30/44/23/30442317-fced-e429-40ef-f536e60964c5/093624869931.jpg/512x512cc.webp",
       "artist": "Avenged Sevenfold",
-      "position": 63
+      "position": 63,
+      "positionsGained": -19
     },
     {
       "id": 1617908569,
@@ -17376,10 +17376,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2d/54/70/2d5470e7-ab60-f062-7ac8-e950e9726cba/22UMGIM37171.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2d/54/70/2d5470e7-ab60-f062-7ac8-e950e9726cba/22UMGIM37171.rgb.jpg/512x512cc.webp",
       "artist": "Imagine Dragons",
-      "position": 64
+      "position": 64,
+      "positionsGained": 8
     },
     {
       "id": 1547316125,
@@ -17662,10 +17662,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/18/93/99/189399a7-95e1-324b-e40a-bd9e3ea22a95/20UM1IM14847.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -20,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/18/93/99/189399a7-95e1-324b-e40a-bd9e3ea22a95/20UM1IM14847.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 65
+      "position": 65,
+      "positionsGained": -20
     },
     {
       "id": 1699799210,
@@ -17948,10 +17948,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9a/aa/8c/9aaa8c62-7567-d1d6-fdca-bf6ac60e9d66/23UMGIM50188.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9a/aa/8c/9aaa8c62-7567-d1d6-fdca-bf6ac60e9d66/23UMGIM50188.rgb.jpg/512x512cc.webp",
       "artist": "Post Malone",
-      "position": 66
+      "position": 66,
+      "positionsGained": 1
     },
     {
       "id": 1477880265,
@@ -18234,10 +18234,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/1b/1b/7b1b1b0b-7ce2-b223-f9e0-8e36abe51877/19UMGIM78325.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/1b/1b/7b1b1b0b-7ce2-b223-f9e0-8e36abe51877/19UMGIM78325.rgb.jpg/512x512cc.webp",
       "artist": "Post Malone",
-      "position": 67
+      "position": 67,
+      "positionsGained": 4
     },
     {
       "id": 1440933512,
@@ -18504,10 +18504,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/45/87/544587c8-3f71-8484-3fdb-186a7d7b7326/00843930013609.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -16,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/45/87/544587c8-3f71-8484-3fdb-186a7d7b7326/00843930013609.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 68
+      "position": 68,
+      "positionsGained": -16
     },
     {
       "id": 1440748840,
@@ -18726,10 +18726,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/27/f4/b227f473-75fd-f557-17ac-90fb92fc2c49/06UMGIM11830.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b2/27/f4/b227f473-75fd-f557-17ac-90fb92fc2c49/06UMGIM11830.rgb.jpg/512x512cc.webp",
       "artist": "Fall Out Boy",
-      "position": 69
+      "position": 69,
+      "positionsGained": -9
     },
     {
       "id": 1771701881,
@@ -19012,10 +19012,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/3d/e5/5c3de510-1123-0da6-9531-318d9597159c/5056167107347_Cover.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/3d/e5/5c3de510-1123-0da6-9531-318d9597159c/5056167107347_Cover.jpg/512x512cc.webp",
       "artist": "Lauv",
-      "position": 70
+      "position": 70,
+      "positionsGained": -4
     },
     {
       "id": 1617908569,
@@ -19250,10 +19250,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2d/54/70/2d5470e7-ab60-f062-7ac8-e950e9726cba/22UMGIM37171.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2d/54/70/2d5470e7-ab60-f062-7ac8-e950e9726cba/22UMGIM37171.rgb.jpg/512x512cc.webp",
       "artist": "Imagine Dragons",
-      "position": 71
+      "position": 71,
+      "positionsGained": -3
     },
     {
       "id": 1690839749,
@@ -19616,10 +19616,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9f/3c/0a/9f3c0a60-f9e0-a34e-60e5-0be1f182896b/23UMGIM63932.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 26,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9f/3c/0a/9f3c0a60-f9e0-a34e-60e5-0be1f182896b/23UMGIM63932.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 72
+      "position": 72,
+      "positionsGained": -14
     },
     {
       "id": 1256748719,
@@ -19838,10 +19838,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/34/f9/4634f93f-5bb4-52c5-fb61-f0ff57e348b7/814908024064.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/34/f9/4634f93f-5bb4-52c5-fb61-f0ff57e348b7/814908024064.jpg/512x512cc.webp",
       "artist": "The Hunna",
-      "position": 73
+      "position": 73,
+      "positionsGained": -10
     },
     {
       "id": 1502298673,
@@ -20108,10 +20108,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9f/5b/8b/9f5b8bcb-8edf-c065-b25d-3872b0d50d92/19UMGIM85967.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9f/5b/8b/9f5b8bcb-8edf-c065-b25d-3872b0d50d92/19UMGIM85967.rgb.jpg/512x512cc.webp",
       "artist": "OneRepublic",
-      "position": 74
+      "position": 74,
+      "positionsGained": -1
     },
     {
       "id": 1529959055,
@@ -20302,9 +20302,9 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7d/8c/0c/7d8c0ce3-f1cf-26d3-cb30-a790baf3a026/886448711810.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7d/8c/0c/7d8c0ce3-f1cf-26d3-cb30-a790baf3a026/886448711810.jpg/512x512cc.webp",
-      "position": 75
+      "position": 75,
+      "positionsGained": -6
     },
     {
       "id": 1440880255,
@@ -20571,10 +20571,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/0f/fa/0a0ffabf-43c3-c076-6d33-132c65859b33/17UMGIM86564.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/0f/fa/0a0ffabf-43c3-c076-6d33-132c65859b33/17UMGIM86564.rgb.jpg/512x512cc.webp",
       "artist": "Halsey",
-      "position": 76
+      "position": 76,
+      "positionsGained": -1
     },
     {
       "id": 1479627997,
@@ -20841,10 +20841,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/22/b3/2d22b3a8-2666-d609-443f-dc6e348c7ef6/19UMGIM75011.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/22/b3/2d22b3a8-2666-d609-443f-dc6e348c7ef6/19UMGIM75011.rgb.jpg/512x512cc.webp",
       "artist": "Halsey",
-      "position": 77
+      "position": 77,
+      "positionsGained": 2
     },
     {
       "id": 1609146131,
@@ -21223,10 +21223,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/86/e1/fc/86e1fc10-e593-0568-dc18-2cc2ae06e09b/19UMGIM16007.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 40,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/86/e1/fc/86e1fc10-e593-0568-dc18-2cc2ae06e09b/19UMGIM16007.rgb.jpg/512x512cc.webp",
       "artist": "Juice WRLD",
-      "position": 78
+      "position": 78,
+      "positionsGained": 40
     },
     {
       "id": 1526031437,
@@ -21445,10 +21445,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bd/9b/06/bd9b06e4-d9e3-a471-a3e6-663b42e950cf/20UMGIM66717.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bd/9b/06/bd9b06e4-d9e3-a471-a3e6-663b42e950cf/20UMGIM66717.rgb.jpg/512x512cc.webp",
       "artist": "DaBaby",
-      "position": 79
+      "position": 79,
+      "positionsGained": 4
     },
     {
       "id": 1440873107,
@@ -21683,10 +21683,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1f/fa/09/1ffa092f-f52f-4a66-7d10-4cc5982dc747/12UMGIM46901.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1f/fa/09/1ffa092f-f52f-4a66-7d10-4cc5982dc747/12UMGIM46901.rgb.jpg/512x512cc.webp",
       "artist": "Imagine Dragons",
-      "position": 80
+      "position": 80,
+      "positionsGained": -3
     },
     {
       "id": 1440909016,
@@ -22145,10 +22145,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1c/11/bb/1c11bbb9-ef71-9765-ec68-58cb73576b6e/17UM1IM33558.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1c/11/bb/1c11bbb9-ef71-9765-ec68-58cb73576b6e/17UM1IM33558.rgb.jpg/512x512cc.webp",
       "artist": "The Score",
-      "position": 81
+      "position": 81,
+      "positionsGained": -11
     },
     {
       "id": 1768728131,
@@ -22287,10 +22287,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/25/d9/5b25d98e-3734-a7fd-c198-69ffd088d10f/24UMGIM94240.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 40,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/25/d9/5b25d98e-3734-a7fd-c198-69ffd088d10f/24UMGIM94240.rgb.jpg/512x512cc.webp",
       "artist": "The Cure",
-      "position": 82
+      "position": 82,
+      "positionsGained": 40
     },
     {
       "id": 1545457139,
@@ -22621,10 +22621,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7d/36/53/7d36532b-0e8c-90d3-3dbc-b2239d1ad0ad/20UM1IM15658.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 44,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7d/36/53/7d36532b-0e8c-90d3-3dbc-b2239d1ad0ad/20UM1IM15658.rgb.jpg/512x512cc.webp",
       "artist": "Eminem",
-      "position": 83
+      "position": 83,
+      "positionsGained": 9
     },
     {
       "id": 1654311505,
@@ -22843,10 +22843,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/81/d8/f1/81d8f14f-f8b9-107b-5aef-5587833e4f42/093624858775.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/81/d8/f1/81d8f14f-f8b9-107b-5aef-5587833e4f42/093624858775.jpg/512x512cc.webp",
       "artist": "Nessa Barrett",
-      "position": 84
+      "position": 84,
+      "positionsGained": -3
     },
     {
       "id": 1445725433,
@@ -23017,10 +23017,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/24/e1/6324e131-0034-4753-9cc6-ade1da39a4a8/886447471074.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 30,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/24/e1/6324e131-0034-4753-9cc6-ade1da39a4a8/886447471074.jpg/512x512cc.webp",
       "artist": "The Chainsmokers",
-      "position": 85
+      "position": 85,
+      "positionsGained": 30
     },
     {
       "id": 698152376,
@@ -23207,10 +23207,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/fb/23/56fb23e5-0965-e191-b301-19c5090060f4/825646402335.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/fb/23/56fb23e5-0965-e191-b301-19c5090060f4/825646402335.jpg/512x512cc.webp",
       "artist": "James Blunt",
-      "position": 86
+      "position": 86,
+      "positionsGained": -1
     },
     {
       "id": 1767753621,
@@ -23525,10 +23525,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/2c/ce/8b2cced1-ef53-ae9f-df26-5c5d8ad0009e/24UMGIM70968.rgb.jpg/512x512bf.webp"
         }
       ],
-      "positionsGained": 7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/2c/ce/8b2cced1-ef53-ae9f-df26-5c5d8ad0009e/24UMGIM70968.rgb.jpg/512x512bf.webp",
       "artist": "Eminem",
-      "position": 87
+      "position": 87,
+      "positionsGained": 7
     },
     {
       "id": 1440862403,
@@ -23763,10 +23763,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8a/bb/b8/8abbb875-e377-2156-e768-9cf3912faba2/00602537276257.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8a/bb/b8/8abbb875-e377-2156-e768-9cf3912faba2/00602537276257.rgb.jpg/512x512cc.webp",
       "artist": "Woodkid",
-      "position": 88
+      "position": 88,
+      "positionsGained": 1
     },
     {
       "id": 1657479418,
@@ -24001,10 +24001,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/15/94/dc/1594dc78-a927-f905-9e68-da3621bc3dc4/197187412297.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/15/94/dc/1594dc78-a927-f905-9e68-da3621bc3dc4/197187412297.jpg/512x512cc.webp",
       "artist": "Freya Ridings",
-      "position": 89
+      "position": 89,
+      "positionsGained": 7
     },
     {
       "id": 1440866782,
@@ -24303,10 +24303,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f7/76/f4/f776f482-406b-301a-4145-14617d0b8cf5/00606949062927.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 26,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f7/76/f4/f776f482-406b-301a-4145-14617d0b8cf5/00606949062927.rgb.jpg/512x512cc.webp",
       "artist": "Eminem",
-      "position": 90
+      "position": 90,
+      "positionsGained": 26
     },
     {
       "id": 1437948883,
@@ -24557,10 +24557,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3f/80/a8/3f80a8ef-5409-42ac-c126-c7354698c7fc/18UMGIM65849.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3f/80/a8/3f80a8ef-5409-42ac-c126-c7354698c7fc/18UMGIM65849.rgb.jpg/512x512cc.webp",
       "artist": "Imagine Dragons",
-      "position": 91
+      "position": 91,
+      "positionsGained": 0
     },
     {
       "id": 1239870801,
@@ -24795,10 +24795,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/5d/26/6e5d26fd-8123-d7c1-9c40-1c708023c4e7/190295783853.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 16,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/5d/26/6e5d26fd-8123-d7c1-9c40-1c708023c4e7/190295783853.jpg/512x512cc.webp",
       "artist": "James Blunt",
-      "position": 92
+      "position": 92,
+      "positionsGained": 16
     },
     {
       "id": 1747716712,
@@ -24985,10 +24985,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/b1/04/c9b104fd-8fc4-a560-365f-97d46033599f/5021732385253.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/b1/04/c9b104fd-8fc4-a560-365f-97d46033599f/5021732385253.jpg/512x512cc.webp",
       "artist": "James Blunt",
-      "position": 93
+      "position": 93,
+      "positionsGained": -6
     },
     {
       "id": 1648119589,
@@ -25159,10 +25159,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/77/4f/73/774f73fa-0fdc-991d-6199-d51428e182e2/802644435466.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/77/4f/73/774f73fa-0fdc-991d-6199-d51428e182e2/802644435466.jpg/512x512cc.webp",
       "artist": "Empyre",
-      "position": 94
+      "position": 94,
+      "positionsGained": -10
     },
     {
       "id": 1440933849,
@@ -25413,10 +25413,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/16/42/ba1642a8-0c75-a83d-3b9c-8c2eba140dc5/00843930033133.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -17,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/16/42/ba1642a8-0c75-a83d-3b9c-8c2eba140dc5/00843930033133.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 95
+      "position": 95,
+      "positionsGained": -17
     },
     {
       "id": 1452852431,
@@ -25747,10 +25747,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/bf/10/8bbf10dc-5dcb-9b81-6ec2-83341286ff72/00602498646717.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/bf/10/8bbf10dc-5dcb-9b81-6ec2-83341286ff72/00602498646717.rgb.jpg/512x512cc.webp",
       "artist": "Eminem",
-      "position": 96
+      "position": 96,
+      "positionsGained": 3
     },
     {
       "id": 1649973108,
@@ -26017,10 +26017,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2d/ae/06/2dae0610-2438-71d0-1c99-eb76352367c2/22UM1IM11045.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 43,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2d/ae/06/2dae0610-2438-71d0-1c99-eb76352367c2/22UM1IM11045.rgb.jpg/512x512cc.webp",
       "artist": "Ellie Goulding",
-      "position": 97
+      "position": 97,
+      "positionsGained": 43
     },
     {
       "id": 1440924803,
@@ -26239,10 +26239,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bf/32/b6/bf32b6aa-125b-64f1-5b5d-941ac2a25799/00843930001606.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -18,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bf/32/b6/bf32b6aa-125b-64f1-5b5d-941ac2a25799/00843930001606.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 98
+      "position": 98,
+      "positionsGained": -18
     },
     {
       "id": 1716102849,
@@ -26477,10 +26477,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1b/9a/d3/1b9ad377-0346-7c99-bbdd-6dbbaf0d1107/196871542654.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1b/9a/d3/1b9ad377-0346-7c99-bbdd-6dbbaf0d1107/196871542654.jpg/512x512cc.webp",
       "artist": "Tate McRae",
-      "position": 99
+      "position": 99,
+      "positionsGained": -11
     },
     {
       "id": 1651691458,
@@ -26683,10 +26683,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/26/4f/d2/264fd23a-66a4-5aa6-8617-bd0afcf0d824/22CRGIM31777.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/26/4f/d2/264fd23a-66a4-5aa6-8617-bd0afcf0d824/22CRGIM31777.rgb.jpg/512x512cc.webp",
       "artist": "Pierce the Veil",
-      "position": 100
+      "position": 100,
+      "positionsGained": -5
     },
     {
       "id": 1477361268,
@@ -26873,10 +26873,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/eb/7e/9f/eb7e9f7e-8fed-7e65-d8f1-4a23303b9b2b/190295361280.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 13,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/eb/7e/9f/eb7e9f7e-8fed-7e65-d8f1-4a23303b9b2b/190295361280.jpg/512x512cc.webp",
       "artist": "James Blunt",
-      "position": 101
+      "position": 101,
+      "positionsGained": 13
     },
     {
       "id": 1440548828,
@@ -27047,10 +27047,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/be/57/d3/be57d30e-8fc6-d59c-002b-43c4c200b89c/193428126183.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -12,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/be/57/d3/be57d30e-8fc6-d59c-002b-43c4c200b89c/193428126183.jpg/512x512cc.webp",
       "artist": "Daniel Di Angelo",
-      "position": 102
+      "position": 102,
+      "positionsGained": -12
     },
     {
       "id": 1615584999,
@@ -27269,10 +27269,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/512x512cc.webp",
       "artist": "Harry Styles",
-      "position": 103
+      "position": 103,
+      "positionsGained": 6
     },
     {
       "id": 1640116126,
@@ -27555,10 +27555,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/68/87/05/688705e6-ff03-16f6-2509-defaeea662be/093624875611.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -18,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/68/87/05/688705e6-ff03-16f6-2509-defaeea662be/093624875611.jpg/512x512cc.webp",
       "artist": "Red Hot Chili Peppers",
-      "position": 104
+      "position": 104,
+      "positionsGained": -18
     },
     {
       "id": 1574728938,
@@ -27665,10 +27665,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/30/a7/ae30a7d4-3bc4-fec4-d5cf-a21f24e98e03/888915751855.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/30/a7/ae30a7d4-3bc4-fec4-d5cf-a21f24e98e03/888915751855.jpg/512x512cc.webp",
       "artist": "Trevor Daniel",
-      "position": 105
+      "position": 105,
+      "positionsGained": -1
     },
     {
       "id": 1553380833,
@@ -27855,10 +27855,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/38/87/c23887b2-b0db-6962-61ac-203f801c5fa3/21UMGIM08880.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 22,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/38/87/c23887b2-b0db-6962-61ac-203f801c5fa3/21UMGIM08880.rgb.jpg/512x512cc.webp",
       "artist": "NF",
-      "position": 106
+      "position": 106,
+      "positionsGained": 22
     },
     {
       "id": 1440826418,
@@ -28125,10 +28125,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/36/55/ae3655f6-2e9e-8261-e1d8-db09739f4b6e/15UMGIM28494.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/36/55/ae3655f6-2e9e-8261-e1d8-db09739f4b6e/15UMGIM28494.rgb.jpg/512x512cc.webp",
       "artist": "Halsey",
-      "position": 107
+      "position": 107,
+      "positionsGained": -14
     },
     {
       "id": 1582274783,
@@ -28315,10 +28315,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/63/06/ce6306bb-5830-af8f-8ebd-4eb7d3c14e1e/21UMGIM26092.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/63/06/ce6306bb-5830-af8f-8ebd-4eb7d3c14e1e/21UMGIM26092.rgb.jpg/512x512cc.webp",
       "artist": "Olivia Rodrigo",
-      "position": 108
+      "position": 108,
+      "positionsGained": -6
     },
     {
       "id": 1527188366,
@@ -28441,10 +28441,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0e/46/4b/0e464b5c-d563-9bf4-24ca-6da8952482f3/20UMGIM70086.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0e/46/4b/0e464b5c-d563-9bf4-24ca-6da8952482f3/20UMGIM70086.rgb.jpg/512x512cc.webp",
       "artist": "FLETCHER",
-      "position": 109
+      "position": 109,
+      "positionsGained": -9
     },
     {
       "id": 829909653,
@@ -28599,10 +28599,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/60/90/ad/6090adc3-8863-861d-afcc-23c55c6fe5da/dj.vmtulfyu.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 22,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/60/90/ad/6090adc3-8863-861d-afcc-23c55c6fe5da/dj.vmtulfyu.jpg/512x512cc.webp",
       "artist": "Coldplay",
-      "position": 110
+      "position": 110,
+      "positionsGained": 22
     },
     {
       "id": 1435482172,
@@ -28869,10 +28869,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b4/35/dc/b435dcd6-1feb-b96f-46ce-9517b06c9e52/00602577021664.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 20,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b4/35/dc/b435dcd6-1feb-b96f-46ce-9517b06c9e52/00602577021664.rgb.jpg/512x512cc.webp",
       "artist": "LANY",
-      "position": 111
+      "position": 111,
+      "positionsGained": -5
     },
     {
       "id": 1668484895,
@@ -29091,10 +29091,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/08/42/fb0842b6-da12-f856-2bc7-fe8029dc80c2/093624856634.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -15,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/08/42/fb0842b6-da12-f856-2bc7-fe8029dc80c2/093624856634.jpg/512x512cc.webp",
       "artist": "LINKIN PARK",
-      "position": 112
+      "position": 112,
+      "positionsGained": -15
     },
     {
       "id": 1729230250,
@@ -29265,10 +29265,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f6/70/1c/f6701c37-b467-97f3-f753-b86e971d527a/196871778343.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f6/70/1c/f6701c37-b467-97f3-f753-b86e971d527a/196871778343.jpg/512x512cc.webp",
       "artist": "girl in red",
-      "position": 113
+      "position": 113,
+      "positionsGained": 10
     },
     {
       "id": 1574727162,
@@ -29439,10 +29439,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/4c/6e/c14c6e79-1ef1-c820-1976-095f16d6f912/808391076259.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/4c/6e/c14c6e79-1ef1-c820-1976-095f16d6f912/808391076259.jpg/512x512cc.webp",
       "artist": "Trevor Daniel",
-      "position": 114
+      "position": 114,
+      "positionsGained": 10
     },
     {
       "id": 1533345318,
@@ -29677,10 +29677,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d5/f0/d2/d5f0d270-fc16-5691-d83e-917c067a6561/20UMGIM83351.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d5/f0/d2/d5f0d270-fc16-5691-d83e-917c067a6561/20UMGIM83351.rgb.jpg/512x512cc.webp",
       "artist": "Shawn Mendes",
-      "position": 115
+      "position": 115,
+      "positionsGained": -10
     },
     {
       "id": 1452693515,
@@ -29899,10 +29899,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e4/0c/8e/e40c8e78-987e-0114-43ea-5caf4d442a85/18CRGIM07197.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e4/0c/8e/e40c8e78-987e-0114-43ea-5caf4d442a85/18CRGIM07197.rgb.jpg/512x512cc.webp",
       "artist": "I Prevail",
-      "position": 116
+      "position": 116,
+      "positionsGained": -9
     },
     {
       "id": 1570349614,
@@ -30089,10 +30089,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/34/9b/d0349b33-35fb-8913-8755-08b6a1bdd382/21UMGIM47740.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/34/9b/d0349b33-35fb-8913-8755-08b6a1bdd382/21UMGIM47740.rgb.jpg/512x512cc.webp",
       "artist": "Chris Isaak",
-      "position": 117
+      "position": 117,
+      "positionsGained": 2
     },
     {
       "id": 1690839749,
@@ -30455,10 +30455,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9f/3c/0a/9f3c0a60-f9e0-a34e-60e5-0be1f182896b/23UMGIM63932.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -20,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9f/3c/0a/9f3c0a60-f9e0-a34e-60e5-0be1f182896b/23UMGIM63932.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 118
+      "position": 118,
+      "positionsGained": -20
     },
     {
       "id": 1411625594,
@@ -30661,10 +30661,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/512x512cc.webp",
       "artist": "Imagine Dragons",
-      "position": 119
+      "position": 119,
+      "positionsGained": -2
     },
     {
       "id": 942088604,
@@ -30915,10 +30915,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/39/4c/dc394c96-9ced-28fe-d584-332551c02e6b/075679933065.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/39/4c/dc394c96-9ced-28fe-d584-332551c02e6b/075679933065.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 120
+      "position": 120,
+      "positionsGained": -19
     },
     {
       "id": 1616908862,
@@ -31137,10 +31137,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/04/99/55/04995508-c4d6-4c5a-79fe-cc71e53a34ac/22UMGIM33632.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/04/99/55/04995508-c4d6-4c5a-79fe-cc71e53a34ac/22UMGIM33632.rgb.jpg/512x512cc.webp",
       "artist": "Lauv",
-      "position": 121
+      "position": 121,
+      "positionsGained": 4
     },
     {
       "id": 714586416,
@@ -31327,10 +31327,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/0e/ed/d10eed7e-aa05-0244-9b74-ccb9fccbad0c/075678969850.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -12,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/0e/ed/d10eed7e-aa05-0244-9b74-ccb9fccbad0c/075678969850.jpg/512x512cc.webp",
       "artist": "James Blunt",
-      "position": 122
+      "position": 122,
+      "positionsGained": -12
     },
     {
       "id": 1592176157,
@@ -31453,10 +31453,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/9f/fd/3c9ffdba-f847-4af1-2793-5bd8e69a551c/886449637492.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/9f/fd/3c9ffdba-f847-4af1-2793-5bd8e69a551c/886449637492.jpg/512x512cc.webp",
       "artist": "Trevor Daniel",
-      "position": 123
+      "position": 123,
+      "positionsGained": -10
     },
     {
       "id": 1568159069,
@@ -31883,10 +31883,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/20/d8/ba20d835-45b4-eea6-4089-5ea4ae3d5829/21UMGIM44150.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -21,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/20/d8/ba20d835-45b4-eea6-4089-5ea4ae3d5829/21UMGIM44150.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 124
+      "position": 124,
+      "positionsGained": -21
     },
     {
       "id": 1574726909,
@@ -31993,10 +31993,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/e2/bb/02e2bbef-1d39-da11-5381-50653edada4c/888915857533.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/e2/bb/02e2bbef-1d39-da11-5381-50653edada4c/888915857533.jpg/512x512cc.webp",
       "artist": "Trevor Daniel",
-      "position": 125
+      "position": 125,
+      "positionsGained": -5
     },
     {
       "id": 1545457139,
@@ -32263,10 +32263,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7d/36/53/7d36532b-0e8c-90d3-3dbc-b2239d1ad0ad/20UM1IM15658.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7d/36/53/7d36532b-0e8c-90d3-3dbc-b2239d1ad0ad/20UM1IM15658.rgb.jpg/512x512cc.webp",
       "artist": "Eminem",
-      "position": 126
+      "position": 126,
+      "positionsGained": 1
     },
     {
       "id": 1591302526,
@@ -32469,10 +32469,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/76/fe/ac76fe04-1cce-512a-28aa-d5087f45a769/21UMGIM61686.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -15,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/76/fe/ac76fe04-1cce-512a-28aa-d5087f45a769/21UMGIM61686.rgb.jpg/512x512cc.webp",
       "artist": "LANY",
-      "position": 127
+      "position": 127,
+      "positionsGained": -15
     },
     {
       "id": 1776742570,
@@ -32627,10 +32627,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/97/a8/5397a8df-b197-6eae-8b53-a4c871563a54/93624864394.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 15,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/97/a8/5397a8df-b197-6eae-8b53-a4c871563a54/93624864394.jpg/512x512cc.webp",
       "artist": "Joji",
-      "position": 128
+      "position": 128,
+      "positionsGained": 15
     },
     {
       "id": 1762471747,
@@ -32929,10 +32929,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/2a/00/672a00c1-4ef3-afc0-fff0-66bc1359c458/24UMGIM86335.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/2a/00/672a00c1-4ef3-afc0-fff0-66bc1359c458/24UMGIM86335.rgb.jpg/512x512cc.webp",
       "artist": "Post Malone",
-      "position": 129
+      "position": 129,
+      "positionsGained": 4
     },
     {
       "id": 1713845538,
@@ -33295,10 +33295,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/35/6c/8e356cc2-0be4-b83b-d29e-b578623df2ac/23UM1IM34052.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/35/6c/8e356cc2-0be4-b83b-d29e-b578623df2ac/23UM1IM34052.rgb.jpg/512x512cc.webp",
       "artist": "Taylor Swift",
-      "position": 130
+      "position": 130,
+      "positionsGained": -19
     },
     {
       "id": 282960957,
@@ -33469,10 +33469,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/80/07/23/80072391-3543-cdb9-e298-08d5f0595f41/dj.uyepaoyc.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/80/07/23/80072391-3543-cdb9-e298-08d5f0595f41/dj.uyepaoyc.jpg/512x512cc.webp",
       "artist": "Men At Work",
-      "position": 131
+      "position": 131,
+      "positionsGained": 5
     },
     {
       "id": 1444896617,
@@ -33579,10 +33579,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/d8/0f/d6d80fbc-c06b-0e29-8495-529f8ebdcc53/00602547731050.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/d8/0f/d6d80fbc-c06b-0e29-8495-529f8ebdcc53/00602547731050.rgb.jpg/512x512cc.webp",
       "artist": "LANY",
-      "position": 132
+      "position": 132,
+      "positionsGained": 2
     },
     {
       "id": 1226034336,
@@ -33753,10 +33753,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/5e/aa/3d5eaaa3-9a86-c264-5cd5-7fac83f99a59/886446451978.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 15,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/5e/aa/3d5eaaa3-9a86-c264-5cd5-7fac83f99a59/886446451978.jpg/512x512cc.webp",
       "artist": "Harry Styles",
-      "position": 133
+      "position": 133,
+      "positionsGained": 15
     },
     {
       "id": 1795512297,
@@ -33959,10 +33959,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/a3/e9/c9a3e987-3952-a6ac-7975-680f2033e660/25UMGIM10586.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 16,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/a3/e9/c9a3e987-3952-a6ac-7975-680f2033e660/25UMGIM10586.rgb.jpg/512x512cc.webp",
       "artist": "Sabrina Carpenter",
-      "position": 134
+      "position": 134,
+      "positionsGained": 16
     },
     {
       "id": 1736051351,
@@ -34213,10 +34213,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/c1/9c/a5c19c62-d641-93b4-2800-e74778569f5f/093624852483.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/c1/9c/a5c19c62-d641-93b4-2800-e74778569f5f/093624852483.jpg/512x512cc.webp",
       "artist": "Benson Boone",
-      "position": 135
+      "position": 135,
+      "positionsGained": -14
     },
     {
       "id": 590431776,
@@ -34419,10 +34419,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/a7/7f/53a77fab-c54c-a57b-8130-248fc12d0c80/093624948995.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/a7/7f/53a77fab-c54c-a57b-8130-248fc12d0c80/093624948995.jpg/512x512cc.webp",
       "artist": "LINKIN PARK",
-      "position": 136
+      "position": 136,
+      "positionsGained": -7
     },
     {
       "id": 1786046760,
@@ -34673,10 +34673,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/de/8f/f9de8f88-be31-96da-19e9-f559a2c260c1/093624834113.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/de/8f/f9de8f88-be31-96da-19e9-f559a2c260c1/093624834113.jpg/512x512cc.webp",
       "artist": "Nessa Barrett",
-      "position": 137
+      "position": 137,
+      "positionsGained": 4
     },
     {
       "id": 1760649653,
@@ -35343,10 +35343,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/5b/b4/a15bb48e-be43-9736-965e-d8d4b4625da0/819.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -12,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/5b/b4/a15bb48e-be43-9736-965e-d8d4b4625da0/819.jpg/512x512cc.webp",
       "artist": "Kris Bowers",
-      "position": 138
+      "position": 138,
+      "positionsGained": -12
     },
     {
       "id": 1435482172,
@@ -35501,10 +35501,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b4/35/dc/b435dcd6-1feb-b96f-46ce-9517b06c9e52/00602577021664.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b4/35/dc/b435dcd6-1feb-b96f-46ce-9517b06c9e52/00602577021664.rgb.jpg/512x512cc.webp",
       "artist": "LANY",
-      "position": 139
+      "position": 139,
+      "positionsGained": -8
     },
     {
       "id": 1691828042,
@@ -35707,10 +35707,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1a/a3/96/1aa39602-c5d8-a019-4079-54cdf9c36da3/22UM1IM44924.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1a/a3/96/1aa39602-c5d8-a019-4079-54cdf9c36da3/22UM1IM44924.rgb.jpg/512x512cc.webp",
       "artist": "Gracie Abrams",
-      "position": 140
+      "position": 140,
+      "positionsGained": -3
     },
     {
       "id": 1642385548,
@@ -35929,10 +35929,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1c/d5/40/1cd5401d-1dd4-3dbc-2750-f618672bb1f2/21UMGIM35852.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1c/d5/40/1cd5401d-1dd4-3dbc-2750-f618672bb1f2/21UMGIM35852.rgb.jpg/512x512cc.webp",
       "artist": "Halsey",
-      "position": 141
+      "position": 141,
+      "positionsGained": 1
     },
     {
       "id": 1441345530,
@@ -36135,10 +36135,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/39/1e/b0391e57-c76f-34a1-9d89-b2b3dcd8c3d9/18UMGIM74084.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/39/1e/b0391e57-c76f-34a1-9d89-b2b3dcd8c3d9/18UMGIM74084.rgb.jpg/512x512cc.webp",
       "artist": "Freya Ridings",
-      "position": 142
+      "position": 142,
+      "positionsGained": 2
     },
     {
       "id": 1434770366,
@@ -36357,10 +36357,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/f8/88/58f88801-2fc9-4600-a07f-425bb94315c8/00602577046223.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/f8/88/58f88801-2fc9-4600-a07f-425bb94315c8/00602577046223.rgb.jpg/512x512cc.webp",
       "artist": "Eminem",
-      "position": 143
+      "position": 143,
+      "positionsGained": -8
     },
     {
       "id": 1575380812,
@@ -36563,10 +36563,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/33/ab/e833ab29-222b-b9c2-62a7-26879b7916b7/5056167164982_1.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/33/ab/e833ab29-222b-b9c2-62a7-26879b7916b7/5056167164982_1.jpg/512x512cc.webp",
       "artist": "The Wombats",
-      "position": 144
+      "position": 144,
+      "positionsGained": -14
     },
     {
       "id": 1593913699,
@@ -36769,10 +36769,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/a0/9e/4da09ed2-9bf7-8ca8-ccc7-e5adf6921970/21UM1IM35893.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/a0/9e/4da09ed2-9bf7-8ca8-ccc7-e5adf6921970/21UM1IM35893.rgb.jpg/512x512cc.webp",
       "artist": "Gracie Abrams",
-      "position": 145
+      "position": 145,
+      "positionsGained": 2
     },
     {
       "id": 1611061061,
@@ -36975,10 +36975,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/db/80/d7db80e0-c9fa-1e32-cf86-bb786f3b376d/21UMGIM65173.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/db/80/d7db80e0-c9fa-1e32-cf86-bb786f3b376d/21UMGIM65173.rgb.jpg/512x512cc.webp",
       "artist": "Sigrid",
-      "position": 146
+      "position": 146,
+      "positionsGained": -8
     },
     {
       "id": 1293229669,
@@ -37197,10 +37197,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/e2/1b/a8e21b3b-9c8d-2974-2318-6bcd4c9d2370/075679884336.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/e2/1b/a8e21b3b-9c8d-2974-2318-6bcd4c9d2370/075679884336.jpg/512x512cc.webp",
       "artist": "Charlie Puth",
-      "position": 147
+      "position": 147,
+      "positionsGained": -8
     },
     {
       "id": 1440892227,
@@ -37467,10 +37467,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5c/57/e4/5c57e46a-0950-7ebd-8010-28453c1c0055/16UMGIM51723.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5c/57/e4/5c57e46a-0950-7ebd-8010-28453c1c0055/16UMGIM51723.rgb.jpg/512x512cc.webp",
       "artist": "Shawn Mendes",
-      "position": 148
+      "position": 148,
+      "positionsGained": 4
     },
     {
       "id": 1445224743,
@@ -37641,10 +37641,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/26/6a/b5/266ab5dd-d307-89de-61f6-ba49183da0ab/00602577144554.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/26/6a/b5/266ab5dd-d307-89de-61f6-ba49183da0ab/00602577144554.rgb.jpg/512x512cc.webp",
       "artist": "American Authors",
-      "position": 149
+      "position": 149,
+      "positionsGained": -4
     },
     {
       "id": 1440911650,
@@ -37847,10 +37847,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ce/3c/68/ce3c684e-b147-d580-b2ea-8655a854ebce/06UMGIM00853.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ce/3c/68/ce3c684e-b147-d580-b2ea-8655a854ebce/06UMGIM00853.rgb.jpg/512x512cc.webp",
       "artist": "The Cranberries",
-      "position": 150
+      "position": 150,
+      "positionsGained": 1
     },
     {
       "id": 1440868329,
@@ -37957,10 +37957,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ad/ce/f3/adcef36b-5239-201e-adf9-1d8b3098bd0f/00602557010190.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ad/ce/f3/adcef36b-5239-201e-adf9-1d8b3098bd0f/00602557010190.rgb.jpg/512x512cc.webp",
       "artist": "LANY",
-      "position": 151
+      "position": 151,
+      "positionsGained": -2
     },
     {
       "id": 1633318292,
@@ -38163,10 +38163,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7e/5f/22/7e5f2239-6143-7cf4-dfe1-d9b53d47c4c0/075679736307.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7e/5f/22/7e5f2239-6143-7cf4-dfe1-d9b53d47c4c0/075679736307.jpg/512x512cc.webp",
       "artist": "Charlie Puth",
-      "position": 152
+      "position": 152,
+      "positionsGained": -6
     },
     {
       "id": 1629105248,
@@ -38417,10 +38417,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/35/9e/34/359e3433-ae1a-2e8c-b01f-1a5e232ac8a5/21CRGIM27443.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/35/9e/34/359e3433-ae1a-2e8c-b01f-1a5e232ac8a5/21CRGIM27443.rgb.jpg/512x512cc.webp",
       "artist": "I Prevail",
-      "position": 153
+      "position": 153,
+      "positionsGained": 2
     },
     {
       "id": 1772129855,
@@ -38511,10 +38511,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/d5/cd/ffd5cd54-a66c-3ec9-43a1-f46e575edff0/843357185170_ilovedyouEPcover.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/d5/cd/ffd5cd54-a66c-3ec9-43a1-f46e575edff0/843357185170_ilovedyouEPcover.jpg/512x512cc.webp",
       "artist": "LANY",
-      "position": 154
+      "position": 154,
+      "positionsGained": -1
     },
     {
       "id": 1440837838,
@@ -38605,10 +38605,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/12/ab/39/12ab3924-e407-d0d0-f5ec-3245eaceb811/15UMGIM16550.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/12/ab/39/12ab3924-e407-d0d0-f5ec-3245eaceb811/15UMGIM16550.rgb.jpg/512x512cc.webp",
       "artist": "Halsey",
-      "position": 155
+      "position": 155,
+      "positionsGained": 2
     },
     {
       "id": 1693992081,
@@ -38747,10 +38747,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/7b/30/3a7b30a1-2535-3585-6497-8a3a545cc624/093624855033.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/7b/30/3a7b30a1-2535-3585-6497-8a3a545cc624/093624855033.jpg/512x512cc.webp",
       "artist": "Nessa Barrett",
-      "position": 156
+      "position": 156,
+      "positionsGained": 2
     },
     {
       "id": 1528118058,
@@ -39081,10 +39081,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/08/cb/2508cb9d-5c9c-0689-8fc5-235100fe681f/192641548086_Cover.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/08/cb/2508cb9d-5c9c-0689-8fc5-235100fe681f/192641548086_Cover.jpg/512x512cc.webp",
       "artist": "Lil Dicky",
-      "position": 157
+      "position": 157,
+      "positionsGained": -3
     },
     {
       "id": 1761182577,
@@ -39287,10 +39287,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/07/3b/96073b55-8e58-ef6e-6e81-2d751ac83ed8/24UMGIM83490.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/07/3b/96073b55-8e58-ef6e-6e81-2d751ac83ed8/24UMGIM83490.rgb.jpg/512x512cc.webp",
       "artist": "Shawn Mendes",
-      "position": 158
+      "position": 158,
+      "positionsGained": 9
     },
     {
       "id": 1622045624,
@@ -39669,10 +39669,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3e/04/eb/3e04ebf6-370f-f59d-ec84-2c2643db92f1/196626945068.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3e/04/eb/3e04ebf6-370f-f59d-ec84-2c2643db92f1/196626945068.jpg/512x512cc.webp",
       "artist": "Bad Bunny",
-      "position": 159
+      "position": 159,
+      "positionsGained": -3
     },
     {
       "id": 1441572157,
@@ -39939,10 +39939,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/2a/f3/3d2af348-220d-06fa-b20b-21dc339afc53/5054429135121.png/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/2a/f3/3d2af348-220d-06fa-b20b-21dc339afc53/5054429135121.png/512x512cc.webp",
       "artist": "ODESZA",
-      "position": 160
+      "position": 160,
+      "positionsGained": -1
     },
     {
       "id": 1455151397,
@@ -40225,10 +40225,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/cb/39/cdcb393c-14e6-786a-b120-320957c25699/886447501610.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/cb/39/cdcb393c-14e6-786a-b120-320957c25699/886447501610.jpg/512x512cc.webp",
       "artist": "Khalid",
-      "position": 161
+      "position": 161,
+      "positionsGained": -1
     },
     {
       "id": 1606809076,
@@ -40431,10 +40431,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/49/ec/6549ec2c-8e7f-7fc8-701f-199d6f0697dc/075679758781.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/49/ec/6549ec2c-8e7f-7fc8-701f-199d6f0697dc/075679758781.jpg/512x512cc.webp",
       "artist": "Jaymes Young",
-      "position": 162
+      "position": 162,
+      "positionsGained": -1
     },
     {
       "id": 1193701079,
@@ -40701,10 +40701,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/512x512cc.webp",
       "artist": "Ed Sheeran",
-      "position": 163
+      "position": 163,
+      "positionsGained": -1
     },
     {
       "id": 1481092579,
@@ -41131,10 +41131,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/f4/05/6ff40578-72c8-e9ed-5413-96dc4874cc86/886447932223.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/f4/05/6ff40578-72c8-e9ed-5413-96dc4874cc86/886447932223.jpg/512x512cc.webp",
       "artist": "Labrinth",
-      "position": 164
+      "position": 164,
+      "positionsGained": -1
     },
     {
       "id": 1470146332,
@@ -41273,10 +41273,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/32/74/7732746d-25e5-baae-b921-bad4a07d87b1/19UMGIM55524.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/32/74/7732746d-25e5-baae-b921-bad4a07d87b1/19UMGIM55524.rgb.jpg/512x512cc.webp",
       "artist": "J Balvin & Bad Bunny",
-      "position": 165
+      "position": 165,
+      "positionsGained": -1
     },
     {
       "id": 1746612301,
@@ -41527,10 +41527,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/2f/52/762f5210-15a9-a151-2462-9d608b425df7/24UMGIM54698.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/2f/52/762f5210-15a9-a151-2462-9d608b425df7/24UMGIM54698.rgb.jpg/512x512cc.webp",
       "artist": "ZAYN",
-      "position": 166
+      "position": 166,
+      "positionsGained": -1
     },
     {
       "id": 1560071303,
@@ -41797,10 +41797,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/be/ca/11beca85-d1fa-ff53-b0be-ca07a6c29deb/21UMGIM20318.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/be/ca/11beca85-d1fa-ff53-b0be-ca07a6c29deb/21UMGIM20318.rgb.jpg/512x512cc.webp",
       "artist": "KAROL G",
-      "position": 167
+      "position": 167,
+      "positionsGained": -1
     },
     {
       "id": 1653381058,
@@ -41987,10 +41987,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6d/9d/70/6d9d70c9-9ff3-167c-615a-13684c14a2e0/075679726544.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6d/9d/70/6d9d70c9-9ff3-167c-615a-13684c14a2e0/075679726544.jpg/512x512cc.webp",
       "artist": "Iggy Pop",
-      "position": 168
+      "position": 168,
+      "positionsGained": 0
     },
     {
       "id": 1485383702,
@@ -42241,10 +42241,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9f/58/7c/9f587c97-f0e9-e335-d8e2-60b8e2d62bad/19UMGIM90850.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9f/58/7c/9f587c97-f0e9-e335-d8e2-60b8e2d62bad/19UMGIM90850.rgb.jpg/512x512cc.webp",
       "artist": "Lewis Capaldi",
-      "position": 169
+      "position": 169,
+      "positionsGained": 0
     },
     {
       "id": 1440844189,
@@ -42463,10 +42463,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/82/d9/6b/82d96b1c-4cc7-99f7-edc6-d40655f3e270/00602547598721.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/82/d9/6b/82d96b1c-4cc7-99f7-edc6-d40655f3e270/00602547598721.rgb.jpg/512x512cc.webp",
       "artist": "Manuel Carrasco",
-      "position": 170
+      "position": 170,
+      "positionsGained": 0
     },
     {
       "id": 1544151369,
@@ -42637,10 +42637,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/fd/26/b1fd2651-9010-666d-c343-c1dc7a6ab09e/20UM1IM04132.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/fd/26/b1fd2651-9010-666d-c343-c1dc7a6ab09e/20UM1IM04132.rgb.jpg/512x512cc.webp",
       "artist": "Pablo López",
-      "position": 171
+      "position": 171,
+      "positionsGained": 0
     },
     {
       "id": 1579606428,
@@ -42891,10 +42891,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/5f/d3/7e5fd3b7-ec3f-7735-6379-efab531602a0/21UMGIM18808.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/5f/d3/7e5fd3b7-ec3f-7735-6379-efab531602a0/21UMGIM18808.rgb.jpg/512x512cc.webp",
       "artist": "Becky Hill",
-      "position": 172
+      "position": 172,
+      "positionsGained": 0
     },
     {
       "id": 1087172327,
@@ -43193,10 +43193,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/40/c4/1740c467-3fc5-d1b9-6a94-b45b445da794/886445750775.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/40/c4/1740c467-3fc5-d1b9-6a94-b45b445da794/886445750775.jpg/512x512cc.webp",
       "artist": "ZAYN",
-      "position": 173
+      "position": 173,
+      "positionsGained": 0
     },
     {
       "id": 1497607470,
@@ -43431,10 +43431,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/87/ad/e287ad34-3236-86bd-ccff-c50d1675425e/19UM1IM08786.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/87/ad/e287ad34-3236-86bd-ccff-c50d1675425e/19UM1IM08786.rgb.jpg/512x512cc.webp",
       "artist": "Niall Horan",
-      "position": 174
+      "position": 174,
+      "positionsGained": 0
     },
     {
       "id": 1460193253,
@@ -43701,10 +43701,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/62/e4/d462e4ac-5fca-f322-d276-aacb3e440010/19UMGIM28164.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/62/e4/d462e4ac-5fca-f322-d276-aacb3e440010/19UMGIM28164.rgb.jpg/512x512cc.webp",
       "artist": "KAROL G",
-      "position": 175
+      "position": 175,
+      "positionsGained": 0
     },
     {
       "id": 1608628767,
@@ -43907,10 +43907,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/46/e6/15/46e61575-c943-54b9-b9af-b9f5d8e847df/194690754531_cover.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/46/e6/15/46e61575-c943-54b9-b9af-b9f5d8e847df/194690754531_cover.jpg/512x512cc.webp",
       "artist": "Jay Wheeler",
-      "position": 176
+      "position": 176,
+      "positionsGained": 0
     },
     {
       "id": 1609107036,
@@ -44097,10 +44097,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/3d/cc/6c3dcc59-9198-d526-e832-4b3f938a4f57/192641943683_Cover.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/3d/cc/6c3dcc59-9198-d526-e832-4b3f938a4f57/192641943683_Cover.jpg/512x512cc.webp",
       "artist": "The Score",
-      "position": 177
+      "position": 177,
+      "positionsGained": 0
     },
     {
       "id": 1441459191,
@@ -44335,10 +44335,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/52/c4/2b52c43d-cc25-db56-111e-a304de4e7dd7/00602577282713.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/52/c4/2b52c43d-cc25-db56-111e-a304de4e7dd7/00602577282713.rgb.jpg/512x512cc.webp",
       "artist": "Manuel Carrasco",
-      "position": 178
+      "position": 178,
+      "positionsGained": 0
     },
     {
       "id": 1541392718,
@@ -44525,10 +44525,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/ec/ad/6eecad65-b231-83a4-ae7f-dd8e8ceb2e92/886448777052.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/ec/ad/6eecad65-b231-83a4-ae7f-dd8e8ceb2e92/886448777052.jpg/512x512cc.webp",
       "artist": "ZAYN",
-      "position": 179
+      "position": 179,
+      "positionsGained": 0
     },
     {
       "id": 1531015419,
@@ -45003,10 +45003,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/fe/dc/03fedc98-83cf-8e0c-76c8-1a97799b7b63/886448747352.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/fe/dc/03fedc98-83cf-8e0c-76c8-1a97799b7b63/886448747352.jpg/512x512cc.webp",
       "artist": "ZAYN",
-      "position": 180
+      "position": 180,
+      "positionsGained": 0
     },
     {
       "id": 1491987854,
@@ -45209,10 +45209,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/18/08/a1/1808a1be-b5a9-5e69-583d-b8a357efd760/19UM1IM12338.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/18/08/a1/1808a1be-b5a9-5e69-583d-b8a357efd760/19UM1IM12338.rgb.jpg/512x512cc.webp",
       "artist": "Conan Gray",
-      "position": 181
+      "position": 181,
+      "positionsGained": 0
     },
     {
       "id": 858512800,
@@ -45479,10 +45479,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a7/7b/92/a77b92fc-d331-dd1b-8772-80597dc51fd0/dj.xllwtvne.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a7/7b/92/a77b92fc-d331-dd1b-8772-80597dc51fd0/dj.xllwtvne.jpg/512x512cc.webp",
       "artist": "Ed Sheeran",
-      "position": 182
+      "position": 182,
+      "positionsGained": 0
     },
     {
       "id": 1650252206,
@@ -45669,10 +45669,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d8/f8/89/d8f88998-a7b7-42bb-b8df-3133f710b227/22UMGIM76059.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d8/f8/89/d8f88998-a7b7-42bb-b8df-3133f710b227/22UMGIM76059.rgb.jpg/512x512cc.webp",
       "artist": "Manuel Carrasco",
-      "position": 183
+      "position": 183,
+      "positionsGained": 0
     },
     {
       "id": 1641549440,
@@ -45891,10 +45891,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/01/93/fa/0193fa8b-d009-c675-04c6-4ad3b6b17cdc/44003194212.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/01/93/fa/0193fa8b-d009-c675-04c6-4ad3b6b17cdc/44003194212.jpg/512x512cc.webp",
       "artist": "CHVRCHES",
-      "position": 184
+      "position": 184,
+      "positionsGained": 0
     },
     {
       "id": 1528643915,
@@ -46145,10 +46145,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/8d/7b/cc8d7b60-8f1a-1a3b-8df7-ed1b90b0a0d2/20UMGIM65095.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/8d/7b/cc8d7b60-8f1a-1a3b-8df7-ed1b90b0a0d2/20UMGIM65095.rgb.jpg/512x512cc.webp",
       "artist": "The Score",
-      "position": 185
+      "position": 185,
+      "positionsGained": 0
     },
     {
       "id": 1670245862,
@@ -46431,10 +46431,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9b/01/44/9b0144e6-21ae-b53f-2b25-ef6c594b18a3/22UM1IM38716.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9b/01/44/9b0144e6-21ae-b53f-2b25-ef6c594b18a3/22UM1IM38716.rgb.jpg/512x512cc.webp",
       "artist": "KAROL G",
-      "position": 186
+      "position": 186,
+      "positionsGained": 0
     },
     {
       "id": 1650001647,
@@ -46605,10 +46605,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/d4/17/d9d41718-bbd6-16e4-3795-d58cb82633ab/4050538848182.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/d4/17/d9d41718-bbd6-16e4-3795-d58cb82633ab/4050538848182.jpg/512x512cc.webp",
       "artist": "Julia Wolf",
-      "position": 187
+      "position": 187,
+      "positionsGained": 0
     },
     {
       "id": 1469761355,
@@ -46779,10 +46779,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/f9/da/6af9dafa-a989-b45b-3f5d-cb3c14c76977/859722129991.png/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/f9/da/6af9dafa-a989-b45b-3f5d-cb3c14c76977/859722129991.png/512x512cc.webp",
       "artist": "Pentakill",
-      "position": 188
+      "position": 188,
+      "positionsGained": 0
     },
     {
       "id": 1468723238,
@@ -46921,10 +46921,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/f8/e9/fcf8e98f-b05d-14a4-315e-dbbc0bb8e168/859712299550.png/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/f8/e9/fcf8e98f-b05d-14a4-315e-dbbc0bb8e168/859712299550.png/512x512cc.webp",
       "artist": "Pentakill",
-      "position": 189
+      "position": 189,
+      "positionsGained": 0
     },
     {
       "id": 1640382975,
@@ -47095,10 +47095,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/ad/f3/6eadf3d3-3bbf-d790-ba18-192fd238c999/5056167167914.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/ad/f3/6eadf3d3-3bbf-d790-ba18-192fd238c999/5056167167914.jpg/512x512cc.webp",
       "artist": "CHVRCHES",
-      "position": 190
+      "position": 190,
+      "positionsGained": 0
     },
     {
       "id": 1653448529,
@@ -47333,10 +47333,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/96/c7/1b/96c71bf7-7d5d-9dc0-1643-d241c9ca4b6c/196589585011.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/96/c7/1b/96c71bf7-7d5d-9dc0-1643-d241c9ca4b6c/196589585011.jpg/512x512cc.webp",
       "artist": "Kygo",
-      "position": 191
+      "position": 191,
+      "positionsGained": 0
     },
     {
       "id": 1455553642,
@@ -47555,10 +47555,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0f/ab/eb/0fabeb71-8f9b-55da-8a24-248f7a510871/190296877360.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0f/ab/eb/0fabeb71-8f9b-55da-8a24-248f7a510871/190296877360.jpg/512x512cc.webp",
       "artist": "Danny Ocean",
-      "position": 192
+      "position": 192,
+      "positionsGained": 0
     },
     {
       "id": 1539707455,
@@ -47745,10 +47745,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5b/58/aa/5b58aaef-3e31-2e11-dd21-4daa7e632424/20UMGIM88611.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5b/58/aa/5b58aaef-3e31-2e11-dd21-4daa7e632424/20UMGIM88611.rgb.jpg/512x512cc.webp",
       "artist": "Aitana",
-      "position": 193
+      "position": 193,
+      "positionsGained": 0
     },
     {
       "id": 1050204616,
@@ -47983,10 +47983,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2d/36/f9/2d36f9a7-2c3e-ce0f-7fb6-036feecb221f/825646974450.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2d/36/f9/2d36f9a7-2c3e-ce0f-7fb6-036feecb221f/825646974450.jpg/512x512cc.webp",
       "artist": "Ed Sheeran",
-      "position": 194
+      "position": 194,
+      "positionsGained": 0
     },
     {
       "id": 1703592522,
@@ -48221,10 +48221,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a8/2a/1a/a82a1a21-6ef1-e050-46f5-e4d69647ec39/5054197789243.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a8/2a/1a/a82a1a21-6ef1-e050-46f5-e4d69647ec39/5054197789243.jpg/512x512cc.webp",
       "artist": "Ed Sheeran",
-      "position": 195
+      "position": 195,
+      "positionsGained": 0
     },
     {
       "id": 1781270319,
@@ -48427,10 +48427,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/c2/cc/50c2cc95-3658-9417-0d4b-831abde44ba1/24UM1IM28978.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/c2/cc/50c2cc95-3658-9417-0d4b-831abde44ba1/24UM1IM28978.rgb.jpg/512x512cc.webp",
       "artist": "Kendrick Lamar",
-      "position": 196
+      "position": 196,
+      "positionsGained": 2
     },
     {
       "id": 1580828427,
@@ -48617,10 +48617,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/f3/75/47f375d6-8e31-e812-02d8-d35bed93d2f9/811395036167.png/512x512cc.webp"
         }
       ],
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/f3/75/47f375d6-8e31-e812-02d8-d35bed93d2f9/811395036167.png/512x512cc.webp",
       "artist": "Pentakill",
-      "position": 197
+      "position": 197,
+      "positionsGained": -1
     },
     {
       "id": 1122782080,
@@ -48791,10 +48791,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/8c/f5938c49-964c-31d1-4b33-78b634f71fb7/190295978075.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/8c/f5938c49-964c-31d1-4b33-78b634f71fb7/190295978075.jpg/512x512cc.webp",
       "artist": "Coldplay",
-      "position": 198
+      "position": 198,
+      "positionsGained": 0
     },
     {
       "id": 617154241,
@@ -49013,10 +49013,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/512x512cc.webp",
       "artist": "Daft Punk",
-      "position": 199
+      "position": 199,
+      "positionsGained": -1
     },
     {
       "id": 1727459293,
@@ -49219,10 +49219,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/da/d2/3cdad2a3-82dc-0de1-aa34-68a30b87bf23/22UMGIM49870.rgb.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/da/d2/3cdad2a3-82dc-0de1-aa34-68a30b87bf23/22UMGIM49870.rgb.jpg/512x512cc.webp",
       "artist": "Conan Gray",
-      "position": 200
+      "position": 200,
+      "positionsGained": -3
     },
     {
       "id": 1733047102,
@@ -49409,10 +49409,10 @@
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/8c/f1/b68cf12b-de23-8c41-26c0-87f992089926/3596974587397_cover.jpg/512x512cc.webp"
         }
       ],
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/8c/f1/b68cf12b-de23-8c41-26c0-87f992089926/3596974587397_cover.jpg/512x512cc.webp",
       "artist": "Bob Sinclar",
-      "position": 201
+      "position": 201,
+      "positionsGained": -3
     }
   ]
 }

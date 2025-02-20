@@ -4951,9 +4951,9 @@
       ],
       "tracksCount": 309,
       "timePlayed": 173349021,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/1d/39/4e/1d394ed5-279c-3186-4b30-e139a3f93adc/8e1d4c20-f1b8-48de-becd-8be82c903060_ami-identity-994af5c375f4c3aa96cd6ced4a700799-2024-03-28T12-56-11.536Z_cropped.png/512x512cc.webp",
-      "position": 1
+      "position": 1,
+      "positionsGained": 0
     },
     {
       "id": 358714030,
@@ -6641,9 +6641,9 @@
       ],
       "tracksCount": 105,
       "timePlayed": 121236908,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f2/7b/29/f27b29c0-49e6-4b40-e079-9a2163030444/0cd8f23b-d974-42e4-8fe7-1aaa533baf13_ami-identity-0dee3e31f20984eeb377fa8009444095-2024-04-03T19-26-12.960Z_cropped.png/512x512cc.webp",
-      "position": 2
+      "position": 2,
+      "positionsGained": 0
     },
     {
       "id": 1592029734,
@@ -6924,9 +6924,9 @@
       ],
       "tracksCount": 17,
       "timePlayed": 96993787,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/4d/64/3a4d64e2-08f5-053f-1ab1-e3fdcc9dfac1/198704240348_Cover.jpg/512x512cc.webp",
-      "position": 3
+      "position": 3,
+      "positionsGained": 0
     },
     {
       "id": 960030338,
@@ -7191,9 +7191,9 @@
       ],
       "tracksCount": 16,
       "timePlayed": 94911727,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d9/c4/8d/d9c48d1d-5046-7731-0889-65b1e3d22648/e6cb9afa-3196-4227-ae14-188f108eec72_ami-identity-05607a94abb4a7494a19465e172e9703-2024-06-13T19-00-49.957Z_cropped.png/512x512cc.webp",
-      "position": 4
+      "position": 4,
+      "positionsGained": 0
     },
     {
       "id": 148662,
@@ -7778,9 +7778,9 @@
       ],
       "tracksCount": 36,
       "timePlayed": 86387569,
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/fb/9c/21/fb9c2153-beb4-36cc-c843-318671ad5882/23541ba3-2dad-4271-8942-f9334d4f69af_ami-identity-640bb7a837fee9170cc487c37709e42e-2024-10-03T17-01-03.505Z_cropped.png/512x512cc.webp",
-      "position": 5
+      "position": 5,
+      "positionsGained": 1
     },
     {
       "id": 549236696,
@@ -8093,9 +8093,9 @@
       ],
       "tracksCount": 19,
       "timePlayed": 80652083,
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/8a/7f/aa/8a7faa0f-1d60-8e4d-1ac0-d835e9d6574a/ami-identity-37880238a23a47d53d01a6f4e67f0167-2025-01-24T04-53-52.460Z_cropped.png/512x512cc.webp",
-      "position": 6
+      "position": 6,
+      "positionsGained": -1
     },
     {
       "id": 156620523,
@@ -9480,9 +9480,9 @@
       ],
       "tracksCount": 86,
       "timePlayed": 77959768,
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/64/f8/32/64f83275-a7af-2a88-ddbc-bc032fe0bfd3/mzl.nqorvsns.jpg/512x512cc.webp",
-      "position": 7
+      "position": 7,
+      "positionsGained": 2
     },
     {
       "id": 471744,
@@ -10483,9 +10483,9 @@
       ],
       "tracksCount": 62,
       "timePlayed": 76943984,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/63/94/ac/6394acdd-a223-049c-e373-5a3597c3858e/9947797f-59c5-420d-9c1d-81be5a7b5889_ami-identity-627a3a5a7feb2fd65e55602f252c9aa8-2024-06-17T12-11-33.334Z_cropped.png/512x512cc.webp",
-      "position": 8
+      "position": 8,
+      "positionsGained": 0
     },
     {
       "id": 966309175,
@@ -12141,9 +12141,9 @@
       ],
       "tracksCount": 103,
       "timePlayed": 74535869,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/68/a4/ff/68a4ff39-09e1-24f1-a23a-ed0e19f414d2/mza_10086378726648720433.png/512x512cc.webp",
-      "position": 9
+      "position": 9,
+      "positionsGained": -2
     },
     {
       "id": 898094630,
@@ -13336,9 +13336,9 @@
       ],
       "tracksCount": 74,
       "timePlayed": 63052176,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/1e/bf/e9/1ebfe9c6-4d2d-b415-b3cb-e1e3c2797197/265cdc14-cd50-4e8c-a3c4-8eb53de02b14_ami-identity-2185802b4bcfeed81e8f8dc59999108d-2023-04-18T22-47-47.510Z_cropped.png/512x512cc.webp",
-      "position": 10
+      "position": 10,
+      "positionsGained": 0
     },
     {
       "id": 111051,
@@ -15331,9 +15331,9 @@
       ],
       "tracksCount": 124,
       "timePlayed": 57168647,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/87/8e/a0/878ea0a1-ed8d-6fd7-3567-76ab8e6529af/mzl.ayuccyos.jpg/512x512cc.webp",
-      "position": 11
+      "position": 11,
+      "positionsGained": 0
     },
     {
       "id": 27496674,
@@ -16446,9 +16446,9 @@
       ],
       "tracksCount": 69,
       "timePlayed": 52122999,
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/02/c7/bb/02c7bba9-d4a1-b2ac-410e-51cd39d8abd0/fca5da15-3eb2-4d63-825d-44f0ada12263_ami-identity-7c0880ddb3be2693f55856bbbd25e999-2023-07-31T16-35-38.910Z_cropped.png/512x512cc.webp",
-      "position": 12
+      "position": 12,
+      "positionsGained": 1
     },
     {
       "id": 1138060268,
@@ -16745,9 +16745,9 @@
       ],
       "tracksCount": 18,
       "timePlayed": 48485040,
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/51/03/c4/5103c4d6-d167-35c6-0ced-a9ebd164772f/13284e43-f592-4080-9333-81c12b29e2d7_ami-identity-92d6c6f213abaa1180d7a3635c30ffed-2024-02-01T16-02-57.144Z_cropped.png/512x512cc.webp",
-      "position": 13
+      "position": 13,
+      "positionsGained": -1
     },
     {
       "id": 349736311,
@@ -17220,9 +17220,9 @@
       ],
       "tracksCount": 29,
       "timePlayed": 45473212,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/5d/3f/fe/5d3ffefa-07a0-1dbf-becb-16359c2b0156/201a6ea5-f449-4d9d-85d5-eac697940d01_ami-identity-c9ba08a71090ad5f6094375f4aa48f32-2024-02-29T14-10-21.019Z_cropped.png/512x512cc.webp",
-      "position": 14
+      "position": 14,
+      "positionsGained": 0
     },
     {
       "id": 670534462,
@@ -17391,9 +17391,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 45211555,
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/73/b9/31/73b931cf-28ae-d248-fcd0-a52fd5dd19a8/4253e999-9fb5-45fe-a040-d6085082dfd6_ami-identity-e28ee99feb872b1d45ee8f94f9a0603f-2023-06-08T20-52-07.721Z_cropped.png/512x512cc.webp",
-      "position": 15
+      "position": 15,
+      "positionsGained": 2
     },
     {
       "id": 5468295,
@@ -17834,9 +17834,9 @@
       ],
       "tracksCount": 27,
       "timePlayed": 44250058,
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ed/f9/01/edf90194-32cf-fe39-1b7e-bb42d0c4dea5/mza_4894750657028739591.png/512x512cc.webp",
-      "position": 16
+      "position": 16,
+      "positionsGained": 2
     },
     {
       "id": 867853783,
@@ -18997,9 +18997,9 @@
       ],
       "tracksCount": 72,
       "timePlayed": 41866188,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/7d/98/52/7d9852e0-3e8f-94de-06e4-a3e349e62a0e/ca9803c6-df5f-4dfb-9e13-16ae2f7dded1_ami-identity-0d298f41e3775ce9e42a3da0d1771f1d-2023-09-08T00-45-50.239Z_cropped.png/512x512cc.webp",
-      "position": 17
+      "position": 17,
+      "positionsGained": -2
     },
     {
       "id": 73705833,
@@ -19408,9 +19408,9 @@
       ],
       "tracksCount": 25,
       "timePlayed": 40294759,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/c0/1e/4a/c01e4a64-15c9-72fe-7cff-e3cd5b927d8e/42ed542f-f759-4f0b-a948-885b6316a2a8_ami-identity-253b8334df60cfdb9573dabcfa4820c4-2024-04-05T03-59-12.991Z_cropped.png/512x512cc.webp",
-      "position": 18
+      "position": 18,
+      "positionsGained": -2
     },
     {
       "id": 324916925,
@@ -20475,9 +20475,9 @@
       ],
       "tracksCount": 66,
       "timePlayed": 34458708,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/48/81/9e/48819e03-33f3-57dc-6b5b-39142ad53b63/ami-identity-c1209b76097b770cd43ee5d64f18c2e8-2024-10-25T22-38-30.611Z_cropped.png/512x512cc.webp",
-      "position": 19
+      "position": 19,
+      "positionsGained": 0
     },
     {
       "id": 1368733420,
@@ -21157,9 +21157,9 @@
       ],
       "tracksCount": 42,
       "timePlayed": 31576188,
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/42/04/ae/4204ae87-e800-6b47-d95c-068e3bd52995/mzl.gwhtpegi.jpg/512x512cc.webp",
-      "position": 20
+      "position": 20,
+      "positionsGained": 1
     },
     {
       "id": 419944559,
@@ -21376,9 +21376,9 @@
       ],
       "tracksCount": 13,
       "timePlayed": 31204519,
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f4/d4/70/f4d470f9-d15a-be8d-add5-d53340dac9c1/mzl.larabvqb.jpg/512x512cc.webp",
-      "position": 21
+      "position": 21,
+      "positionsGained": -1
     },
     {
       "id": 982612996,
@@ -22203,9 +22203,9 @@
       ],
       "tracksCount": 51,
       "timePlayed": 29566798,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/5d/2d/6b/5d2d6b57-98e9-647d-c358-2f0b1d990113/c4f14a6a-4600-4336-bda6-6396a9bbeeaa_ami-identity-ddeee229a34023afb97c518bfb244038-2024-04-24T04-43-33.327Z_cropped.png/512x512cc.webp",
-      "position": 22
+      "position": 22,
+      "positionsGained": 0
     },
     {
       "id": 519198,
@@ -22374,9 +22374,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 27890479,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/61/bf/5c/61bf5cd1-ebff-f521-727d-f4528872a1c9/pr_source.png/512x512cc.webp",
-      "position": 23
+      "position": 23,
+      "positionsGained": 0
     },
     {
       "id": 1324137865,
@@ -22849,9 +22849,9 @@
       ],
       "tracksCount": 29,
       "timePlayed": 26775125,
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/5b/8f/47/5b8f4792-cc1c-95ee-43c7-036aa223395f/ami-identity-7f07f5dc4aa6c1feb83eef08fff10d53-2024-10-24T19-18-21.530Z_cropped.png/512x512cc.webp",
-      "position": 24
+      "position": 24,
+      "positionsGained": 1
     },
     {
       "id": 377761784,
@@ -23420,9 +23420,9 @@
       ],
       "tracksCount": 35,
       "timePlayed": 25824668,
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/73/f1/16/73f11690-c30d-cffc-01d1-6ed7a8a61d0b/ami-identity-9a8f978f0d24f10fbddc0ea93abbfb4a-2024-10-30T19-42-56.568Z_cropped.png/512x512cc.webp",
-      "position": 25
+      "position": 25,
+      "positionsGained": -1
     },
     {
       "id": 471260289,
@@ -23991,9 +23991,9 @@
       ],
       "tracksCount": 35,
       "timePlayed": 25106954,
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/00/8f/26/008f26ce-ec78-ad42-9303-260ac3b9701c/pr_source.png/512x512cc.webp",
-      "position": 26
+      "position": 26,
+      "positionsGained": 4
     },
     {
       "id": 1208888794,
@@ -24514,9 +24514,9 @@
       ],
       "tracksCount": 32,
       "timePlayed": 24513595,
-      "positionsGained": 6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/c3/f1/c7/c3f1c7d9-d247-97eb-415c-b4b115e326db/50dfb996-0219-4f3d-85bb-9690b794a2e9_ami-identity-8763924f432a52586853326bc10e6d77-2024-03-15T11-25-06.129Z_cropped.png/512x512cc.webp",
-      "position": 27
+      "position": 27,
+      "positionsGained": 6
     },
     {
       "id": 78500,
@@ -24877,9 +24877,9 @@
       ],
       "tracksCount": 22,
       "timePlayed": 23962884,
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/8b/ce/d0/8bced093-1625-4d8d-d1fb-46edf19bf6ac/d03d21ce-16d2-4efc-8b8d-0307bef5d13a_ami-identity-f8d278eb0d578250c38d8a8439af325f-2024-09-30T10-31-27.500Z_cropped.png/512x512cc.webp",
-      "position": 28
+      "position": 28,
+      "positionsGained": 1
     },
     {
       "id": 423849908,
@@ -25143,9 +25143,9 @@
       ],
       "tracksCount": 16,
       "timePlayed": 23366618,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/cf/b5/aa/cfb5aa22-83ac-d5a4-707b-1af6f70fba7a/pr_source.png/512x512cc.webp",
-      "position": 29
+      "position": 29,
+      "positionsGained": -3
     },
     {
       "id": 28673423,
@@ -25570,9 +25570,9 @@
       ],
       "tracksCount": 26,
       "timePlayed": 22792430,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages123/v4/53/ea/13/53ea1398-3c7f-addb-9373-3fc63048b318/1fa85529-2c36-4928-933b-17a2d15afeb7_ami-identity-21187399153a680bbb3449e7ce920172-2023-01-18T15-10-56.952Z_cropped.png/512x512cc.webp",
-      "position": 30
+      "position": 30,
+      "positionsGained": -2
     },
     {
       "id": 94804,
@@ -25788,9 +25788,9 @@
       ],
       "tracksCount": 13,
       "timePlayed": 22593490,
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1e/73/40/1e7340ed-21d8-43cd-de69-ff4e347d6544/pr_source.png/512x512cc.webp",
-      "position": 31
+      "position": 31,
+      "positionsGained": 4
     },
     {
       "id": 1225659793,
@@ -26231,9 +26231,9 @@
       ],
       "tracksCount": 27,
       "timePlayed": 21826552,
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages113/v4/12/78/28/12782843-d0c3-adf7-f028-f14ceadca45a/11f6981a-d042-404a-8885-87f390569770_ami-identity-7b196866d6c0b8aa462dfbb001f8ea68-2023-01-13T09-34-13.493Z_cropped.png/512x512cc.webp",
-      "position": 32
+      "position": 32,
+      "positionsGained": -1
     },
     {
       "id": 954266,
@@ -26401,9 +26401,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 21439970,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/25/35/39/253539f6-efcb-11c1-f11d-0329af780e6a/63b3a478-9e5e-4d7b-a9cf-ca9f5b2449c3_ami-identity-890469d04c5b60a2a29907f0e4ab0130-2023-10-24T12-52-33.834Z_cropped.png/512x512cc.webp",
-      "position": 33
+      "position": 33,
+      "positionsGained": -6
     },
     {
       "id": 97262,
@@ -26540,9 +26540,9 @@
       ],
       "tracksCount": 8,
       "timePlayed": 20874862,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/43/2a/e1/432ae180-ac55-5adb-0d17-a3574dc0715f/mza_540377523482931454.png/512x512cc.webp",
-      "position": 34
+      "position": 34,
+      "positionsGained": 0
     },
     {
       "id": 147559,
@@ -26774,9 +26774,9 @@
       ],
       "tracksCount": 14,
       "timePlayed": 20823044,
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/aa/e3/2c/aae32ca2-baa3-0975-fc6a-99d8161710ea/ami-identity-ad30b1038459e9b90e3987b32156e99d-2025-01-06T22-37-58.182Z_cropped.png/512x512cc.webp",
-      "position": 35
+      "position": 35,
+      "positionsGained": 3
     },
     {
       "id": 1349818950,
@@ -27121,9 +27121,9 @@
       ],
       "tracksCount": 21,
       "timePlayed": 19762036,
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/a6/e5/3d/a6e53d25-6d73-7f58-5851-ab5991056683/d03b9060-79ea-4918-91cf-ff08066f1ee7_ami-identity-b1d035a2d097d1a60dd6785d5d820ba8-2024-02-02T15-46-31.877Z_cropped.png/512x512cc.webp",
-      "position": 36
+      "position": 36,
+      "positionsGained": 3
     },
     {
       "id": 112018,
@@ -27340,9 +27340,9 @@
       ],
       "tracksCount": 13,
       "timePlayed": 18528719,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/55/2b/13/552b1389-341f-f54a-478f-3908629d2740/mza_3521856525663275523.png/512x512cc.webp",
-      "position": 37
+      "position": 37,
+      "positionsGained": -5
     },
     {
       "id": 1435848034,
@@ -27703,9 +27703,9 @@
       ],
       "tracksCount": 22,
       "timePlayed": 17295333,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/1e/22/9b/1e229b25-97fd-0553-e7fa-ded63405eeca/940cc832-3150-44ce-ac52-56579b027011_ami-identity-2659880baed54ea2f54957bd0fc27164-2024-10-07T19-26-26.029Z_cropped.png/512x512cc.webp",
-      "position": 38
+      "position": 38,
+      "positionsGained": -2
     },
     {
       "id": 106621,
@@ -27954,9 +27954,9 @@
       ],
       "tracksCount": 15,
       "timePlayed": 16662521,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/12/53/58/125358b2-b521-5ec7-103b-0766df3888c7/mza_7703466928051976566.png/512x512cc.webp",
-      "position": 39
+      "position": 39,
+      "positionsGained": -2
     },
     {
       "id": 1525607372,
@@ -28541,9 +28541,9 @@
       ],
       "tracksCount": 36,
       "timePlayed": 16009196,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/95/5f/e7/955fe75f-eb67-4ac7-7c73-283723fdd624/ami-identity-30d1cbc73f1162a92aa275952a99f90e-2024-11-15T01-20-06.442Z_cropped.png/512x512cc.webp",
-      "position": 40
+      "position": 40,
+      "positionsGained": 0
     },
     {
       "id": 1236267297,
@@ -28968,9 +28968,9 @@
       ],
       "tracksCount": 26,
       "timePlayed": 15477322,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/81/1d/a2/811da247-a67b-1e4d-fc6b-b5daeea169b4/1886585d-cb8f-4a7f-9c36-3b68797c3c72_ami-identity-bfb24f2c81be11d69911fe7bb9b04e61-2024-05-03T00-58-16.722Z_cropped.png/512x512cc.webp",
-      "position": 41
+      "position": 41,
+      "positionsGained": 0
     },
     {
       "id": 485819,
@@ -29075,9 +29075,9 @@
       ],
       "tracksCount": 6,
       "timePlayed": 14051061,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/af/22/7e/af227ebb-8d8e-63b4-c127-578d4d2db21e/pr_source.png/512x512cc.webp",
-      "position": 42
+      "position": 42,
+      "positionsGained": 0
     },
     {
       "id": 628511647,
@@ -29182,9 +29182,9 @@
       ],
       "tracksCount": 6,
       "timePlayed": 14051061,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/6f/c2/0f/6fc20f3b-cb4c-07db-a8be-ca2b995cc7e6/a41a182a-bf80-4cbc-aaa9-3718181caf8d_file_cropped.png/512x512cc.webp",
-      "position": 43
+      "position": 43,
+      "positionsGained": 0
     },
     {
       "id": 1237012992,
@@ -29241,9 +29241,9 @@
       ],
       "tracksCount": 3,
       "timePlayed": 14001084,
-      "positionsGained": 2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/66/05/93/66059350-8202-7472-23c9-1b510da68e26/24dd0d2c-cc5a-4c0f-be0f-d929c89cd400_ami-identity-cacb2d8ba70d803142bbddc0616f9897-2024-05-22T18-06-48.392Z_cropped.png/512x512cc.webp",
-      "position": 44
+      "position": 44,
+      "positionsGained": 2
     },
     {
       "id": 922547500,
@@ -29315,9 +29315,9 @@
       ],
       "tracksCount": 4,
       "timePlayed": 13896017,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/85/c0/ff/85c0ff55-8d34-5c5e-ffcc-e689e77b8614/5aafa4e9-53cb-4a58-965d-8edd57f6198d_file_cropped.png/512x512cc.webp",
-      "position": 45
+      "position": 45,
+      "positionsGained": 0
     },
     {
       "id": 890403665,
@@ -29998,9 +29998,9 @@
       ],
       "tracksCount": 42,
       "timePlayed": 12294754,
-      "positionsGained": 6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/c2/a8/a8/c2a8a8c4-12b3-71e4-4296-ba807aac637e/43550402-2603-4a2e-b0b6-abd999be52b8_ami-identity-90a4171d1c883e0e03abc48e3d81e444-2024-07-31T17-41-27.815Z_cropped.png/512x512cc.webp",
-      "position": 46
+      "position": 46,
+      "positionsGained": 6
     },
     {
       "id": 282841404,
@@ -30073,9 +30073,9 @@
       ],
       "tracksCount": 4,
       "timePlayed": 12095531,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/ae/39/a6/ae39a64d-45bb-2287-d416-1ba9a3bb7958/971bb523-c86e-4f8f-a563-a68a2400005d_ami-identity-159f05b8d6e2f281d4e9429d4a8b13aa-2023-12-05T22-56-45.865Z_cropped.png/512x512cc.webp",
-      "position": 47
+      "position": 47,
+      "positionsGained": 0
     },
     {
       "id": 178834,
@@ -30279,9 +30279,9 @@
       ],
       "tracksCount": 13,
       "timePlayed": 11581055,
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/3c/ef/87/3cef873e-c12e-0dec-261e-72c5b56258b7/bac5c427-443b-458c-971f-0dfd7b060c9f_ami-identity-77c41761687dce595200cb391be57a57-2024-03-01T14-07-41.937Z_cropped.png/512x512cc.webp",
-      "position": 48
+      "position": 48,
+      "positionsGained": 1
     },
     {
       "id": 6766228,
@@ -30466,9 +30466,9 @@
       ],
       "tracksCount": 11,
       "timePlayed": 11419544,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/de/4c/b1/de4cb1db-3b5b-37f2-bedc-72c23f076eaf/7cf206ef-ff14-4043-aee4-bc2e8ac18001_ami-identity-3ffd132d9dd8457ac27339e1e973d18a-2023-03-14T13-02-49.310Z_cropped.png/512x512cc.webp",
-      "position": 49
+      "position": 49,
+      "positionsGained": -5
     },
     {
       "id": 3973268,
@@ -30525,9 +30525,9 @@
       ],
       "tracksCount": 3,
       "timePlayed": 11120787,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/37/ef/30/37ef30e4-bdc8-d44a-aec6-fd4691dffdb2/ami-identity-c7a2d0c7c50e3dc557a5178513527276-2024-12-13T21-15-19.969Z_cropped.png/512x512cc.webp",
-      "position": 50
+      "position": 50,
+      "positionsGained": 5
     },
     {
       "id": 59504818,
@@ -30568,9 +30568,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 10285598,
-      "positionsGained": 12,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/e0/75/e5/e075e5b6-56d9-e855-5855-63efee18b049/00379136-65d9-4ab3-b4bf-56fc4b961dfd_ami-identity-81df333028c51efe121dab9df6d34cec-2023-06-28T14-36-23.858Z_cropped.png/512x512cc.webp",
-      "position": 51
+      "position": 51,
+      "positionsGained": 12
     },
     {
       "id": 1048755952,
@@ -30787,9 +30787,9 @@
       ],
       "tracksCount": 13,
       "timePlayed": 10282345,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/ea/44/48/ea444803-81f1-af22-c3a3-c569e00462f5/0dfec072-c7dd-4ae8-8b7b-98dc560240f3_ami-identity-a76573ff3594f4a25c54ddb706376afd-2023-02-13T15-10-22.938Z_cropped.png/512x512cc.webp",
-      "position": 52
+      "position": 52,
+      "positionsGained": -2
     },
     {
       "id": 260414340,
@@ -31054,9 +31054,9 @@
       ],
       "tracksCount": 16,
       "timePlayed": 10209622,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/0e/1e/a7/0e1ea7c5-ba8c-6386-9748-bcc855792215/mza_6402350579490195288.png/512x512cc.webp",
-      "position": 53
+      "position": 53,
+      "positionsGained": 0
     },
     {
       "id": 869130954,
@@ -31929,9 +31929,9 @@
       ],
       "tracksCount": 54,
       "timePlayed": 10036765,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/83/37/b5/8337b568-afb5-7f26-c071-b73606b7ae07/pr_source.png/512x512cc.webp",
-      "position": 54
+      "position": 54,
+      "positionsGained": -6
     },
     {
       "id": 948448824,
@@ -32388,9 +32388,9 @@
       ],
       "tracksCount": 28,
       "timePlayed": 9659449,
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d3/21/54/d32154ab-0285-05fc-9072-abb9d172f444/pr_source.png/512x512cc.webp",
-      "position": 55
+      "position": 55,
+      "positionsGained": 1
     },
     {
       "id": 940710524,
@@ -32431,9 +32431,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 9552424,
-      "positionsGained": 8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/64/f7/6f/64f76f37-054f-5e67-baf9-ee2022085e92/ami-identity-90c70b0a82de3a94a46c3ad23b22d0e4-2024-10-24T04-04-13.810Z_cropped.png/512x512cc.webp",
-      "position": 56
+      "position": 56,
+      "positionsGained": 8
     },
     {
       "id": 434590345,
@@ -32457,9 +32457,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 9471984,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/6f/57/9c6f577e-07bc-d101-70e7-7c975d2aba9a/3860.jpg/512x512cc.webp",
-      "position": 57
+      "position": 57,
+      "positionsGained": -6
     },
     {
       "id": 1175595427,
@@ -32676,9 +32676,9 @@
       ],
       "tracksCount": 13,
       "timePlayed": 9070392,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ff/31/45/ff31459b-c531-55e1-2b1a-9b3a211569df/f3962160-3ddf-4bce-8b3f-7589825d9c44_ami-identity-e3154fec864836f208f3fbc13a124599-2024-09-23T18-10-54.574Z_cropped.png/512x512cc.webp",
-      "position": 58
+      "position": 58,
+      "positionsGained": 0
     },
     {
       "id": 566519,
@@ -32815,9 +32815,9 @@
       ],
       "tracksCount": 8,
       "timePlayed": 8980493,
-      "positionsGained": 40,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/82/26/af/8226af01-ca25-b70e-6160-b65d79ef1fd2/faec9ede-8f0e-4f69-a92d-413f897b547a_ami-identity-77b4e84444f501eb54efaf58e291c34a-2024-09-20T16-12-54.334Z_cropped.png/512x512cc.webp",
-      "position": 59
+      "position": 59,
+      "positionsGained": 40
     },
     {
       "id": 372544258,
@@ -32841,9 +32841,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 8968176,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/7e/37/2c/7e372cfa-0020-bb6b-2216-436b458f0554/mzl.snqlqyju.jpg/512x512cc.webp",
-      "position": 60
+      "position": 60,
+      "positionsGained": -6
     },
     {
       "id": 580391756,
@@ -33012,9 +33012,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 8827541,
-      "positionsGained": 26,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/07/6b/51/076b51b0-94ef-8513-52f2-a11909b1ca21/36a2a5e6-f81f-4ce5-8894-706b7aa64517_ami-identity-27852ea90adda198875408ceb0169bd5-2024-04-04T17-51-26.894Z_cropped.png/512x512cc.webp",
-      "position": 61
+      "position": 61,
+      "positionsGained": 26
     },
     {
       "id": 1450554836,
@@ -33407,9 +33407,9 @@
       ],
       "tracksCount": 24,
       "timePlayed": 8781093,
-      "positionsGained": 8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/55/08/06/5508068d-791c-4d2c-2142-98552b37a6ac/7bc7e05c-eefb-43bd-ad24-3e5f11b610db_ami-identity-d38fed2c45e9286f6f86194eca60e265-2024-05-02T04-15-23.789Z_cropped.png/512x512cc.webp",
-      "position": 62
+      "position": 62,
+      "positionsGained": 8
     },
     {
       "id": 481488005,
@@ -33450,9 +33450,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 8570072,
-      "positionsGained": 14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/57/45/b7/5745b7bd-44a4-e3f3-795c-3259e0cedef9/pr_source.png/512x512cc.webp",
-      "position": 63
+      "position": 63,
+      "positionsGained": 14
     },
     {
       "id": 1650115398,
@@ -33621,9 +33621,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 8352721,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/6f/cf/dd6fcfcf-6e14-f38c-579e-8dc33b60664a/artwork.jpg/512x512cc.webp",
-      "position": 64
+      "position": 64,
+      "positionsGained": -5
     },
     {
       "id": 894820464,
@@ -33664,9 +33664,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 8335336,
-      "positionsGained": 19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/fe/d4/ad/fed4ad0b-4993-9637-fc3a-7ff5213d388d/mzl.hcwxwhyi.jpg/512x512cc.webp",
-      "position": 65
+      "position": 65,
+      "positionsGained": 19
     },
     {
       "id": 338264227,
@@ -33931,9 +33931,9 @@
       ],
       "tracksCount": 16,
       "timePlayed": 8158779,
-      "positionsGained": 54,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/1d/d5/18/1dd51831-9e62-17a8-5d83-e1cedb3b087a/33005279-483f-4fd7-b4ee-7999a081481d_ami-identity-481ed17acbda010ef60497462be34298-2023-02-01T18-09-02.248Z_cropped.png/512x512cc.webp",
-      "position": 66
+      "position": 66,
+      "positionsGained": 54
     },
     {
       "id": 5869117,
@@ -33973,9 +33973,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 8135234,
-      "positionsGained": 6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/a1/22/7b/a1227bdb-98bb-bbbf-a025-d1f06a6b28ed/66f7c7aa-5f51-42a5-a92d-67122d602347_ami-identity-a65ba8774cde0e06f6b38b69c418c48d-2023-11-07T18-37-40.018Z_cropped.png/512x512cc.webp",
-      "position": 67
+      "position": 67,
+      "positionsGained": 6
     },
     {
       "id": 1483469623,
@@ -34000,9 +34000,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 8079012,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/9a/9b/6b/9a9b6b16-800f-5617-6d57-a0b4b7fd21c5/ami-identity-a0aec638551850bb4bb3ed70d55ebd4c-2024-10-14T22-22-39.224Z_cropped.png/512x512cc.webp",
-      "position": 68
+      "position": 68,
+      "positionsGained": -8
     },
     {
       "id": 1599361691,
@@ -34043,9 +34043,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 8038548,
-      "positionsGained": -12,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/58/c8/5a/58c85a4d-e4a6-6de9-a554-744ad1f5493e/ami-identity-3b5409dd3df1c991ce779218020a8b58-2025-02-04T12-52-38.350Z_cropped.png/512x512cc.webp",
-      "position": 69
+      "position": 69,
+      "positionsGained": -12
     },
     {
       "id": 1446365464,
@@ -34278,9 +34278,9 @@
       ],
       "tracksCount": 14,
       "timePlayed": 8032454,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/95/df/85/95df8505-fed0-b68a-3bf6-2a6b1446f0f2/ami-identity-11b6c33ddb521791b7ba1dd8c4dcf764-2025-01-24T04-45-03.766Z_cropped.png/512x512cc.webp",
-      "position": 70
+      "position": 70,
+      "positionsGained": -8
     },
     {
       "id": 258668501,
@@ -34481,9 +34481,9 @@
       ],
       "tracksCount": 12,
       "timePlayed": 7898315,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/0c/3a/d8/0c3ad87d-7754-726d-ef8f-4c0d27a48e83/df763598-c608-4c11-b198-d221169eeb24_ami-identity-2000b694fae90a5b9a050fe37fb362dc-2022-10-16T23-27-33.619Z_cropped.png/512x512cc.webp",
-      "position": 71
+      "position": 71,
+      "positionsGained": 0
     },
     {
       "id": 158251432,
@@ -34508,9 +34508,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 7804335,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/d4/55/5fd4558f-7b7d-f62b-41b4-48b95b313079/pr_source.png/512x512cc.webp",
-      "position": 72
+      "position": 72,
+      "positionsGained": -7
     },
     {
       "id": 1220575731,
@@ -34679,9 +34679,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 7730249,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/26/ea/aa/26eaaabe-5cfc-2ac6-2df1-bf3195771ef5/pr_source.png/512x512cc.webp",
-      "position": 73
+      "position": 73,
+      "positionsGained": -7
     },
     {
       "id": 889780,
@@ -34962,9 +34962,9 @@
       ],
       "tracksCount": 17,
       "timePlayed": 7478241,
-      "positionsGained": -13,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/da/ed/ef/daedeff5-cbe4-5f7d-3ad0-07a4c560161b/pr_source.png/512x512cc.webp",
-      "position": 74
+      "position": 74,
+      "positionsGained": -13
     },
     {
       "id": 1349968534,
@@ -34989,9 +34989,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 7404120,
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bc/16/da/bc16dac8-6552-09a0-4476-53cc09db40f9/pr_source.png/512x512cc.webp",
-      "position": 75
+      "position": 75,
+      "positionsGained": -1
     },
     {
       "id": 979458609,
@@ -35176,9 +35176,9 @@
       ],
       "tracksCount": 11,
       "timePlayed": 7392661,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/34/dd/36/34dd3678-40c6-9d8b-fa0f-cb6d82d3103b/6c46071d-e4d2-4671-a110-6ad83a63b89b_ami-identity-5b05d351a6e3c7256ef7680c8aef2894-2023-06-30T03-58-10.754Z_cropped.png/512x512cc.webp",
-      "position": 76
+      "position": 76,
+      "positionsGained": 5
     },
     {
       "id": 1131301545,
@@ -35299,9 +35299,9 @@
       ],
       "tracksCount": 7,
       "timePlayed": 7340371,
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/a2/09/ab/a209ab77-0aa0-c6c8-8182-a4aed378a3e6/9ff3eb5c-0190-4d7b-b827-2782777fcdf8_file_cropped.png/512x512cc.webp",
-      "position": 77
+      "position": 77,
+      "positionsGained": -1
     },
     {
       "id": 1441327525,
@@ -35325,9 +35325,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 7304232,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/c8/57/24/c85724a4-2a7a-6327-5142-f87973b91fe6/946b2bc6-6027-410d-bde5-c1d035b22658_ami-identity-12926100085e3f1bc90a0a1c3218e19e-2024-05-02T03-55-08.459Z_cropped.png/512x512cc.webp",
-      "position": 78
+      "position": 78,
+      "positionsGained": -11
     },
     {
       "id": 631440154,
@@ -35351,9 +35351,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 7304232,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/3f/c8/55/3fc855fb-e9c5-31fa-b3de-67b8fef3bfe3/8c4ce9d3-91dd-481e-aa10-0c0eb645ffe4_ami-identity-125348b6e5a45afc0614bb59dd8e1618-2024-06-06T05-05-12.874Z_cropped.png/512x512cc.webp",
-      "position": 79
+      "position": 79,
+      "positionsGained": -11
     },
     {
       "id": 450814869,
@@ -35377,9 +35377,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 7304232,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/2c/d8/26/2cd826ab-e21a-8e4e-b0c8-4602274bd0b7/pr_source.png/512x512cc.webp",
-      "position": 80
+      "position": 80,
+      "positionsGained": -11
     },
     {
       "id": 1129288398,
@@ -35403,9 +35403,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 6978432,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/7c/e2/d4/7ce2d4c5-b143-5f03-d708-a6814c4af9b8/48744f5d-9f72-4f65-937e-8b74429b6f60_ami-identity-e12e9c644956cee5d8eb7fb7f8fce144-2024-04-05T20-54-23.912Z_cropped.png/512x512cc.webp",
-      "position": 81
+      "position": 81,
+      "positionsGained": -9
     },
     {
       "id": 151329,
@@ -35590,9 +35590,9 @@
       ],
       "tracksCount": 11,
       "timePlayed": 6778834,
-      "positionsGained": 11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/42/08/c8/4208c8ac-6ea2-2f97-ba75-3c1712f640c9/mzl.vjxfgenp.jpg/512x512cc.webp",
-      "position": 82
+      "position": 82,
+      "positionsGained": 11
     },
     {
       "id": 498198638,
@@ -35617,9 +35617,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 6665130,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/dd/da/c7/dddac7e6-71a8-79bd-dba6-8d0620381243/mzl.vudonavc.png/512x512cc.webp",
-      "position": 83
+      "position": 83,
+      "positionsGained": -5
     },
     {
       "id": 270954369,
@@ -35644,9 +35644,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 6665130,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/5a/76/ea/5a76eadf-aca4-38c1-6065-c1a42a9a221b/mza_11610344235846104160.png/512x512cc.webp",
-      "position": 84
+      "position": 84,
+      "positionsGained": -5
     },
     {
       "id": 336249253,
@@ -36055,9 +36055,9 @@
       ],
       "tracksCount": 25,
       "timePlayed": 6620146,
-      "positionsGained": -10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/eb/73/c9/eb73c965-072d-5ed2-b9ab-545efd14c799/02a41365-84a9-46e8-8a18-9ec51b3ded6c_ami-identity-369af9b60942ad734b4d9e5e8a801af6-2024-05-21T20-25-51.437Z_cropped.png/512x512cc.webp",
-      "position": 85
+      "position": 85,
+      "positionsGained": -10
     },
     {
       "id": 354623326,
@@ -36081,9 +36081,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 6548400,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/be/d0/20bed0a0-2325-893c-b5b7-ed28ace22626/pr_source.png/512x512cc.webp",
-      "position": 86
+      "position": 86,
+      "positionsGained": -4
     },
     {
       "id": 27880734,
@@ -36107,9 +36107,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 6548400,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/6c/0a/a7/6c0aa710-d9ed-325e-5f0b-0a6e10e4bb7f/mzl.dwnimzmi.jpg/512x512cc.webp",
-      "position": 87
+      "position": 87,
+      "positionsGained": -4
     },
     {
       "id": 1304823362,
@@ -36149,9 +36149,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 6358028,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/b9/5b/fc/b95bfc71-9d33-a194-1722-1ce635b69d56/ami-identity-ae24761de3608ee52087a99d0cd83d87-2024-11-20T23-06-55.760Z_cropped.png/512x512cc.webp",
-      "position": 88
+      "position": 88,
+      "positionsGained": -8
     },
     {
       "id": 1200089113,
@@ -36176,9 +36176,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 6147652,
-      "positionsGained": 9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1c/d0/c4/1cd0c415-016e-f308-569f-a7973c6085ff/pr_source.png/512x512cc.webp",
-      "position": 89
+      "position": 89,
+      "positionsGained": 9
     },
     {
       "id": 1258279972,
@@ -36331,9 +36331,9 @@
       ],
       "tracksCount": 9,
       "timePlayed": 5896006,
-      "positionsGained": 31,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ff/19/c1/ff19c1c0-bd5f-b5e6-3073-fcf2dc107f6c/pr_source.png/512x512cc.webp",
-      "position": 90
+      "position": 90,
+      "positionsGained": 31
     },
     {
       "id": 1795512297,
@@ -36550,9 +36550,9 @@
       ],
       "tracksCount": 13,
       "timePlayed": 5824761,
-      "positionsGained": 49,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/a3/e9/c9a3e987-3952-a6ac-7975-680f2033e660/25UMGIM10586.rgb.jpg/512x512cc.webp",
-      "position": 91
+      "position": 91,
+      "positionsGained": 49
     },
     {
       "id": 720222195,
@@ -36576,9 +36576,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5795280,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/d6/2b/8ed62b5b-01db-a133-7664-a4e6a9cbd2fa/pr_source.png/512x512cc.webp",
-      "position": 92
+      "position": 92,
+      "positionsGained": -2
     },
     {
       "id": 444520760,
@@ -36747,9 +36747,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 5792595,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/a0/82/2e/a0822ef7-bb35-0e8a-26c6-fc17b89cd981/4e221583-bbd6-4b39-a223-ab11ef917eef_ami-identity-2477920ef7d821e53b230e4ca07b3e3e-2024-08-07T23-22-48.742Z_cropped.png/512x512cc.webp",
-      "position": 93
+      "position": 93,
+      "positionsGained": -8
     },
     {
       "id": 780211455,
@@ -36774,9 +36774,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5773050,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/22/10/14221077-66ad-dde0-aa94-4279c5de18d3/634164219628.png/512x512cc.webp",
-      "position": 94
+      "position": 94,
+      "positionsGained": -8
     },
     {
       "id": 15412031,
@@ -36945,9 +36945,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 5663959,
-      "positionsGained": 20,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cc/62/0c/cc620ccb-c10d-c538-ce73-06cf185b3303/mzl.ynbraxen.jpg/512x512cc.webp",
-      "position": 95
+      "position": 95,
+      "positionsGained": 20
     },
     {
       "id": 691533633,
@@ -36972,9 +36972,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5653935,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/09/06/08/09060834-32ef-fd0e-e8e0-378a0c00fef2/2f80b39f-679b-435b-a2ca-596cab82ffb5_file_cropped.png/512x512cc.webp",
-      "position": 96
+      "position": 96,
+      "positionsGained": -8
     },
     {
       "id": 543629340,
@@ -36999,9 +36999,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5653935,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/fa/6c/10/fa6c10f5-7417-9501-19e7-4fde44847217/2b4448ac-7c01-4b5e-aa44-969f61efe8ed_file_cropped.png/512x512cc.webp",
-      "position": 97
+      "position": 97,
+      "positionsGained": -8
     },
     {
       "id": 602767352,
@@ -37026,9 +37026,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5644800,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a6/05/b1/a605b185-1921-aef6-46be-f036f0518c3e/pr_source.png/512x512cc.webp",
-      "position": 98
+      "position": 98,
+      "positionsGained": -7
     },
     {
       "id": 1309148549,
@@ -37053,9 +37053,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5644800,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3b/a1/9e/3ba19e0e-5b03-3c8e-ba61-ef232b5f9922/194171256592.jpg/512x512cc.webp",
-      "position": 99
+      "position": 99,
+      "positionsGained": -7
     },
     {
       "id": 128050210,
@@ -37080,9 +37080,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5643464,
-      "positionsGained": 7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ad/47/eb/ad47eb40-a68e-8a13-755d-2bf44fa7b2b2/ed9230d6-bb21-47d1-b5e1-09eb45272575_ami-identity-9301504ae26ebbedb9d8d3cf6c9dafdb-2024-09-11T20-31-56.674Z_cropped.png/512x512cc.webp",
-      "position": 100
+      "position": 100,
+      "positionsGained": 7
     },
     {
       "id": 1224783801,
@@ -37107,9 +37107,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5634860,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/79/00/a5/7900a5f9-0e62-5a9a-8a2e-199e0996202a/artwork.jpg/512x512cc.webp",
-      "position": 101
+      "position": 101,
+      "positionsGained": 5
     },
     {
       "id": 682277,
@@ -37133,9 +37133,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5502576,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/6e/08/a1/6e08a1e0-e9be-a0e9-f4f4-684432fbe92e/mzl.uftegzsv.jpg/512x512cc.webp",
-      "position": 102
+      "position": 102,
+      "positionsGained": -8
     },
     {
       "id": 76063095,
@@ -37159,9 +37159,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5488416,
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/56/ff/e4/56ffe4cc-373a-ae61-4589-5e51fde286e2/c07e67be-a411-419b-82ce-5dd6c2a16e35_ami-identity-8c7a8ba542588bfb580209e0dfec166e-2024-04-14T06-04-46.343Z_cropped.png/512x512cc.webp",
-      "position": 103
+      "position": 103,
+      "positionsGained": -1
     },
     {
       "id": 847482820,
@@ -37185,9 +37185,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5488416,
-      "positionsGained": -1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/e0/d2/99/e0d2990a-044e-402e-acea-e2e0120e102d/8b41307b-1897-45ff-8f4b-2453d99b44ff_ami-identity-73fe2a93421ecc3669da3b7e99714af7-2022-10-20T05-48-59.960Z_cropped.png/512x512cc.webp",
-      "position": 104
+      "position": 104,
+      "positionsGained": -1
     },
     {
       "id": 435300447,
@@ -37212,9 +37212,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5400124,
-      "positionsGained": 11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/3e/0c/74/3e0c74f9-87b8-639f-517d-4a1cf4bb3c56/pr_source.png/512x512cc.webp",
-      "position": 105
+      "position": 105,
+      "positionsGained": 11
     },
     {
       "id": 1272838229,
@@ -37239,9 +37239,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5112241,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/7d/a2/f3/7da2f30e-e175-5d5d-f516-47e650c96d22/pr_source.png/512x512cc.webp",
-      "position": 106
+      "position": 106,
+      "positionsGained": -11
     },
     {
       "id": 1587414058,
@@ -37490,9 +37490,9 @@
       ],
       "tracksCount": 15,
       "timePlayed": 5102434,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d8/51/7e/d8517ee1-4883-be8f-b1e1-e93923bb0876/1078d2d6-5916-42ba-ad3d-4e1d43a8617c_ami-identity-09df2b561fdce3fcf0037a9e066fb973-2024-04-02T22-14-24.958Z_cropped.png/512x512cc.webp",
-      "position": 107
+      "position": 107,
+      "positionsGained": -11
     },
     {
       "id": 706171903,
@@ -37516,9 +37516,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5072496,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages113/v4/cd/ef/b2/cdefb2b8-2387-d94d-f6ef-4fe2fccf968e/39328380-92fe-4908-afe0-e0758ce3d847_file_cropped.png/512x512cc.webp",
-      "position": 108
+      "position": 108,
+      "positionsGained": -11
     },
     {
       "id": 466357,
@@ -37543,9 +37543,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5015862,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/95/8d/42/958d42f6-09fb-3d6d-474a-5860251a49d2/e4d6a0d4-2bf5-4a20-8565-d70302ea97a0_file_cropped.png/512x512cc.webp",
-      "position": 109
+      "position": 109,
+      "positionsGained": -9
     },
     {
       "id": 1576521417,
@@ -37570,9 +37570,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 5015862,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/0c/2c/67/0c2c67a7-51b8-ce4a-3b4a-a59546c92d42/mza_1888475692343438783.png/512x512cc.webp",
-      "position": 110
+      "position": 110,
+      "positionsGained": -9
     },
     {
       "id": 377939187,
@@ -37597,9 +37597,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 4801804,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/50/be/10/50be1018-fbd7-2865-677f-c65f1535ca67/ami-identity-2798780e5297a38dd40b548298503b11-2024-11-26T22-08-16.856Z_cropped.png/512x512cc.webp",
-      "position": 111
+      "position": 111,
+      "positionsGained": -7
     },
     {
       "id": 20044,
@@ -37623,9 +37623,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 4773664,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/82/cb/fd/82cbfd7d-30ed-9a38-335a-40cf391d852c/mza_17066218157929853002.jpg/512x512cc.webp",
-      "position": 112
+      "position": 112,
+      "positionsGained": 0
     },
     {
       "id": 309335750,
@@ -37650,9 +37650,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 4692000,
-      "positionsGained": 6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/4b/86/90/4b8690ee-dab5-6aea-0080-138c7d29d3d2/ami-identity-a9b8d976fe72d34a0da012252f754e66-2024-10-21T17-12-59.895Z_cropped.png/512x512cc.webp",
-      "position": 113
+      "position": 113,
+      "positionsGained": 6
     },
     {
       "id": 396377227,
@@ -38285,9 +38285,9 @@
       ],
       "tracksCount": 39,
       "timePlayed": 4630162,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/0f/12/87/0f1287f9-df43-9284-9386-24661ae1b759/mzl.nzadjbjo.jpg/512x512cc.webp",
-      "position": 114
+      "position": 114,
+      "positionsGained": -9
     },
     {
       "id": 667839360,
@@ -38312,9 +38312,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 4459080,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/5d/4c/63/5d4c6302-9244-34ea-0b94-aab81f2c1ab4/pr_source.png/512x512cc.webp",
-      "position": 115
+      "position": 115,
+      "positionsGained": -6
     },
     {
       "id": 162731772,
@@ -38515,9 +38515,9 @@
       ],
       "tracksCount": 12,
       "timePlayed": 4384462,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/f9/32/57/f9325768-5ff0-5fd6-63b8-35e3bea30bbd/ami-identity-0c400601ed6ffc0408eba552aa14653a-2024-10-25T13-36-02.255Z_cropped.png/512x512cc.webp",
-      "position": 116
+      "position": 116,
+      "positionsGained": -8
     },
     {
       "id": 497644548,
@@ -38542,9 +38542,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 4371724,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/cf/11/54cf11ab-ac8b-587c-d98f-ac491277ae97/00198704145971_Cover.jpg/512x512cc.webp",
-      "position": 117
+      "position": 117,
+      "positionsGained": -7
     },
     {
       "id": 41334108,
@@ -38569,9 +38569,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 4371724,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/6c/07/81/6c078156-91e3-10e3-3dbb-d64805201759/1c69ad5c-21d5-4f95-aaec-ce1f401bbce0_ami-identity-b3dabdf20db3745db879ec0a903356c2-2023-09-25T19-06-34.532Z_cropped.png/512x512cc.webp",
-      "position": 118
+      "position": 118,
+      "positionsGained": -7
     },
     {
       "id": 324853,
@@ -38596,9 +38596,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 4294836,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/03/d1/b0/03d1b009-781e-5fe3-848d-42e6636d4acf/pr_source.png/512x512cc.webp",
-      "position": 119
+      "position": 119,
+      "positionsGained": -6
     },
     {
       "id": 76061125,
@@ -38623,9 +38623,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 4294836,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/11/a5/b5/11a5b5a9-8a14-2c7b-b518-58aa489ae647/pr_source.png/512x512cc.webp",
-      "position": 120
+      "position": 120,
+      "positionsGained": -6
     },
     {
       "id": 591899010,
@@ -38666,9 +38666,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 4202520,
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/c1/88/52/c1885291-f6f3-58e0-42a4-a402dc438072/ami-identity-6da09ef9671470357efc35d0963cf105-2024-12-19T23-08-35.156Z_cropped.png/512x512cc.webp",
-      "position": 121
+      "position": 121,
+      "positionsGained": 4
     },
     {
       "id": 1486460923,
@@ -38709,9 +38709,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 4202520,
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/e8/4e/59/e84e5967-b624-1a9b-b06c-7cd83ddb7e4f/1d02bf26-6f93-444c-a5f0-3ca669a99474_ami-identity-bf8c76ffdc48f4a6f252bf34e22a4085-2024-04-05T00-36-17.029Z_cropped.png/512x512cc.webp",
-      "position": 122
+      "position": 122,
+      "positionsGained": 4
     },
     {
       "id": 627674564,
@@ -38752,9 +38752,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 4202520,
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/be/9b/63/be9b6372-f30a-1b2b-6c7b-a3d649c259c3/2bcde542-cc65-48a0-b79d-e71d7a3cc10f_ami-identity-df736ca37be09229a925ca89daaf250a-2024-02-26T17-19-33.850Z_cropped.png/512x512cc.webp",
-      "position": 123
+      "position": 123,
+      "positionsGained": 4
     },
     {
       "id": 1093346777,
@@ -38795,9 +38795,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 4202520,
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/ba/20/d8/ba20d835-b885-0c0a-2519-8455b15d8060/mzl.hksatqou.jpg/512x512cc.webp",
-      "position": 124
+      "position": 124,
+      "positionsGained": 4
     },
     {
       "id": 721130075,
@@ -38822,9 +38822,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 3815361,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/1b/a6/01/1ba601d5-5cc1-808a-ae5b-72bf09f2bde7/870d65e9-9423-47cb-9aac-2e7e8ef9a8ea_ami-identity-7c2f79575402daab9bc6c6d88b8b1b8a-2023-03-01T14-51-35.405Z_cropped.png/512x512cc.webp",
-      "position": 125
+      "position": 125,
+      "positionsGained": -8
     },
     {
       "id": 1206070304,
@@ -39025,9 +39025,9 @@
       ],
       "tracksCount": 12,
       "timePlayed": 3777349,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/4d/c5/6c/4dc56c55-6d82-b0a9-a3d5-269df54a7302/a6b6d429-df8d-4617-ab40-9c7bf3b6a2af_ami-identity-1a93ab0d0fec750275fc7c347cf8f095-2023-10-24T16-36-18.525Z_cropped.png/512x512cc.webp",
-      "position": 126
+      "position": 126,
+      "positionsGained": -8
     },
     {
       "id": 602917745,
@@ -39051,9 +39051,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 3729856,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/6d/9b/6a/6d9b6afb-de78-f7c3-57c7-0ea73d6a6503/6142cc9d-a77c-43a1-b203-1fd6e9d4a927_ami-identity-607bb10f24ef10465be203a768ebf602-2024-02-28T21-35-06.886Z_cropped.png/512x512cc.webp",
-      "position": 127
+      "position": 127,
+      "positionsGained": -5
     },
     {
       "id": 15040325,
@@ -39094,9 +39094,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 3562622,
-      "positionsGained": 18,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/e1/fe/fb/e1fefb64-7864-e64c-69b2-89ea42b3d2dd/mzl.oxzsnnrk.jpg/512x512cc.webp",
-      "position": 128
+      "position": 128,
+      "positionsGained": 18
     },
     {
       "id": 20540412,
@@ -39120,9 +39120,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 3511680,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/92/6a/7a926ac5-5677-7739-bebe-07e108c33551/5056167132288_1.jpg/512x512cc.webp",
-      "position": 129
+      "position": 129,
+      "positionsGained": -5
     },
     {
       "id": 557564979,
@@ -39291,9 +39291,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 3340220,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/7b/06/8a/7b068a60-cee7-8708-3ea4-f4120251f2bf/62cae2af-0e4f-4720-9c37-6719d690f3f9_ami-identity-b074008af882758465f73eb32a4081ef-2024-01-23T17-19-55.120Z_cropped.png/512x512cc.webp",
-      "position": 130
+      "position": 130,
+      "positionsGained": -7
     },
     {
       "id": 523758506,
@@ -39317,9 +39317,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 3199266,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/fa/97/04/fa97048e-e1a9-93d5-f531-7a057e5b9dcf/9de7470d-3dd9-4df4-8566-41dfd72bbd92_ami-identity-1b05282c2116ea6b52f4e91f06ea3f1a-2023-11-16T18-54-57.141Z_cropped.png/512x512cc.webp",
-      "position": 131
+      "position": 131,
+      "positionsGained": -2
     },
     {
       "id": 122615,
@@ -39520,9 +39520,9 @@
       ],
       "tracksCount": 12,
       "timePlayed": 3157779,
-      "positionsGained": 15,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/00/0f/f2/000ff276-c977-f6e2-0ff4-0fb19825c3ba/mza_4358712318537594483.png/512x512cc.webp",
-      "position": 132
+      "position": 132,
+      "positionsGained": 15
     },
     {
       "id": 1024822258,
@@ -39546,9 +39546,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 3113684,
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/0e/30/b8/0e30b816-905f-bcdb-0b39-e4e9a24804cc/63e10ebb-1f09-49eb-95d2-f96f53d0d153_ami-identity-da216460ccff1f0cc704245df3aae1b7-2024-07-16T21-08-08.387Z_cropped.png/512x512cc.webp",
-      "position": 133
+      "position": 133,
+      "positionsGained": 4
     },
     {
       "id": 316105037,
@@ -39572,9 +39572,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 3113684,
-      "positionsGained": 4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/ce/0d/79/ce0d7934-2dec-4ca2-5d8e-730abffc5d4c/21457498-0e65-43ec-af67-50dfefdb4d39_ami-identity-3cb9e27c9e8cac96332d33bb5d21fe67-2024-02-22T20-37-58.403Z_cropped.png/512x512cc.webp",
-      "position": 134
+      "position": 134,
+      "positionsGained": 4
     },
     {
       "id": 280708839,
@@ -39598,9 +39598,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 3077220,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/70/5d/45/705d459f-927b-83eb-4fea-67da4ddc2da5/f793bbb8-69ca-49d0-9639-d2a8266ff728_ami-identity-4172495aa134669cbe03b5f7ad2d4f3c-2024-06-21T04-02-39.402Z_cropped.png/512x512cc.webp",
-      "position": 135
+      "position": 135,
+      "positionsGained": 0
     },
     {
       "id": 996166916,
@@ -39656,9 +39656,9 @@
       ],
       "tracksCount": 3,
       "timePlayed": 3063425,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/c9/46/60/c9466034-4990-03f5-0b16-97891afdfc8c/4a17ce13-1c93-40c2-a609-7fd76cd18f2f_file_cropped.png/512x512cc.webp",
-      "position": 136
+      "position": 136,
+      "positionsGained": -5
     },
     {
       "id": 398120,
@@ -39682,9 +39682,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 3006945,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/ec/eb/5e/eceb5ef6-3fff-6035-4ee4-917753043c72/mzl.jglvjuas.jpg/512x512cc.webp",
-      "position": 137
+      "position": 137,
+      "positionsGained": -4
     },
     {
       "id": 278464538,
@@ -39724,9 +39724,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 3002298,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/31/ff/09/31ff09dc-479c-e23e-006e-3810b12bc7da/4ffa51f7-98a2-466f-bc71-0d4a220dcb42_ami-identity-2b030140561304c28397671b03fd9e3f-2023-12-08T05-56-51.387Z_cropped.png/512x512cc.webp",
-      "position": 138
+      "position": 138,
+      "positionsGained": -6
     },
     {
       "id": 1101481312,
@@ -39750,9 +39750,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2988135,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/cf/b7/4e/cfb74eca-725f-07c6-1876-64eb4ecce717/pr_source.png/512x512cc.webp",
-      "position": 139
+      "position": 139,
+      "positionsGained": 0
     },
     {
       "id": 158038,
@@ -39776,9 +39776,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2968581,
-      "positionsGained": 13,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/1d/51/17/1d5117c7-86de-3075-487c-bbfd06ed4b52/mza_8192933590323373427.png/512x512cc.webp",
-      "position": 140
+      "position": 140,
+      "positionsGained": 13
     },
     {
       "id": 1126808565,
@@ -40283,9 +40283,9 @@
       ],
       "tracksCount": 31,
       "timePlayed": 2959509,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/6c/92/d4/6c92d475-7be5-8b7a-a7d8-fdc3d937629e/mza_9478576998108878943.png/512x512cc.webp",
-      "position": 141
+      "position": 141,
+      "positionsGained": -11
     },
     {
       "id": 982302294,
@@ -40309,9 +40309,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2946990,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/3b/93/78/3b937855-3c76-f217-5d02-a41140b6500c/63983291-a6b9-4586-9f3a-c19fc546ea71.png/512x512cc.webp",
-      "position": 142
+      "position": 142,
+      "positionsGained": -6
     },
     {
       "id": 973181994,
@@ -41488,9 +41488,9 @@
       ],
       "tracksCount": 73,
       "timePlayed": 2795592,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/e2/f9/4e/e2f94e88-cb92-bdcc-58e3-67d8d99feebb/0b1a3ecf-86a3-4b7c-b141-b7240347cdf8_ami-identity-9b0c1994b5141111deb465009fae7be4-2024-03-11T17-30-26.013Z_cropped.png/512x512cc.webp",
-      "position": 143
+      "position": 143,
+      "positionsGained": -9
     },
     {
       "id": 566639154,
@@ -41514,9 +41514,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2748993,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/ee/cd/47eecdf5-7bba-0c8a-854b-6a8b8bce5141/pr_source.png/512x512cc.webp",
-      "position": 144
+      "position": 144,
+      "positionsGained": -3
     },
     {
       "id": 386779763,
@@ -41540,9 +41540,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2682510,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/42/b1/ec/42b1ec87-4ebe-7a05-d4b2-2ab50280652c/ami-identity-a1f78b15d1f3ce51150794b9970f0b42-2024-10-20T19-42-35.300Z_cropped.png/512x512cc.webp",
-      "position": 145
+      "position": 145,
+      "positionsGained": -3
     },
     {
       "id": 1174308445,
@@ -41566,9 +41566,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2682510,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f9/6a/0b/f96a0b15-d9b5-eb12-9e04-4481d8e3bba4/df69a244-2aff-4cbf-af01-cc30848ae969_ami-identity-311a34b8a236cc459ab0756ad2c9d473-2024-06-05T16-36-39.238Z_cropped.png/512x512cc.webp",
-      "position": 146
+      "position": 146,
+      "positionsGained": -3
     },
     {
       "id": 1358539712,
@@ -41593,9 +41593,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2654344,
-      "positionsGained": 33,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/bb/86/b8/bb86b8df-26a0-abbb-8db3-ccf2014f3ebc/file_cropped.png/512x512cc.webp",
-      "position": 147
+      "position": 147,
+      "positionsGained": 33
     },
     {
       "id": 1473692829,
@@ -41620,9 +41620,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2565198,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ad/0f/35/ad0f3576-0035-144e-7448-1b7c9d112713/pr_source.png/512x512cc.webp",
-      "position": 148
+      "position": 148,
+      "positionsGained": -4
     },
     {
       "id": 302533564,
@@ -41647,9 +41647,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2565198,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/45/53/bb/4553bbe8-7f5b-92d1-15e9-a8cf2c438b6d/e04d4684-6cad-461c-8418-ad89f8106195_file_cropped.png/512x512cc.webp",
-      "position": 149
+      "position": 149,
+      "positionsGained": -4
     },
     {
       "id": 94287,
@@ -41673,9 +41673,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2562350,
-      "positionsGained": 14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b9/86/de/b986de20-4dd7-2722-08ba-6ab394d90772/pr_source.png/512x512cc.webp",
-      "position": 150
+      "position": 150,
+      "positionsGained": 14
     },
     {
       "id": 106580,
@@ -41699,9 +41699,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2389256,
-      "positionsGained": 21,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/25/9f/ee/259fee71-c54c-7156-a095-288e760b2b09/mza_2692345089151184473.png/512x512cc.webp",
-      "position": 151
+      "position": 151,
+      "positionsGained": 21
     },
     {
       "id": 657515,
@@ -41725,9 +41725,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2328912,
-      "positionsGained": 11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/11/84/6c/11846c4b-359d-a188-c9df-c79ebd1d0401/mza_16732295908170664432.png/512x512cc.webp",
-      "position": 152
+      "position": 152,
+      "positionsGained": 11
     },
     {
       "id": 883131348,
@@ -41768,9 +41768,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 2089024,
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/31/77/b0/3177b0da-f5ec-f46c-473a-bdbf4f2161dc/bc5fdca7-12e1-4ea2-a3e9-f9481d5d25bb_ami-identity-5644914dae79e9896405d9b5b7ac9e89-2023-06-09T04-02-49.194Z_cropped.png/512x512cc.webp",
-      "position": 153
+      "position": 153,
+      "positionsGained": 3
     },
     {
       "id": 960030338,
@@ -41795,9 +41795,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2082060,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d9/c4/8d/d9c48d1d-5046-7731-0889-65b1e3d22648/e6cb9afa-3196-4227-ae14-188f108eec72_ami-identity-05607a94abb4a7494a19465e172e9703-2024-06-13T19-00-49.957Z_cropped.png/512x512cc.webp",
-      "position": 154
+      "position": 154,
+      "positionsGained": -3
     },
     {
       "id": 131278218,
@@ -41821,9 +41821,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2020408,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/03/15/31031580-4753-81b0-78fb-596306f5a9ca/mzi.emzietur.jpg/512x512cc.webp",
-      "position": 155
+      "position": 155,
+      "positionsGained": -7
     },
     {
       "id": 473876709,
@@ -41847,9 +41847,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2020408,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/b7/eb/cf/mzi.ctbfwsel.jpg/512x512cc.webp",
-      "position": 156
+      "position": 156,
+      "positionsGained": -7
     },
     {
       "id": 107587,
@@ -41873,9 +41873,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2010114,
-      "positionsGained": 49,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a9/81/32/a981328c-de6f-678e-6dce-5770dfeefed2/pr_source.png/512x512cc.webp",
-      "position": 157
+      "position": 157,
+      "positionsGained": 49
     },
     {
       "id": 20534,
@@ -41899,9 +41899,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 2001916,
-      "positionsGained": 19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/53/fa/32/53fa32c7-d4fc-0333-b4a2-20ab1f838b0f/mzl.wfnibbvu.jpg/512x512cc.webp",
-      "position": 158
+      "position": 158,
+      "positionsGained": 19
     },
     {
       "id": 667590649,
@@ -42230,9 +42230,9 @@
       ],
       "tracksCount": 20,
       "timePlayed": 1998600,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/30/85/03/308503de-d98b-1764-46d9-fb770cafa246/03271345-9e9b-4c66-a746-37b6a07fea10_ami-identity-9c705f4cecffa1dd8e2c26cf30ac78dd-2023-12-13T21-58-22.659Z_cropped.png/512x512cc.webp",
-      "position": 159
+      "position": 159,
+      "positionsGained": -9
     },
     {
       "id": 290814601,
@@ -43025,9 +43025,9 @@
       ],
       "tracksCount": 49,
       "timePlayed": 1900169,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/a3/5f/b6/a35fb62a-d0bc-8511-858f-4c0532f5782a/3c6dc706-d8de-493a-8060-13b03444fe4a_ami-identity-d59cbd95617167e768f2dbfe6377cf2e-2024-06-19T14-47-58.813Z_cropped.png/512x512cc.webp",
-      "position": 160
+      "position": 160,
+      "positionsGained": -8
     },
     {
       "id": 252299862,
@@ -43052,9 +43052,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1877680,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages123/v4/b2/65/42/b265424d-96ce-913c-ca28-2c3a0b6b4afc/6ae69a05-0a43-4f26-8d63-e499ee8fa8a1_ami-identity-8c68abba538fd306aa91eade0c348667-2023-01-24T16-51-19.145Z_cropped.png/512x512cc.webp",
-      "position": 161
+      "position": 161,
+      "positionsGained": -7
     },
     {
       "id": 1085149646,
@@ -43079,9 +43079,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1877680,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/81/b0/bc/81b0bc35-c73d-99e8-29ff-9acfdd4bd102/file_cropped.png/512x512cc.webp",
-      "position": 162
+      "position": 162,
+      "positionsGained": -7
     },
     {
       "id": 1441017729,
@@ -43120,9 +43120,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 1876342,
-      "positionsGained": 12,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f8/20/bd/f820bdb6-af9c-26da-9bd3-98754a55dd23/ami-identity-06358dee8bfbc1d15e72349071a7ac0b-2024-10-09T20-40-44.090Z_cropped.png/512x512cc.webp",
-      "position": 163
+      "position": 163,
+      "positionsGained": 12
     },
     {
       "id": 35307,
@@ -43147,9 +43147,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1839299,
-      "positionsGained": 48,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a5/c1/47/a5c147ed-6e7d-9330-94c8-a87881181926/pr_source.png/512x512cc.webp",
-      "position": 164
+      "position": 164,
+      "positionsGained": 48
     },
     {
       "id": 405340,
@@ -43173,9 +43173,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1833530,
-      "positionsGained": 60,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/70/ba/8a/70ba8a52-eb36-31cd-5c08-9b12baa22848/pr_source.png/512x512cc.webp",
-      "position": 165
+      "position": 165,
+      "positionsGained": 60
     },
     {
       "id": 20207179,
@@ -43792,9 +43792,9 @@
       ],
       "tracksCount": 38,
       "timePlayed": 1817048,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/fe/83/9c/fe839c35-6f9c-2995-61b6-91b35a6e3773/ami-identity-d62bccb58f606a6d4327ce50020b20db-2025-01-07T15-50-48.160Z_cropped.png/512x512cc.webp",
-      "position": 166
+      "position": 166,
+      "positionsGained": -9
     },
     {
       "id": 1436091603,
@@ -43818,9 +43818,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1813260,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/91/b0/cf91b07c-aca2-4511-e61c-63d13b8d1117/075679868770.jpg/512x512cc.webp",
-      "position": 167
+      "position": 167,
+      "positionsGained": -9
     },
     {
       "id": 268060762,
@@ -43844,9 +43844,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1813260,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/63/54/a6635418-7d49-b237-d1c9-ba85fa57dbc6/075679886613.jpg/512x512cc.webp",
-      "position": 168
+      "position": 168,
+      "positionsGained": -9
     },
     {
       "id": 1299844941,
@@ -43870,9 +43870,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1813260,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/0d/09/cd/0d09cd3f-f8d2-c28b-eac1-53920145a500/pr_source.png/512x512cc.webp",
-      "position": 169
+      "position": 169,
+      "positionsGained": -9
     },
     {
       "id": 253406605,
@@ -43896,9 +43896,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1813260,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/63/54/a6635418-7d49-b237-d1c9-ba85fa57dbc6/075679886613.jpg/512x512cc.webp",
-      "position": 170
+      "position": 170,
+      "positionsGained": -9
     },
     {
       "id": 445381314,
@@ -43922,9 +43922,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1813260,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a3/55/bb/a355bbfb-68cc-259a-453f-d75acb6ef27c/mzl.zcmvjhmc.jpg/512x512cc.webp",
-      "position": 171
+      "position": 171,
+      "positionsGained": -9
     },
     {
       "id": 156250,
@@ -43948,9 +43948,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1790532,
-      "positionsGained": 14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5c/b8/28/5cb8286c-e964-e67a-0976-4b4d2ac92820/634457580626.jpg/512x512cc.webp",
-      "position": 172
+      "position": 172,
+      "positionsGained": 14
     },
     {
       "id": 1690808882,
@@ -43975,9 +43975,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1786433,
-      "positionsGained": 28,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/dc/9f/00/dc9f0062-f2e5-3bff-6426-ead822c62c25/6bd0e700-2079-4283-9d29-f866223cbaa6_ami-identity-fe7d608a2e594eb4d162479e82ebdd4e-2024-03-12T17-07-14.416Z_cropped.png/512x512cc.webp",
-      "position": 173
+      "position": 173,
+      "positionsGained": 28
     },
     {
       "id": 448854570,
@@ -44002,9 +44002,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1771572,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/bf/fd/e9/bffde9b6-4956-e1d8-fecc-d8423d4caeb0/ami-identity-6ec1d9163d7cc09775873d7eb943bc85-2025-01-28T14-13-14.264Z_cropped.png/512x512cc.webp",
-      "position": 174
+      "position": 174,
+      "positionsGained": -9
     },
     {
       "id": 487883,
@@ -44028,9 +44028,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1746024,
-      "positionsGained": 1,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/39/51/0c/39510cd0-3fab-a0fe-462c-58ac92214fde/mza_3666921924894062655.png/512x512cc.webp",
-      "position": 175
+      "position": 175,
+      "positionsGained": 1
     },
     {
       "id": 1536429348,
@@ -44055,9 +44055,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1739960,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/fd/94/ec/fd94ec93-e82f-bcd4-61d6-0c3884fa0227/ami-identity-34043dbeadeb9bd7ff2463d570f34c82-2025-02-11T11-49-55.386Z_cropped.png/512x512cc.webp",
-      "position": 176
+      "position": 176,
+      "positionsGained": -5
     },
     {
       "id": 151910203,
@@ -44081,9 +44081,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1726536,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/3a/17/ce/3a17ce40-8d3f-31bd-df8e-f41af049d672/mzl.hhxqbqhe.jpg/512x512cc.webp",
-      "position": 177
+      "position": 177,
+      "positionsGained": -11
     },
     {
       "id": 403746928,
@@ -44124,9 +44124,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 1716006,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/c0/18/ee/c018eec7-fb3a-8294-db97-494c57744fa0/d6436d38-b5a4-4fe0-b09a-c7d9b225561a_file_cropped.png/512x512cc.webp",
-      "position": 178
+      "position": 178,
+      "positionsGained": 5
     },
     {
       "id": 927720279,
@@ -44150,9 +44150,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1715200,
-      "positionsGained": -10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/64/09/48/64094869-a74a-3a07-0a1f-3f57e4ee5dc5/3fbb07ed-dacd-4d65-a3f5-b1185c643825_ami-identity-babf96f99ec7adc78f66acfc16c5afec-2024-06-14T06-59-33.027Z_cropped.png/512x512cc.webp",
-      "position": 179
+      "position": 179,
+      "positionsGained": -10
     },
     {
       "id": 914125510,
@@ -44176,9 +44176,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1715200,
-      "positionsGained": -10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/d6/92/f5/d692f588-1609-40fe-3a23-ec54f9142000/ade1484b-5b43-426d-8990-62d8701204bf_ami-identity-98c29be3d0ee8248d0dab4966617a220-2024-03-22T14-25-59.249Z_cropped.png/512x512cc.webp",
-      "position": 180
+      "position": 180,
+      "positionsGained": -10
     },
     {
       "id": 1514734890,
@@ -44203,9 +44203,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1710863,
-      "positionsGained": -13,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/18/5b/ab185b83-a490-fad6-e6a3-9db775bf0f9b/artwork.jpg/512x512cc.webp",
-      "position": 181
+      "position": 181,
+      "positionsGained": -13
     },
     {
       "id": 551695,
@@ -44229,9 +44229,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1703706,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/be/48/9a/be489a17-b91b-50c0-cba3-b24d938fc927/mza_8098407866351572991.png/512x512cc.webp",
-      "position": 182
+      "position": 182,
+      "positionsGained": -3
     },
     {
       "id": 95778,
@@ -44255,9 +44255,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1667106,
-      "positionsGained": -10,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/da/70/76/da7076b9-21e6-eb57-1131-c58f86cd6835/mzl.uxljjmvz.jpg/512x512cc.webp",
-      "position": 183
+      "position": 183,
+      "positionsGained": -10
     },
     {
       "id": 183313439,
@@ -45226,9 +45226,9 @@
       ],
       "tracksCount": 60,
       "timePlayed": 1659817,
-      "positionsGained": -17,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/dd/28/c7/dd28c79a-772f-7a3c-2ce6-20da85b62e54/a4e831ac-410f-4178-a957-cd60e0f3c406_ami-identity-759967e43150fe52efc34501d7c47ce8-2024-09-27T16-52-53.459Z_cropped.png/512x512cc.webp",
-      "position": 184
+      "position": 184,
+      "positionsGained": -17
     },
     {
       "id": 739033803,
@@ -45493,9 +45493,9 @@
       ],
       "tracksCount": 16,
       "timePlayed": 1472991,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/15/e3/cb/15e3cbe3-8ad5-a2d0-0b59-15c07bab82dc/06436f15-4a2a-42a9-97db-6720625a1484_ami-identity-09caa0e891dc6f26722943e90fb45e1a-2023-07-18T17-50-06.378Z_cropped.png/512x512cc.webp",
-      "position": 185
+      "position": 185,
+      "positionsGained": -11
     },
     {
       "id": 280215834,
@@ -45520,9 +45520,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1450266,
-      "positionsGained": 16,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/47/79/63/47796327-5841-8691-ac9a-9e56e8e9d782/ami-identity-9dc79b57efd6f0e1ede00c6af8f8954c-2025-02-14T03-00-28.587Z_cropped.png/512x512cc.webp",
-      "position": 186
+      "position": 186,
+      "positionsGained": 16
     },
     {
       "id": 98742,
@@ -45546,9 +45546,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1435218,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/87/bf/59/87bf599b-b3b0-49ec-b313-abc29825948f/mza_3672144982174520189.png/512x512cc.webp",
-      "position": 187
+      "position": 187,
+      "positionsGained": -2
     },
     {
       "id": 63840869,
@@ -45572,9 +45572,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1428840,
-      "positionsGained": 9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/66/33/b0/6633b0f1-4b57-ea41-e613-ed5d1db75ca1/pr_source.png/512x512cc.webp",
-      "position": 188
+      "position": 188,
+      "positionsGained": 9
     },
     {
       "id": 368242,
@@ -45598,9 +45598,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1425888,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/03/55/ea/0355eadc-12e5-8c02-905f-716258d3e610/pr_source.png/512x512cc.webp",
-      "position": 189
+      "position": 189,
+      "positionsGained": -11
     },
     {
       "id": 255233,
@@ -45624,9 +45624,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1406690,
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/91/ab/10/91ab10a7-737b-ec27-c885-da85193dac4c/4daff581-232f-4331-bff8-7ceaee2730a2_ami-identity-95bd069f34ada194188787177eed304f-2024-09-19T08-15-41.744Z_cropped.png/512x512cc.webp",
-      "position": 190
+      "position": 190,
+      "positionsGained": 3
     },
     {
       "id": 15469287,
@@ -45650,9 +45650,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1400030,
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/20/be/7c/20be7cee-3ea0-ce98-5cac-e5fd0b2b22b2/pr_source.png/512x512cc.webp",
-      "position": 191
+      "position": 191,
+      "positionsGained": 3
     },
     {
       "id": 79943,
@@ -45676,9 +45676,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1386996,
-      "positionsGained": 38,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/07/07/d0/0707d08b-288f-ab96-b05e-6a8aff5d71f6/mza_4319209039277070893.png/512x512cc.webp",
-      "position": 192
+      "position": 192,
+      "positionsGained": 38
     },
     {
       "id": 2322190,
@@ -45702,9 +45702,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1379469,
-      "positionsGained": 22,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/bb/9b/8b/bb9b8b0d-5537-906d-ff75-f3aa8cd67362/pr_source.png/512x512cc.webp",
-      "position": 193
+      "position": 193,
+      "positionsGained": 22
     },
     {
       "id": 127329,
@@ -45728,9 +45728,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1377693,
-      "positionsGained": 25,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/a9/3b/ee/a93beec2-4e5b-50d5-0447-7f9b6e5df969/mza_8018811082061201081.png/512x512cc.webp",
-      "position": 194
+      "position": 194,
+      "positionsGained": 25
     },
     {
       "id": 274649,
@@ -45754,9 +45754,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1377693,
-      "positionsGained": 25,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/a9/6b/4e/a96b4e04-9216-5e92-c68d-835999c8ee2c/mzl.xbialgio.jpg/512x512cc.webp",
-      "position": 195
+      "position": 195,
+      "positionsGained": 25
     },
     {
       "id": 378430797,
@@ -45797,9 +45797,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 1359462,
-      "positionsGained": 7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/b9/df/6e/b9df6e88-325e-6b6c-4d29-8b22f074220d/ami-identity-8499460c726198573916ee85eda9c23a-2025-01-13T13-15-16.595Z_cropped.png/512x512cc.webp",
-      "position": 196
+      "position": 196,
+      "positionsGained": 7
     },
     {
       "id": 955487,
@@ -45823,9 +45823,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1308160,
-      "positionsGained": 7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/43/18/45/431845c2-59b1-3cd5-413e-e08d37a0b925/pr_source.png/512x512cc.webp",
-      "position": 197
+      "position": 197,
+      "positionsGained": 7
     },
     {
       "id": 461577,
@@ -45849,9 +45849,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1268895,
-      "positionsGained": 23,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/c5/d5/84/c5d58481-4a44-6f73-2d64-0a171747ef56/mza_8374858786942407735.png/512x512cc.webp",
-      "position": 198
+      "position": 198,
+      "positionsGained": 23
     },
     {
       "id": 1239717825,
@@ -45876,9 +45876,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1265160,
-      "positionsGained": -18,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/fd/9b/d1/fd9bd188-596f-4e72-fa75-c3b1e9614413/mza_8866307029188129263.jpg/512x512cc.webp",
-      "position": 199
+      "position": 199,
+      "positionsGained": -18
     },
     {
       "id": 70412,
@@ -45902,9 +45902,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1260434,
-      "positionsGained": 26,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/2c/72/91/2c7291e0-7690-c5e3-ed0c-508408e2f8e1/mzl.zzbywmnh.jpg/512x512cc.webp",
-      "position": 200
+      "position": 200,
+      "positionsGained": 26
     },
     {
       "id": 281070699,
@@ -45928,9 +45928,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1248650,
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1b/d3/b7/1bd3b72f-21c1-8897-542e-d0f407bc5a44/pr_source.png/512x512cc.webp",
-      "position": 201
+      "position": 201,
+      "positionsGained": -19
     },
     {
       "id": 140872900,
@@ -45954,9 +45954,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1236480,
-      "positionsGained": -18,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/15/46/eb/1546eb9b-6906-2e42-cbd0-8a530ffeeb17/mza_18296396950535333133.jpg/512x512cc.webp",
-      "position": 202
+      "position": 202,
+      "positionsGained": -18
     },
     {
       "id": 1971863,
@@ -45980,9 +45980,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1234935,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/16/2c/76/162c767d-b00a-5664-1548-df303ae12729/mza_8084110850478364065.png/512x512cc.webp",
-      "position": 203
+      "position": 203,
+      "positionsGained": -3
     },
     {
       "id": 471528,
@@ -46006,9 +46006,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1213752,
-      "positionsGained": 39,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/72/a3/cb/72a3cb19-c1cc-1cd2-d9d5-5299d034dec7/mzl.hkirmsoh.png/512x512cc.webp",
-      "position": 204
+      "position": 204,
+      "positionsGained": 39
     },
     {
       "id": 1295432230,
@@ -46032,9 +46032,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1210608,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/fa/e3/41/fae341bc-4b37-c665-fc0c-774efec57107/14aa2a05-ac6a-430c-8ee3-cc697ae41dc2_ami-identity-d9940009aa63624cc02d1873f255e0d5-2024-06-25T16-56-17.409Z_cropped.png/512x512cc.webp",
-      "position": 205
+      "position": 205,
+      "positionsGained": -9
     },
     {
       "id": 82842423,
@@ -46315,9 +46315,9 @@
       ],
       "tracksCount": 17,
       "timePlayed": 1189797,
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/a9/02/09/a9020987-7348-89b3-c225-ec9127a6ecbb/0686c936-7af2-48e6-a04f-d15cf2437398_ami-identity-19aec74056de095bcdd2d625f42128c4-2024-07-30T18-44-10.428Z_cropped.png/512x512cc.webp",
-      "position": 206
+      "position": 206,
+      "positionsGained": -19
     },
     {
       "id": 688910162,
@@ -46518,9 +46518,9 @@
       ],
       "tracksCount": 12,
       "timePlayed": 1188648,
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/aa/03/82/aa038276-b55a-3702-a91f-7ded47452f1d/pr_source.png/512x512cc.webp",
-      "position": 207
+      "position": 207,
+      "positionsGained": -19
     },
     {
       "id": 97151472,
@@ -46544,9 +46544,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1176160,
-      "positionsGained": 48,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/e1/71/c4/e171c4ce-1d97-4164-715a-a4811e883958/888174464077.jpg/512x512cc.webp",
-      "position": 208
+      "position": 208,
+      "positionsGained": 48
     },
     {
       "id": 13793427,
@@ -46570,9 +46570,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1175770,
-      "positionsGained": -20,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/60/a7/85/60a78502-944d-a7c2-1616-d35605b6fc2d/mzl.zmapffmr.jpg/512x512cc.webp",
-      "position": 209
+      "position": 209,
+      "positionsGained": -20
     },
     {
       "id": 1424439211,
@@ -46597,9 +46597,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1174725,
-      "positionsGained": -20,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/a9/d5/56/a9d55651-e9f8-d7ed-79cb-130c104c4163/c7a78739-4d9c-43f1-8ca3-aa2b93eb4963_file_cropped.png/512x512cc.webp",
-      "position": 210
+      "position": 210,
+      "positionsGained": -20
     },
     {
       "id": 147717,
@@ -46623,9 +46623,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1157328,
-      "positionsGained": -20,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/4e/f5/65/4ef5650b-609d-6e10-4b63-9961e2454054/pr_source.png/512x512cc.webp",
-      "position": 211
+      "position": 211,
+      "positionsGained": -20
     },
     {
       "id": 205732582,
@@ -47050,9 +47050,9 @@
       ],
       "tracksCount": 26,
       "timePlayed": 1152990,
-      "positionsGained": -20,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/7d/8d/b2/7d8db228-e4f1-3835-3f8f-b4ad1be252ab/9c2ff831-6645-4025-8ec0-7400cc365d10_ami-identity-9425cfdc876613edeff76fc375e35c08-2023-05-10T00-39-37.614Z_cropped.png/512x512cc.webp",
-      "position": 212
+      "position": 212,
+      "positionsGained": -20
     },
     {
       "id": 459885,
@@ -47076,9 +47076,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1115950,
-      "positionsGained": -6,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/12/61/b5/1261b57d-f889-0053-6f9d-59350c9e2ec3/7fdcbcfe-f5ef-40f6-87a8-31c03165872d_file_cropped.png/512x512cc.webp",
-      "position": 213
+      "position": 213,
+      "positionsGained": -6
     },
     {
       "id": 1066207235,
@@ -47119,9 +47119,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 1111248,
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/71/95/36/719536a0-857a-0cf5-7b4c-f49deb4b1a84/file_cropped.png/512x512cc.webp",
-      "position": 214
+      "position": 214,
+      "positionsGained": -19
     },
     {
       "id": 579050972,
@@ -47162,9 +47162,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 1097665,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/94/99/fa/9499faca-2285-dc50-88bc-2ec994ef5a33/file_cropped.png/512x512cc.webp",
-      "position": 215
+      "position": 215,
+      "positionsGained": -7
     },
     {
       "id": 1302824608,
@@ -47365,9 +47365,9 @@
       ],
       "tracksCount": 12,
       "timePlayed": 1068015,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/b1/5c/a4/b15ca441-ea6b-ab03-66ce-4dabc1b1c611/ami-identity-674df84f49dc2062d33bd758a2b6e171-2025-01-23T08-56-52.669Z_cropped.png/512x512cc.webp",
-      "position": 216
+      "position": 216,
+      "positionsGained": -7
     },
     {
       "id": 1266012804,
@@ -47391,9 +47391,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1064620,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fe/2f/b3/fe2fb397-09ee-d6c1-5954-2ce520bf3d24/pr_source.png/512x512cc.webp",
-      "position": 217
+      "position": 217,
+      "positionsGained": -7
     },
     {
       "id": 910641213,
@@ -47418,9 +47418,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1053385,
-      "positionsGained": 22,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/eb/00/df/eb00dfe0-de7e-c2ca-efa3-837d771a6f3e/pr_source.png/512x512cc.webp",
-      "position": 218
+      "position": 218,
+      "positionsGained": 22
     },
     {
       "id": 1384072011,
@@ -47445,9 +47445,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1048030,
-      "positionsGained": 22,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/7c/0f/1f/7c0f1f53-05d2-46f4-53e8-53a0cacff52f/file_cropped.png/512x512cc.webp",
-      "position": 219
+      "position": 219,
+      "positionsGained": 22
     },
     {
       "id": 36007,
@@ -47471,9 +47471,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1019712,
-      "positionsGained": -22,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/d5/dc/25d5dc67-bf45-6e42-510e-bcf6bcee1cda/00602547377951.rgb.jpg/512x512cc.webp",
-      "position": 220
+      "position": 220,
+      "positionsGained": -22
     },
     {
       "id": 95110,
@@ -47497,9 +47497,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1019712,
-      "positionsGained": -22,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/10/2e/6e/102e6e2f-a64a-9687-b21e-fe41b64e7ca7/mzl.tqbxjryp.jpg/512x512cc.webp",
-      "position": 221
+      "position": 221,
+      "positionsGained": -22
     },
     {
       "id": 492548,
@@ -47523,9 +47523,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 1004405,
-      "positionsGained": -9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/0b/c3/ba/0bc3badc-59b8-df18-433d-4b269c453b28/mzl.riuiwuyd.jpg/512x512cc.webp",
-      "position": 222
+      "position": 222,
+      "positionsGained": -9
     },
     {
       "id": 1227489516,
@@ -47549,9 +47549,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 984815,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/17/1d/13/171d1379-206b-3961-0de0-c947ba75c79b/00050087370435.rgb.jpg/512x512cc.webp",
-      "position": 223
+      "position": 223,
+      "positionsGained": -7
     },
     {
       "id": 15160573,
@@ -47575,9 +47575,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 978860,
-      "positionsGained": 30,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/24/4b/aa/244baa97-a530-e4b9-b679-bc8ac6e48b21/mzl.livjpgkp.png/512x512cc.webp",
-      "position": 224
+      "position": 224,
+      "positionsGained": 30
     },
     {
       "id": 1168822104,
@@ -47602,9 +47602,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 947200,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/7c/df/06/7cdf06b3-ef17-9a55-2e08-91340e50005c/252eb4a1-a7ae-492b-b924-23b434c85229_ami-identity-aedc1f00c95245e01421552039555b2a-2023-11-10T22-19-52.264Z_cropped.png/512x512cc.webp",
-      "position": 225
+      "position": 225,
+      "positionsGained": -3
     },
     {
       "id": 464468299,
@@ -47629,9 +47629,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 926196,
-      "positionsGained": -21,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/1f/81/501f81db-a235-8a43-f583-cedfdcb2db7f/pr_source.png/512x512cc.webp",
-      "position": 226
+      "position": 226,
+      "positionsGained": -21
     },
     {
       "id": 104063,
@@ -47655,9 +47655,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 908930,
-      "positionsGained": 24,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/07/82/52/0782522d-b254-7778-c7c7-42ebf870a9e0/mza_1983929805131727500.png/512x512cc.webp",
-      "position": 227
+      "position": 227,
+      "positionsGained": 24
     },
     {
       "id": 3251807,
@@ -47681,9 +47681,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 902163,
-      "positionsGained": 16,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ef/30/15/ef30150b-b27d-9561-f5f8-a8a09620730d/pr_source.png/512x512cc.webp",
-      "position": 228
+      "position": 228,
+      "positionsGained": 16
     },
     {
       "id": 991444375,
@@ -47707,9 +47707,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 902163,
-      "positionsGained": 16,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/34/b4/0f/34b40f06-af71-1ce1-4d73-0821b3d47e6d/bb37a9dd-2c52-4113-b286-6ebf5dc65b2b_ami-identity-f0bbc93cb1773af1f5d427cdc762c1fa-2024-07-23T22-16-01.056Z_cropped.png/512x512cc.webp",
-      "position": 229
+      "position": 229,
+      "positionsGained": 16
     },
     {
       "id": 76062872,
@@ -47733,9 +47733,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 902163,
-      "positionsGained": 16,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/2f/df/7b2fdfbc-404f-1357-5eba-cbbbe492ddb2/jacket_ESCL02662B00Z_550.jpg/512x512cc.webp",
-      "position": 230
+      "position": 230,
+      "positionsGained": 16
     },
     {
       "id": 903443842,
@@ -47760,9 +47760,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 872620,
-      "positionsGained": 21,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/25/fe/6e/25fe6e48-119f-3c30-5a66-f2c09571315c/pr_source.png/512x512cc.webp",
-      "position": 231
+      "position": 231,
+      "positionsGained": 21
     },
     {
       "id": 1259394584,
@@ -47803,9 +47803,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 867056,
-      "positionsGained": 15,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ab/cd/23/abcd23e1-6ff4-5cec-fb75-993e529e9ae2/d0ef7c06-f87e-40f2-8495-2a93df71d23e_file_cropped.png/512x512cc.webp",
-      "position": 232
+      "position": 232,
+      "positionsGained": 15
     },
     {
       "id": 300117743,
@@ -47829,9 +47829,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 844535,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/70/91/99/709199a5-0722-1648-0697-a00f1691da9c/pr_source.png/512x512cc.webp",
-      "position": 233
+      "position": 233,
+      "positionsGained": 0
     },
     {
       "id": 73776150,
@@ -47855,9 +47855,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 844535,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/33/b5/b5/33b5b58f-a862-1ce3-5489-04cca0434928/36e10344-41d0-4efd-91e4-3bfbaa7285d9_ami-identity-cbed3ba7572460ae52e7c8b70d74fd91-2023-08-22T22-44-13.479Z_cropped.png/512x512cc.webp",
-      "position": 234
+      "position": 234,
+      "positionsGained": 0
     },
     {
       "id": 13622,
@@ -48042,9 +48042,9 @@
       ],
       "tracksCount": 11,
       "timePlayed": 839625,
-      "positionsGained": -24,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages113/v4/c3/67/98/c3679827-0356-57c7-84fe-d5fd9def6425/d3560544-ba7c-40be-ab31-b1a16f4f29b8_ami-identity-5b36fa49828a7925c577be1e10f4e86c-2023-01-06T11-56-10.588Z_cropped.png/512x512cc.webp",
-      "position": 235
+      "position": 235,
+      "positionsGained": -24
     },
     {
       "id": 137873,
@@ -48068,9 +48068,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 836493,
-      "positionsGained": 13,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/52/a9/e1/52a9e1fe-1736-7521-e3d1-1e038d98ace3/mzl.fhmxgvww.jpg/512x512cc.webp",
-      "position": 236
+      "position": 236,
+      "positionsGained": 13
     },
     {
       "id": 70127,
@@ -48094,9 +48094,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 835395,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/8c/29/bd/8c29bd74-7db5-2bfc-0926-7f00052e9b00/mza_1530129651409641118.png/512x512cc.webp",
-      "position": 237
+      "position": 237,
+      "positionsGained": -2
     },
     {
       "id": 1132604153,
@@ -48121,9 +48121,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 810055,
-      "positionsGained": 17,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/53/91/85/53918595-762a-1992-542f-e2ca3f188cc4/mza_7627624161292392921.jpg/512x512cc.webp",
-      "position": 238
+      "position": 238,
+      "positionsGained": 17
     },
     {
       "id": 1213405916,
@@ -48372,9 +48372,9 @@
       ],
       "tracksCount": 15,
       "timePlayed": 799606,
-      "positionsGained": -25,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages113/v4/fd/de/46/fdde467c-c035-bee4-2ada-874a64dd82c4/a233b0ce-4154-4146-a927-3d9614c0e5a9_ami-identity-0695df847f31eee237f30b0199060c4b-2023-01-19T17-15-55.224Z_cropped.png/512x512cc.webp",
-      "position": 239
+      "position": 239,
+      "positionsGained": -25
     },
     {
       "id": 51688,
@@ -48398,9 +48398,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 791404,
-      "positionsGained": 8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/67/12/c8/6712c87b-b01c-5943-64d1-93aa8193895c/mzl.nvltszvk.jpg/512x512cc.webp",
-      "position": 240
+      "position": 240,
+      "positionsGained": 8
     },
     {
       "id": 393703,
@@ -48424,9 +48424,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 770346,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/02/a2/22/02a22288-86c1-b748-4938-886de6902bca/pr_source.png/512x512cc.webp",
-      "position": 241
+      "position": 241,
+      "positionsGained": -3
     },
     {
       "id": 160731620,
@@ -48451,9 +48451,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 766197,
-      "positionsGained": -25,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/18/c0/8d/18c08daa-2bb3-86af-bca0-a3c8fe207813/ed56a2fe-b50b-46ce-a8f3-2d80af390ee5_ami-identity-faf147cc6bb8ae30577b59f8c0d65e83-2023-07-07T18-34-29.291Z_cropped.png/512x512cc.webp",
-      "position": 242
+      "position": 242,
+      "positionsGained": -25
     },
     {
       "id": 1561456005,
@@ -48478,9 +48478,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 766197,
-      "positionsGained": -25,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/71/65/3d/71653d19-2b45-303b-4ddc-9d3d46bbd9a8/pr_source.png/512x512cc.webp",
-      "position": 243
+      "position": 243,
+      "positionsGained": -25
     },
     {
       "id": 730498854,
@@ -48505,9 +48505,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 756400,
-      "positionsGained": -21,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/5b/a0/0e/5ba00ec4-b813-cd6e-44ea-c70cb47e627e/mzl.rijzhcki.png/512x512cc.webp",
-      "position": 244
+      "position": 244,
+      "positionsGained": -21
     },
     {
       "id": 1441522327,
@@ -48532,9 +48532,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 756400,
-      "positionsGained": -21,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d5/5d/65/d55d6543-55e3-214b-8739-27f150e0de07/859715860405_cover.jpg/512x512cc.webp",
-      "position": 245
+      "position": 245,
+      "positionsGained": -21
     },
     {
       "id": 320569549,
@@ -48559,9 +48559,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 716256,
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/3a/c1/a3/3ac1a308-06fe-f693-ea95-09ca2b2c88a1/pr_source.png/512x512cc.webp",
-      "position": 246
+      "position": 246,
+      "positionsGained": -19
     },
     {
       "id": 284055028,
@@ -48730,9 +48730,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 715852,
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/d3/75/66/d3756682-dbef-5eb1-687d-0b755f68b0ab/3f8e1a99-b047-40b5-8d15-6f5ccd4f48da_ami-identity-544469acf16e307f8530bf9927d4e52e-2023-01-27T12-19-35.365Z_cropped.png/512x512cc.webp",
-      "position": 247
+      "position": 247,
+      "positionsGained": -19
     },
     {
       "id": 1210225867,
@@ -48757,9 +48757,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 712905,
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/dd/96/62/dd966253-10e8-c453-b355-9c1572d769a0/51d164a6-8c59-40e9-bfe8-c1a130002d6e_ami-identity-96b3a53fede2eec1677bc74d4e032408-2024-07-31T20-42-38.881Z_cropped.png/512x512cc.webp",
-      "position": 248
+      "position": 248,
+      "positionsGained": -19
     },
     {
       "id": 30624911,
@@ -48784,9 +48784,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 690963,
-      "positionsGained": 9,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/50/d0/6f/50d06fcd-c9fa-8b9d-be78-e08b4fa0e986/9c185a91-61c1-4390-8031-c99beaecdf74_ami-identity-0b49835731a54c62a57615393723d301-2024-06-11T23-25-21.233Z_cropped.png/512x512cc.webp",
-      "position": 249
+      "position": 249,
+      "positionsGained": 9
     },
     {
       "id": 1591275372,
@@ -48811,9 +48811,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 690048,
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/05/1a/38/051a382a-d71f-397d-a187-4e262fb779ac/file_cropped.png/512x512cc.webp",
-      "position": 250
+      "position": 250,
+      "positionsGained": -19
     },
     {
       "id": 398508609,
@@ -48838,9 +48838,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 688464,
-      "positionsGained": 32,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/12/bf/f1/12bff1a3-8277-eb9f-0c94-7f591d6b59d0/d8e11f4f-8bf0-48aa-a53a-f24b53de2168_ami-identity-4c77e3404276d0c94da3ffb231f0f36a-2024-03-12T23-27-57.604Z_cropped.png/512x512cc.webp",
-      "position": 251
+      "position": 251,
+      "positionsGained": 32
     },
     {
       "id": 533839517,
@@ -49073,9 +49073,9 @@
       ],
       "tracksCount": 14,
       "timePlayed": 679008,
-      "positionsGained": -20,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/28/15/45/28154562-8c9b-7404-e9de-30dfc9144197/b4dee0e2-cb4c-4ea2-8416-94adfc89ae00_ami-identity-ed88c3a458c42338a6e0536b9280e8b3-2024-05-31T11-00-03.203Z_cropped.png/512x512cc.webp",
-      "position": 252
+      "position": 252,
+      "positionsGained": -20
     },
     {
       "id": 1346248224,
@@ -49100,9 +49100,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 666513,
-      "positionsGained": 7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4b/40/4c/4b404c78-67e2-f8cf-ed46-f64664e50389/pr_source.png/512x512cc.webp",
-      "position": 253
+      "position": 253,
+      "positionsGained": 7
     },
     {
       "id": 638430219,
@@ -49127,9 +49127,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 659694,
-      "positionsGained": -18,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/fe/a9/ef/fea9efd2-ce62-b8ce-1e1b-60ecfded80c4/9ce42030-538e-4818-a490-98ef9f3f9c97_ami-identity-5581700eeaddc299034720314d9cb2d2-2023-10-24T17-03-12.396Z_cropped.png/512x512cc.webp",
-      "position": 254
+      "position": 254,
+      "positionsGained": -18
     },
     {
       "id": 1195231,
@@ -49153,9 +49153,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 657448,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ff/3d/b0/ff3db00e-8a4c-5e99-a160-64e72bcca60b/pr_source.png/512x512cc.webp",
-      "position": 255
+      "position": 255,
+      "positionsGained": -2
     },
     {
       "id": 471260298,
@@ -49388,9 +49388,9 @@
       ],
       "tracksCount": 14,
       "timePlayed": 655646,
-      "positionsGained": -19,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages123/v4/c3/ec/ba/c3ecba71-c321-0d47-785b-cbdca4de42d5/0d3aa04e-ac7b-4f70-a51b-3e5a4604e715_file_cropped.png/512x512cc.webp",
-      "position": 256
+      "position": 256,
+      "positionsGained": -19
     },
     {
       "id": 164376380,
@@ -49591,9 +49591,9 @@
       ],
       "tracksCount": 12,
       "timePlayed": 641853,
-      "positionsGained": -18,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/9a/c3/cd/9ac3cdd2-f979-5d7b-9938-4007056acaa3/7d65fc1e-686a-4267-9685-84e7e5275015_ami-identity-3b888f3d8347ea4b09613af854206d17-2024-05-04T00-23-44.039Z_cropped.png/512x512cc.webp",
-      "position": 257
+      "position": 257,
+      "positionsGained": -18
     },
     {
       "id": 156604,
@@ -49617,9 +49617,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 639084,
-      "positionsGained": 3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/5b/fd/21/5bfd2164-5570-f664-3c70-ff0924fdee6d/mzl.ufaepalk.jpg/512x512cc.webp",
-      "position": 258
+      "position": 258,
+      "positionsGained": 3
     },
     {
       "id": 566867492,
@@ -49996,9 +49996,9 @@
       ],
       "tracksCount": 23,
       "timePlayed": 615576,
-      "positionsGained": -17,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/32/25/34/322534e7-2de6-62ef-c43a-cb38b4933edb/08b9f034-bf97-48ff-927c-3eb20ed3c527_ami-identity-2c5dbc8c2c347f5e7d80d8fe2be1db32-2023-08-18T21-47-20.572Z_cropped.png/512x512cc.webp",
-      "position": 259
+      "position": 259,
+      "positionsGained": -17
     },
     {
       "id": 206276,
@@ -50022,9 +50022,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 596139,
-      "positionsGained": 26,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/04/b6/43/04b6434d-34d2-832e-a10d-abe53db87365/mzl.bgytjews.jpg/512x512cc.webp",
-      "position": 260
+      "position": 260,
+      "positionsGained": 26
     },
     {
       "id": 347433400,
@@ -50049,9 +50049,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 568008,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/d2/ab/22/d2ab226e-5db6-d48d-7bc0-7eb5b4b4ff71/2708104c-ed95-4435-b1d5-9bc2102915a0_file_cropped.png/512x512cc.webp",
-      "position": 261
+      "position": 261,
+      "positionsGained": 5
     },
     {
       "id": 343261,
@@ -50075,9 +50075,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 560272,
-      "positionsGained": 0,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/1e/51/53/1e515382-0d64-092a-e3f5-5810a4561d6e/mzl.aouephop.jpg/512x512cc.webp",
-      "position": 262
+      "position": 262,
+      "positionsGained": 0
     },
     {
       "id": 1168567308,
@@ -50470,9 +50470,9 @@
       ],
       "tracksCount": 24,
       "timePlayed": 547028,
-      "positionsGained": -13,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/82/f2/15/82f215ff-53f2-ea40-61a5-9bd82453c0b9/ami-identity-501fae298d84a5606e4634ff5abdd848-2024-10-16T17-37-53.921Z_cropped.png/512x512cc.webp",
-      "position": 263
+      "position": 263,
+      "positionsGained": -13
     },
     {
       "id": 508282916,
@@ -50496,9 +50496,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 519024,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/23/06/90/23069028-8949-28a2-5ac4-3fc20bc04b60/pr_source.png/512x512cc.webp",
-      "position": 264
+      "position": 264,
+      "positionsGained": 5
     },
     {
       "id": 324709167,
@@ -50523,9 +50523,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 515499,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/f5/90/1e/f5901ec2-809a-8102-44ca-3bbb44e04b08/74942e8f-2cf4-4b36-9fff-213998d14725_ami-identity-0862132c8861392244261ef144c19a13-2023-07-14T18-56-55.903Z_cropped.png/512x512cc.webp",
-      "position": 265
+      "position": 265,
+      "positionsGained": 5
     },
     {
       "id": 912773746,
@@ -50566,9 +50566,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 515499,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages113/v4/d9/a3/07/d9a307be-a923-375b-f550-f21642d56825/c050e713-899b-4972-ae6a-da0de06b856d_ami-identity-e711a9b48295d639c76a3a2b8bc674cf-2023-01-23T12-34-37.322Z_cropped.png/512x512cc.webp",
-      "position": 266
+      "position": 266,
+      "positionsGained": 5
     },
     {
       "id": 170077,
@@ -50592,9 +50592,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 500034,
-      "positionsGained": 14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/ac/c1/b3/acc1b343-aa3f-7eb4-1d86-18e3dc43e604/ad7f3507-c680-47d6-b976-d80bf1a678d6_ami-identity-5b96a0754319b3acd3555c0e842fa53d-2023-12-20T16-58-19.203Z_cropped.png/512x512cc.webp",
-      "position": 267
+      "position": 267,
+      "positionsGained": 14
     },
     {
       "id": 27044968,
@@ -50619,9 +50619,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 497553,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/92/1e/1f/921e1f50-de07-4271-dbab-2caa2c46703c/ami-identity-3d38d863f34575f665d32eeaa115c80e-2024-11-03T23-35-56.700Z_cropped.png/512x512cc.webp",
-      "position": 268
+      "position": 268,
+      "positionsGained": 5
     },
     {
       "id": 870541409,
@@ -51094,9 +51094,9 @@
       ],
       "tracksCount": 29,
       "timePlayed": 461125,
-      "positionsGained": -12,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/f3/75/47f375d6-8e31-e812-02d8-d35bed93d2f9/811395036167.png/512x512cc.webp",
-      "position": 269
+      "position": 269,
+      "positionsGained": -12
     },
     {
       "id": 868093249,
@@ -51121,9 +51121,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 453120,
-      "positionsGained": -11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/ed/05/5e/ed055e1e-17d1-bc40-705b-128bca2ff99d/dc2e903c-cc8e-490a-9de0-ad6ad44ecbf1_ami-identity-d33defa6c3f62c0b7daa71b07acc77d3-2024-02-05T18-33-57.112Z_cropped.png/512x512cc.webp",
-      "position": 270
+      "position": 270,
+      "positionsGained": -11
     },
     {
       "id": 977846167,
@@ -51148,9 +51148,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 395284,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/b6/dc/0c/b6dc0c04-04b3-b9cb-1a26-d07d749b2804/c25fd2ed-e4b3-4063-8c5b-55b1776af468_ami-identity-93083775a2459e5b1c5b4d409b228a11-2023-03-23T19-17-01.528Z_cropped.png/512x512cc.webp",
-      "position": 271
+      "position": 271,
+      "positionsGained": -8
     },
     {
       "id": 635806094,
@@ -51399,9 +51399,9 @@
       ],
       "tracksCount": 15,
       "timePlayed": 391791,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/0b/89/cc/0b89cca1-7b33-a3ae-99c0-df918d98390f/mzm.xitokrfl.jpg/512x512cc.webp",
-      "position": 272
+      "position": 272,
+      "positionsGained": -8
     },
     {
       "id": 1090884617,
@@ -51426,9 +51426,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 388702,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/aa/58/8c/aa588cb7-eeb4-bcef-30a6-5c318455f936/mzl.ccxixcaa.jpg/512x512cc.webp",
-      "position": 273
+      "position": 273,
+      "positionsGained": -8
     },
     {
       "id": 574896266,
@@ -51452,9 +51452,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 381126,
-      "positionsGained": 15,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2e/41/55/2e415561-0b27-f0dc-b5dd-d4292875aa0b/196925556859.jpg/512x512cc.webp",
-      "position": 274
+      "position": 274,
+      "positionsGained": 15
     },
     {
       "id": 1099148991,
@@ -51479,9 +51479,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 365814,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/6a/72/da/6a72dafb-6afc-52b7-a80d-8b6be23210f1/mza_18031520953929227688.jpg/512x512cc.webp",
-      "position": 275
+      "position": 275,
+      "positionsGained": -8
     },
     {
       "id": 156075489,
@@ -51506,9 +51506,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 362684,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/36/4c/e3/364ce33a-6b06-cda8-2f7a-84f8b249aa39/mzl.jrmgueqr.png/512x512cc.webp",
-      "position": 276
+      "position": 276,
+      "positionsGained": -8
     },
     {
       "id": 916005416,
@@ -51533,9 +51533,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 339722,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/c7/be/97/c7be97da-dab7-b489-a9e5-f0e6de37db7b/60e352fb-e0a0-4648-98c2-909e1e0e3eb1_ami-identity-87c4e24a56f01ab402cab7e170bfd516-2024-06-25T17-53-28.796Z_cropped.png/512x512cc.webp",
-      "position": 277
+      "position": 277,
+      "positionsGained": -5
     },
     {
       "id": 1092859,
@@ -51560,9 +51560,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 324432,
-      "positionsGained": 14,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/21/30/52/2130527d-d2cc-b3de-fb7e-6e4f400e5c45/mza_9397103542788987636.png/512x512cc.webp",
-      "position": 278
+      "position": 278,
+      "positionsGained": 14
     },
     {
       "id": 1104179033,
@@ -51587,9 +51587,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 315744,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/83/97/13/839713f9-7f6f-8dbb-e37a-9fb58bb28621/58d42b78-7bf7-49f9-a853-145db9ed43bb_ami-identity-c591af659b243bd05700d77c52d34b26-2024-05-03T18-40-51.595Z_cropped.png/512x512cc.webp",
-      "position": 279
+      "position": 279,
+      "positionsGained": -5
     },
     {
       "id": 1043591612,
@@ -51614,9 +51614,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 310386,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/17/8f/41/178f41b3-22c3-add6-e8af-802480e62433/pr_source.png/512x512cc.webp",
-      "position": 280
+      "position": 280,
+      "positionsGained": -5
     },
     {
       "id": 1075860684,
@@ -51641,9 +51641,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 298032,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/1b/cb/1e/1bcb1ecb-724a-ffbf-b56e-218ee78505ad/16bb2529-bb41-4628-8d85-75e5623423ef_ami-identity-e662911b3ec9451b1e421e847cc319ae-2024-01-16T23-23-19.221Z_cropped.png/512x512cc.webp",
-      "position": 281
+      "position": 281,
+      "positionsGained": -5
     },
     {
       "id": 980795202,
@@ -51668,9 +51668,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 281184,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/94/67/e1/9467e13a-c18e-2266-c920-cfa871e31d0a/ami-identity-ddcf775f0338963084776f074c513067-2024-11-12T23-21-08.420Z_cropped.png/512x512cc.webp",
-      "position": 282
+      "position": 282,
+      "positionsGained": -5
     },
     {
       "id": 80159541,
@@ -51695,9 +51695,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 278640,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9c/39/2f/9c392fe0-d6ae-2901-d865-22908243d3b6/pr_source.png/512x512cc.webp",
-      "position": 283
+      "position": 283,
+      "positionsGained": -5
     },
     {
       "id": 1482698876,
@@ -51866,9 +51866,9 @@
       ],
       "tracksCount": 10,
       "timePlayed": 270915,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/fd/e4/55/fde455c3-47d1-a1ab-8ed4-4d4994950848/file_cropped.png/512x512cc.webp",
-      "position": 284
+      "position": 284,
+      "positionsGained": -5
     },
     {
       "id": 250837405,
@@ -51893,9 +51893,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 258403,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/20/0b/51/200b518f-b39e-0760-b014-c035f10af00a/ami-identity-c98c9f033b102e3d42f53b776fe5fdac-2025-02-11T20-34-30.722Z_cropped.png/512x512cc.webp",
-      "position": 285
+      "position": 285,
+      "positionsGained": -5
     },
     {
       "id": 1275242928,
@@ -51920,9 +51920,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 238001,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/8f/9c/29/8f9c2964-bbb2-f9fd-9447-e5e494a7be0b/5872ab17-d062-4224-91ad-74ab6e91d5ab_ami-identity-7733bc24ec23a40c932f2e849bd03cb3-2024-09-04T20-31-18.703Z_cropped.png/512x512cc.webp",
-      "position": 286
+      "position": 286,
+      "positionsGained": -4
     },
     {
       "id": 1107186883,
@@ -51947,9 +51947,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 227735,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/a2/49/2c/a2492ca0-788e-7a37-e7c3-2ea91bb2743f/ami-identity-57f547f3f1f84f7abd00a2f0c282910d-2024-11-11T22-54-47.330Z_cropped.png/512x512cc.webp",
-      "position": 287
+      "position": 287,
+      "positionsGained": -3
     },
     {
       "id": 1336405189,
@@ -51974,9 +51974,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 225253,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ee/19/e6/ee19e684-2db7-b299-e6b0-70579b332aa7/6c65ea88-ae48-4322-976f-b2a2e2d83563_ami-identity-0488acb9d58bc3d612d86c841fba995c-2024-05-07T18-36-51.616Z_cropped.png/512x512cc.webp",
-      "position": 288
+      "position": 288,
+      "positionsGained": -3
     },
     {
       "id": 271516082,
@@ -52001,9 +52001,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 217835,
-      "positionsGained": 24,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bf/ba/2e/bfba2eb8-bddc-8c13-92ec-c2403cac1d66/5000x5000-840350822569-0-0.jpg/512x512cc.webp",
-      "position": 289
+      "position": 289,
+      "positionsGained": 24
     },
     {
       "id": 111051,
@@ -52044,9 +52044,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 217835,
-      "positionsGained": 48,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/87/8e/a0/878ea0a1-ed8d-6fd7-3567-76ab8e6529af/mzl.ayuccyos.jpg/512x512cc.webp",
-      "position": 290
+      "position": 290,
+      "positionsGained": 48
     },
     {
       "id": 89667976,
@@ -52071,9 +52071,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 198478,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/e1/46/98/e146983e-410a-57f6-5110-7fd447acf205/ami-identity-212393f054f3c30749759cccaf415e9f-2025-02-05T17-03-19.687Z_cropped.png/512x512cc.webp",
-      "position": 291
+      "position": 291,
+      "positionsGained": -4
     },
     {
       "id": 1300620186,
@@ -52098,9 +52098,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 191764,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/0f/6b/33/0f6b33fe-64bd-7ef7-910c-633fbe06e37c/ami-identity-b4cdf97096d02ef0fc800697291f3a02-2024-10-14T13-11-07.528Z_cropped.png/512x512cc.webp",
-      "position": 292
+      "position": 292,
+      "positionsGained": -4
     },
     {
       "id": 935727853,
@@ -52125,9 +52125,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 190850,
-      "positionsGained": 16,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/f5/9a/d7/f59ad7b7-4142-0a2d-944a-66a9bc8cbca4/mza_2774892865902891429.png/512x512cc.webp",
-      "position": 293
+      "position": 293,
+      "positionsGained": 16
     },
     {
       "id": 262260873,
@@ -52168,9 +52168,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 185391,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/4e/bc/d9/4ebcd9cf-bbde-be40-2f62-2d9f31af3409/0c08e3b5-f30a-4a08-b37e-53ff390bc0ac_ami-identity-b7b5ea218d6842ede40e617c2b43705f-2024-06-20T18-07-58.853Z_cropped.png/512x512cc.webp",
-      "position": 294
+      "position": 294,
+      "positionsGained": -4
     },
     {
       "id": 628716915,
@@ -52195,9 +52195,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 171885,
-      "positionsGained": 36,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/83/3c/ab/833cab18-8574-4a85-20f1-404d936f4196/9f8748c8-3045-4f04-ac85-1644d15529ea_ami-identity-b84fe694e9b0f7103bf9f8b204f7cdea-2024-04-23T18-45-54.227Z_cropped.png/512x512cc.webp",
-      "position": 295
+      "position": 295,
+      "positionsGained": 36
     },
     {
       "id": 1248515752,
@@ -52414,9 +52414,9 @@
       ],
       "tracksCount": 13,
       "timePlayed": 169377,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/15/a7/a8/15a7a86c-c75a-fa0e-f23c-5278f2dd198e/2837e0ce-a1fe-4529-ac55-6767df0570ab_ami-identity-5d28a4b0aeb0e8e3b9e1fed2291e2c42-2024-05-07T23-11-25.440Z_cropped.png/512x512cc.webp",
-      "position": 296
+      "position": 296,
+      "positionsGained": -5
     },
     {
       "id": 785052275,
@@ -52441,9 +52441,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 154279,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/4c/a3/8b/4ca38b57-59b2-fbab-217d-62c5d6752c86/74b9ee74-d818-489f-95e6-cbd97f82229c_ami-identity-be4a2146ef9622e76e6ab86b3c394556-2023-11-03T04-02-21.413Z_cropped.png/512x512cc.webp",
-      "position": 297
+      "position": 297,
+      "positionsGained": -4
     },
     {
       "id": 1434773393,
@@ -52468,9 +52468,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 110418,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/c2/54/03c2540d-b9f3-9807-b429-da23cbb854a2/00602577046421.rgb.jpg/512x512cc.webp",
-      "position": 298
+      "position": 298,
+      "positionsGained": -4
     },
     {
       "id": 1110510,
@@ -52495,9 +52495,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 53640,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/87/8e/a0/878ea0a1-ed8d-6fd7-3567-76ab8e6529af/mzl.ayuccyos.jpg/512x512cc.webp",
-      "position": 299
+      "position": 299,
+      "positionsGained": -4
     },
     {
       "id": 360513,
@@ -52522,9 +52522,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 32130,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/44/d3/01/44d3016a-6747-25bf-8cd4-4c4fa5ced26f/19UMGIM04260.rgb.jpg/512x512cc.webp",
-      "position": 300
+      "position": 300,
+      "positionsGained": -4
     },
     {
       "id": 1434058308,
@@ -52549,9 +52549,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b6/22/d8/b622d812-a310-bae4-65ce-5ae9918eb0b8/pr_source.png/512x512cc.webp",
-      "position": 301
+      "position": 301,
+      "positionsGained": -4
     },
     {
       "id": 1552026045,
@@ -52576,9 +52576,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/d1/8a/b8/d18ab84f-5569-e137-04ae-936086dcfe34/mzl.iekgwtjk.jpg/512x512cc.webp",
-      "position": 302
+      "position": 302,
+      "positionsGained": -4
     },
     {
       "id": 371362363,
@@ -52603,9 +52603,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f9/13/85/f9138523-c46d-115d-5be1-475a22e41fbc/ami-identity-d008fa3ba4c87cb69cb7d952a4e5999f-2025-02-11T22-06-09.578Z_cropped.png/512x512cc.webp",
-      "position": 303
+      "position": 303,
+      "positionsGained": -4
     },
     {
       "id": 1174817313,
@@ -52630,9 +52630,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/3e/68/b1/3e68b12f-72fd-380b-f74e-1d0101fa2b5c/9c696a05-8e56-4f7c-b042-4705e4139082_ami-identity-8b83c0d8900ec920d189105611cb2b91-2024-01-26T19-45-33.918Z_cropped.png/512x512cc.webp",
-      "position": 304
+      "position": 304,
+      "positionsGained": -4
     },
     {
       "id": 1554680719,
@@ -52657,9 +52657,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9e/b6/f6/9eb6f64f-d431-e729-37e5-bf9588102982/artwork.jpg/512x512cc.webp",
-      "position": 305
+      "position": 305,
+      "positionsGained": -4
     },
     {
       "id": 533839517,
@@ -52684,9 +52684,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/28/15/45/28154562-8c9b-7404-e9de-30dfc9144197/b4dee0e2-cb4c-4ea2-8416-94adfc89ae00_ami-identity-ed88c3a458c42338a6e0536b9280e8b3-2024-05-31T11-00-03.203Z_cropped.png/512x512cc.webp",
-      "position": 306
+      "position": 306,
+      "positionsGained": -4
     },
     {
       "id": 1098639327,
@@ -52711,9 +52711,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/1d/ce/75/1dce75a2-ce45-0bb3-0b4e-7c288f93c481/mza_5074769826032460761.png/512x512cc.webp",
-      "position": 307
+      "position": 307,
+      "positionsGained": -4
     },
     {
       "id": 14606058,
@@ -52898,9 +52898,9 @@
       ],
       "tracksCount": 11,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/16/f2/75/16f27548-de80-5a84-4955-0dc1e1530129/mzl.pgajayiq.jpeg/512x512cc.webp",
-      "position": 308
+      "position": 308,
+      "positionsGained": -4
     },
     {
       "id": 121043936,
@@ -52925,9 +52925,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/d3/e7/94/d3e794ee-55c4-2fca-223e-7286d82c60cd/0639d658-7d94-467e-b2f8-f5e97289a3cf_ami-identity-82f37e93ca0320f79c8cd58e647f7a6b-2024-01-11T18-32-49.462Z_cropped.png/512x512cc.webp",
-      "position": 309
+      "position": 309,
+      "positionsGained": -4
     },
     {
       "id": 1103506647,
@@ -52952,9 +52952,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/4b/0e/27/4b0e2784-c5da-5ed7-f585-d065d4095f7e/file_cropped.png/512x512cc.webp",
-      "position": 310
+      "position": 310,
+      "positionsGained": -4
     },
     {
       "id": 348595452,
@@ -52979,9 +52979,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0c/d2/8f/0cd28fe1-e92f-fadb-fb59-11da85b6af8c/pr_source.png/512x512cc.webp",
-      "position": 311
+      "position": 311,
+      "positionsGained": -4
     },
     {
       "id": 190876590,
@@ -53006,9 +53006,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/b0/05/fd/b005fd1c-3c00-b749-df44-dcb3b677a6a6/f78e491c-ab97-4bd1-80f8-538b38e396c1_ami-identity-195559bb5d8ea5396df356539ea23193-2024-08-01T19-44-07.465Z_cropped.png/512x512cc.webp",
-      "position": 312
+      "position": 312,
+      "positionsGained": -4
     },
     {
       "id": 292289334,
@@ -53033,9 +53033,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/33/0c/0b/330c0b28-457f-67f1-efa2-1e4ccfe6cff5/c1ba1326-1589-4070-974d-e4dea0167250_ami-identity-bb69e702b601ca109478c274b89b6149-2024-05-14T18-09-15.859Z_cropped.png/512x512cc.webp",
-      "position": 313
+      "position": 313,
+      "positionsGained": -3
     },
     {
       "id": 1055034875,
@@ -53060,9 +53060,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/b7/1f/a0/b71fa0c1-a16d-6fae-9a06-4d845ce45188/bf478cd4-7a37-4b31-9461-41c217484774_file_cropped.png/512x512cc.webp",
-      "position": 314
+      "position": 314,
+      "positionsGained": -3
     },
     {
       "id": 5557599,
@@ -53087,9 +53087,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/59/80/98/598098fd-ce30-abca-e220-d98f89f48fcb/56f3f326-8833-4ca9-a617-b9ac642a1153_ami-identity-01d023cabaf55c4d7122ac830b90b612-2024-01-25T11-21-34.069Z_cropped.png/512x512cc.webp",
-      "position": 315
+      "position": 315,
+      "positionsGained": -3
     },
     {
       "id": 631307211,
@@ -53114,9 +53114,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/91/3f/a1/913fa1ad-583c-a6d1-71d1-bc002157d312/f5ad6cb8-7b54-463b-bae4-20ceeb371ed5_ami-identity-56adde0546ac1d6897da0f9f7140d260-2023-12-12T15-56-14.215Z_cropped.png/512x512cc.webp",
-      "position": 316
+      "position": 316,
+      "positionsGained": -2
     },
     {
       "id": 1493556326,
@@ -53141,9 +53141,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e6/ae/fb/e6aefbcf-21e3-4f32-a705-d4644f1c3d0d/artwork.jpg/512x512cc.webp",
-      "position": 317
+      "position": 317,
+      "positionsGained": -2
     },
     {
       "id": 953311187,
@@ -53168,9 +53168,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/3d/b0/a3/3db0a35e-9e20-b9af-72e1-26ec35b31459/f5271e2a-5d8b-43ea-86f0-b1c418ca555c_ami-identity-22a22cd68100a23ffbef439bd297354e-2024-07-18T00-58-59.829Z_cropped.png/512x512cc.webp",
-      "position": 318
+      "position": 318,
+      "positionsGained": -2
     },
     {
       "id": 444520760,
@@ -53195,9 +53195,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/a0/82/2e/a0822ef7-bb35-0e8a-26c6-fc17b89cd981/4e221583-bbd6-4b39-a223-ab11ef917eef_ami-identity-2477920ef7d821e53b230e4ca07b3e3e-2024-08-07T23-22-48.742Z_cropped.png/512x512cc.webp",
-      "position": 319
+      "position": 319,
+      "positionsGained": -2
     },
     {
       "id": 1009420853,
@@ -53222,9 +53222,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -2,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/18/dc/89/18dc89fc-fa35-af17-c39f-c5af4fbb20b0/8effde71-56ba-4ad4-9532-5826dc7904cd_ami-identity-32451e84c1bb418cedc0713e8d8e9739-2022-12-13T20-33-33.690Z_cropped.png/512x512cc.webp",
-      "position": 320
+      "position": 320,
+      "positionsGained": -2
     },
     {
       "id": 560395,
@@ -53249,9 +53249,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": 24,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/56/ea/7b56ea38-c04c-722e-36f9-37c26576ffc6/mzi.ldksrmnn.jpg/512x512cc.webp",
-      "position": 321
+      "position": 321,
+      "positionsGained": 24
     },
     {
       "id": 875457681,
@@ -53276,9 +53276,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/40/16/0e/40160e20-acde-28e9-46fd-70f3e2f8dea8/e6927452-3096-4298-a3e0-baf4e2f29436_ami-identity-460382101dcdf6f553028a7b91396b38-2024-01-26T00-30-00.424Z_cropped.png/512x512cc.webp",
-      "position": 322
+      "position": 322,
+      "positionsGained": -3
     },
     {
       "id": 368183298,
@@ -53479,9 +53479,9 @@
       ],
       "tracksCount": 12,
       "timePlayed": 0,
-      "positionsGained": 22,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/3b/c5/74/3bc5742b-0f79-62ed-b2b0-1b91498ed680/mza_5135978652874976668.png/512x512cc.webp",
-      "position": 323
+      "position": 323,
+      "positionsGained": 22
     },
     {
       "id": 352073,
@@ -53506,9 +53506,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/07/60/f5/0760f543-e658-148b-eaeb-c1ad6e692bfe/mzl.mmadccgb.jpg/512x512cc.webp",
-      "position": 324
+      "position": 324,
+      "positionsGained": -4
     },
     {
       "id": 283224257,
@@ -53533,9 +53533,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/08/a4/72/08a472a5-4f54-c2b1-abdf-a79b1eaccfc1/033a6c90-fb83-43e4-8a59-0b5dd3afa67b_file_cropped.png/512x512cc.webp",
-      "position": 325
+      "position": 325,
+      "positionsGained": -4
     },
     {
       "id": 448916501,
@@ -53560,9 +53560,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/9d/42/52/9d4252ef-8aa0-e34a-ab28-c619458bc398/ami-identity-ab0d92ed952b7a06da172e269f7ff196-2024-11-21T17-17-30.051Z_cropped.png/512x512cc.webp",
-      "position": 326
+      "position": 326,
+      "positionsGained": -4
     },
     {
       "id": 1405167443,
@@ -53587,9 +53587,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/d8/cf/27/d8cf279f-d5d3-5328-57bf-00fc024db6bf/44c0a076-f774-4033-a190-2db4a7f41a1b_ami-identity-7ba1ce687f289e62013a743ca554f495-2023-03-16T15-03-41.999Z_cropped.png/512x512cc.webp",
-      "position": 327
+      "position": 327,
+      "positionsGained": -4
     },
     {
       "id": 1437168906,
@@ -53614,9 +53614,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/85/29/61/852961bc-0a9b-e991-a5d1-d8677190ec85/096dd111-95d7-4572-b340-d2c59f8dc200_ami-identity-46080e160b32385bc7a393cc631fae94-2024-08-07T11-48-17.537Z_cropped.png/512x512cc.webp",
-      "position": 328
+      "position": 328,
+      "positionsGained": -4
     },
     {
       "id": 33987470,
@@ -53641,9 +53641,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -4,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/09/7e/53/097e5360-f0a7-b479-fc37-c2d2ed4ce3a2/88b54e6c-664b-49ee-97c5-c489d9fb95e1_ami-identity-018c7e93692fbb95d87f8d6f10acb233-2024-09-05T20-04-51.121Z_cropped.png/512x512cc.webp",
-      "position": 329
+      "position": 329,
+      "positionsGained": -4
     },
     {
       "id": 722791,
@@ -53668,9 +53668,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": 15,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/7a/e8/e7/7ae8e7ff-18c4-876b-a797-6799d945ff28/mzl.edrgsctl.jpg/512x512cc.webp",
-      "position": 330
+      "position": 330,
+      "positionsGained": 15
     },
     {
       "id": 283578837,
@@ -53695,9 +53695,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/26/6e/b4/266eb4d9-2298-886d-2f12-71242e27168b/cc65664c-24df-4c75-8dae-43a4ba754a12_ami-identity-9486929e66e5b63df2ca05cb5f997ab2-2024-02-14T21-56-11.218Z_cropped.png/512x512cc.webp",
-      "position": 331
+      "position": 331,
+      "positionsGained": -5
     },
     {
       "id": 24281998,
@@ -53722,9 +53722,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": 13,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/c2/ff/1d/c2ff1d60-8a85-8359-c227-4f74cb3633ec/ami-identity-65a7598fd9c348bac58f89b5449d9316-2025-01-06T23-20-42.221Z_cropped.png/512x512cc.webp",
-      "position": 332
+      "position": 332,
+      "positionsGained": 13
     },
     {
       "id": 18680,
@@ -53749,9 +53749,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": 12,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f2/97/81/f297811d-26b7-358e-9911-4c8589cba1fe/pr_source.png/512x512cc.webp",
-      "position": 333
+      "position": 333,
+      "positionsGained": 12
     },
     {
       "id": 1361068,
@@ -53792,9 +53792,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 0,
-      "positionsGained": 11,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/ce/d2/68/ced268d6-4892-84af-737b-e6fcff0cce3f/125197f2-4a7d-441e-916d-18119867a95b_ami-identity-76a7450d14bfbe702e29683755e9ebfa-2023-12-06T19-32-10.854Z_cropped.png/512x512cc.webp",
-      "position": 334
+      "position": 334,
+      "positionsGained": 11
     },
     {
       "id": 4526325,
@@ -53819,9 +53819,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/1e/a0/5e/mzi.yteyjiid.jpg/512x512cc.webp",
-      "position": 335
+      "position": 335,
+      "positionsGained": -8
     },
     {
       "id": 915349787,
@@ -53846,9 +53846,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/a7/60/4c/a7604c6a-3f4a-75aa-bdd7-4c478f091242/mzl.qbkcgtal.jpg/512x512cc.webp",
-      "position": 336
+      "position": 336,
+      "positionsGained": -8
     },
     {
       "id": 1214935,
@@ -53873,9 +53873,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/aa/bb/6eaabb29-54a9-8c72-7f73-4464fcbffd0f/1963622836152_cover.jpg/512x512cc.webp",
-      "position": 337
+      "position": 337,
+      "positionsGained": -8
     },
     {
       "id": 434832774,
@@ -53900,9 +53900,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9a/1b/2f/9a1b2f3d-a0d9-881d-0c6c-aa28f60c5ecb/pr_source.png/512x512cc.webp",
-      "position": 338
+      "position": 338,
+      "positionsGained": -8
     },
     {
       "id": 1396099695,
@@ -53927,9 +53927,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a0/f5/3e/a0f53e00-1363-c059-5ef0-1ef67eba32c8/pr_source.png/512x512cc.webp",
-      "position": 339
+      "position": 339,
+      "positionsGained": -7
     },
     {
       "id": 605800394,
@@ -53970,9 +53970,9 @@
       ],
       "tracksCount": 2,
       "timePlayed": 0,
-      "positionsGained": 5,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/6e/00/30/6e003069-1d1f-480c-aab8-806892e73877/ami-identity-294a220289779df8e389876bc46ac060-2024-12-20T20-08-51.286Z_cropped.png/512x512cc.webp",
-      "position": 340
+      "position": 340,
+      "positionsGained": 5
     },
     {
       "id": 890558420,
@@ -53997,9 +53997,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/2a/33/ef/2a33ef85-bc05-e284-c8c5-36407b221dff/6ca83cd5-5250-463d-b58a-adc887555f98_file_cropped.png/512x512cc.webp",
-      "position": 341
+      "position": 341,
+      "positionsGained": -8
     },
     {
       "id": 155138,
@@ -54024,9 +54024,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/5f/55/09/5f550930-5673-3ba5-4b9f-6ed6786e9de8/mzl.sclgcibb.jpg/512x512cc.webp",
-      "position": 342
+      "position": 342,
+      "positionsGained": -8
     },
     {
       "id": 722264654,
@@ -54051,9 +54051,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/fc/67/84/fc67847a-c628-6a7d-f3c5-275d55387543/ami-identity-02a4d6467a06e9572e3a780df3129f51-2024-12-18T15-44-31.587Z_cropped.png/512x512cc.webp",
-      "position": 343
+      "position": 343,
+      "positionsGained": -8
     },
     {
       "id": 889327,
@@ -54078,9 +54078,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/36/01/99/360199a8-ace1-44d8-485c-9bac313243bf/17fec21b-d273-4b10-83bf-918a22f14b85_file_cropped.png/512x512cc.webp",
-      "position": 344
+      "position": 344,
+      "positionsGained": -8
     },
     {
       "id": 611678721,
@@ -54105,9 +54105,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/70/97/bd/7097bd93-4723-0509-45f3-15a5de600e6d/pr_source.png/512x512cc.webp",
-      "position": 345
+      "position": 345,
+      "positionsGained": -8
     },
     {
       "id": 193167653,
@@ -54132,9 +54132,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/e3/22/d5/e322d559-172f-f845-10b4-78aeeca1da2b/439c63cc-73ad-4654-bd1c-7f069cc61139_file_cropped.png/512x512cc.webp",
-      "position": 346
+      "position": 346,
+      "positionsGained": -7
     },
     {
       "id": 1244878938,
@@ -54159,9 +54159,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -7,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/5c/94/2a/5c942a63-124a-05a4-a07d-4bb566329369/f7394fd7-f145-4ef5-803c-f2a1bc37bb31_ami-identity-c8134e2b85689e4cb4feead8223c22e5-2024-03-04T17-38-49.403Z_cropped.png/512x512cc.webp",
-      "position": 347
+      "position": 347,
+      "positionsGained": -7
     },
     {
       "id": 14142460,
@@ -54186,9 +54186,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -3,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/26/64/a0/2664a029-10a8-3f2f-1847-3d4da5b96962/pr_source.png/512x512cc.webp",
-      "position": 348
+      "position": 348,
+      "positionsGained": -3
     },
     {
       "id": 49252346,
@@ -54213,9 +54213,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ad/15/3b/ad153bb5-994b-08a2-234e-4418f18a702a/85b94b39-152a-425b-8367-c4b376de9492_file_cropped.png/512x512cc.webp",
-      "position": 349
+      "position": 349,
+      "positionsGained": -8
     },
     {
       "id": 568341700,
@@ -54240,9 +54240,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/e2/e6/2ce2e6d3-07e1-86eb-0eb8-3fe2ef725337/cover.jpg/512x512cc.webp",
-      "position": 350
+      "position": 350,
+      "positionsGained": -8
     },
     {
       "id": 72929426,
@@ -54267,9 +54267,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/9f/17/7b/9f177b4e-562e-a9d0-f9c9-f44354daccf0/3c8687e6-31e0-42f9-9603-4cc144203cfd_file_cropped.png/512x512cc.webp",
-      "position": 351
+      "position": 351,
+      "positionsGained": -8
     },
     {
       "id": 567592769,
@@ -54294,9 +54294,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/30/dd/d430dd8b-7f51-3939-47f2-cb76b72a1885/pr_source.png/512x512cc.webp",
-      "position": 352
+      "position": 352,
+      "positionsGained": -8
     },
     {
       "id": 7044841,
@@ -54321,9 +54321,9 @@
       ],
       "tracksCount": 1,
       "timePlayed": 0,
-      "positionsGained": -8,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/6f/2e/0a/6f2e0ac3-b16f-ab70-00d9-28fdae916f85/7188de00-5e1e-4a6f-a040-11fe7040cf48_file_cropped.png/512x512cc.webp",
-      "position": 353
+      "position": 353,
+      "positionsGained": -8
     }
   ]
 }
