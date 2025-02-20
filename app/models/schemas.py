@@ -1,4 +1,4 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 from typing import List, Optional, Generic, TypeVar
 
 T = TypeVar("T")
@@ -20,7 +20,7 @@ class Track(BaseModel):
     genre: str
     playCount: int
     timePlayed: int
-    positionsGained: int
+    positionsGained: Optional[int] = None
     position: int
     image: str
 
@@ -31,7 +31,7 @@ class Artist(BaseModel):
     tracks: List[Track]
     tracksCount: int
     timePlayed: int
-    positionsGained: int
+    positionsGained: Optional[int] = None
     position: int
     image: str
 
@@ -45,7 +45,7 @@ class Album(BaseModel):
     playCount: int
     timePlayed: int
     tracks: List[Track]
-    positionsGained: int
+    positionsGained: Optional[int] = None
     position: int
     image: Optional[str] = None
 
@@ -56,5 +56,5 @@ class Genre(BaseModel):
     albums: List[Album]
     artists: List[str]
     timePlayed: int
-    positionsGained: int
+    positionsGained: Optional[int] = None
     position: int
